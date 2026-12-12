@@ -1,0 +1,25 @@
+iso3,cohort,method,period,tested,positives,positivity_pct,note
+CHN,Beijing Childrens Hospital (Hu et al. 2024),PCR,2018,1709,459,26.86,Continuous pediatric pertussis-like illness PCR series
+CHN,Beijing Childrens Hospital (Hu et al. 2024),PCR,2019,1936,400,20.66,Continuous pediatric pertussis-like illness PCR series
+CHN,Beijing Childrens Hospital (Hu et al. 2024),PCR,2020,308,35,11.36,Continuous pediatric pertussis-like illness PCR series
+CHN,Beijing Childrens Hospital (Hu et al. 2024),PCR,2021,306,13,4.25,Continuous pediatric pertussis-like illness PCR series
+CHN,Beijing Childrens Hospital (Hu et al. 2024),PCR,2022,754,133,17.64,Continuous pediatric pertussis-like illness PCR series
+CHN,Beijing Childrens Hospital (Hu et al. 2024),PCR,2023,1842,295,16.02,Continuous pediatric pertussis-like illness PCR series
+CHN,Beijing Childrens Hospital (Hu et al. 2024),PCR,2024Q1,877,196,22.35,"Annualized 2024Q1 volume = 3,508 tests/yr (11.5x 2021); 6-16y positive share rose 1.96% (2018) to 40.82% (2024Q1)"
+CHN,Jinan Childrens Hospital (2022-2024),tNGS,2022,2810,409,14.56,Pediatric ARTI tNGS testing denominator (4.9x test surge in 2023; 9.9x positivity surge in 2024)
+CHN,Jinan Childrens Hospital (2022-2024),tNGS,2023,13797,450,3.26,Pediatric ARTI tNGS testing denominator (4.9x test surge in 2023; 9.9x positivity surge in 2024)
+CHN,Jinan Childrens Hospital (2022-2024),tNGS,2024,3452,1113,32.24,Pediatric ARTI tNGS testing denominator (4.9x test surge in 2023; 9.9x positivity surge in 2024)
+FRA,France 3Labos National PCR Network (SPF 2025),PCR,2017,24098,3297,13.68,International benchmark testing-denominator time series (from official public surveillance)
+FRA,France 3Labos National PCR Network (SPF 2025),PCR,2018,28995,3346,11.54,International benchmark testing-denominator time series (from official public surveillance)
+FRA,France 3Labos National PCR Network (SPF 2025),PCR,2019,27787,2868,10.32,International benchmark testing-denominator time series (from official public surveillance)
+FRA,France 3Labos National PCR Network (SPF 2025),PCR,2020,9866,625,6.33,International benchmark testing-denominator time series (from official public surveillance)
+FRA,France 3Labos National PCR Network (SPF 2025),PCR,2021,8964,30,0.33,International benchmark testing-denominator time series (from official public surveillance)
+FRA,France 3Labos National PCR Network (SPF 2025),PCR,2022,11794,314,2.66,International benchmark testing-denominator time series (from official public surveillance)
+FRA,France 3Labos National PCR Network (SPF 2025),PCR,2023,13852,518,3.74,International benchmark testing-denominator time series (from official public surveillance)
+FRA,France 3Labos National PCR Network (SPF 2025),PCR,2024,188539,38839,20.6,International benchmark testing-denominator time series (from official public surveillance)
+GBR,England UKHSA Laboratory Surveillance (2019-2024),Mixed lab (PCR/oral/sero),2019,14789,3833,25.92,International benchmark testing-denominator time series (from official public surveillance)
+GBR,England UKHSA Laboratory Surveillance (2019-2024),Mixed lab (PCR/oral/sero),2020,6825,1059,15.52,International benchmark testing-denominator time series (from official public surveillance)
+GBR,England UKHSA Laboratory Surveillance (2019-2024),Mixed lab (PCR/oral/sero),2021,19176,61,0.32,International benchmark testing-denominator time series (from official public surveillance)
+GBR,England UKHSA Laboratory Surveillance (2019-2024),Mixed lab (PCR/oral/sero),2022,13041,76,0.58,International benchmark testing-denominator time series (from official public surveillance)
+GBR,England UKHSA Laboratory Surveillance (2019-2024),Mixed lab (PCR/oral/sero),2023,9252,767,8.29,International benchmark testing-denominator time series (from official public surveillance)
+GBR,England UKHSA Laboratory Surveillance (2019-2024),Mixed lab (PCR/oral/sero),2024,36274,13519,37.27,International benchmark testing-denominator time series (from official public surveillance)

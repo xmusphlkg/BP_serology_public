@@ -1,0 +1,18 @@
+{
+  "source_id": "S99",
+  "run_directory": "external_kinetics_cache/ch4_ecdc_s86_compatibility_20261026_fine",
+  "status": "conditional_external_response_model_rejected_in_registered_scenarios",
+  "full_fusion_result": false,
+  "inputs": [
+    "S86",
+    "S97"
+  ],
+  "max_grid_deviance_difference": 0.0034352418591652167,
+  "files": {
+    "rate_curve_checks.csv": "2a983ac0a0b715fbcd45511acc90bdfe671a0895a4216b25ce5b3d6697c344be",
+    "grid_refinement.csv": "e4ae1e591a6ed705add1c123b08a03b3ff516d2908f24304d02f5e3e253fff63",
+    "fitted_category_checks.csv": "77cb3cff72fed86c0e6ca0f2cb00a768e808139ddaba3d6b60191dec0836a981",
+    "compatibility.csv": "800a1d3732ad45e286cb678cb2872a6ab7a48e072b0c487eea2517df911a506c"
+  },
+  "code_sha256": "7b06d6f5d35fe67f2244359a4d72995c41583783e8bfc39804123c3cd214d8e1"
+}

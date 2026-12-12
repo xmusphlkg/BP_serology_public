@@ -1,0 +1,6 @@
+{
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3Apertussis+OR+TITLE_ABS%3A%22whooping+cough%22+OR+TITLE_ABS%3A%22Bordetella+pertussis%22%29+AND+%28TITLE_ABS%3AChina+OR+TITLE_ABS%3AChinese+OR+TITLE_ABS%3ABeijing+OR+TITLE_ABS%3AShanghai+OR+TITLE_ABS%3ATianjin+OR+TITLE_ABS%3AChongqing+OR+TITLE_ABS%3AShandong+OR+TITLE_ABS%3AJiangsu+OR+TITLE_ABS%3AZhejiang+OR+TITLE_ABS%3AGuangdong+OR+TITLE_ABS%3AHenan+OR+TITLE_ABS%3ASichuan+OR+TITLE_ABS%3AHubei+OR+TITLE_ABS%3AHunan+OR+TITLE_ABS%3AHebei+OR+TITLE_ABS%3AShaanxi+OR+TITLE_ABS%3AShanxi+OR+TITLE_ABS%3AGuangxi%29+AND+%28TITLE_ABS%3Aseroprevalen%2A+OR+TITLE_ABS%3Aseroepidemiolog%2A+OR+TITLE_ABS%3Aserosurvey%2A+OR+TITLE_ABS%3AIgG+OR+TITLE_ABS%3Aantibod%2A%29+AND+%28TITLE_ABS%3Asurvey%2A+OR+TITLE_ABS%3A%22cross-sectional%22+OR+TITLE_ABS%3Ahealthy+OR+TITLE_ABS%3Acommunity+OR+TITLE_ABS%3Apopulation+OR+TITLE_ABS%3Apregnant+OR+TITLE_ABS%3A%22cord+blood%22%29&format=json&resultType=core&cursorMark=%2A&pageSize=500",
+  "status": 200,
+  "retrieved_utc": "2026-12-11T01:24:48+00:00",
+  "sha256": "a880d6b19eecc9dbf898e2670c523ef930e803f9f5e22bd8a56b178776a8a5a1"
+}

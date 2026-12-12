@@ -1,0 +1,710 @@
+{
+  "model_version": "m2_rebuilt_20261201_methodological_overhaul",
+  "primary_kinetics_scenario": "nominal_ecdc",
+  "parallel_sensitivity_scenario": "serion_2008_scaled",
+  "b0_default_pct": 0.25,
+  "omega_uncertainty_cv": 0.2,
+  "b0_uncertainty_uniform_range_pct": [
+    0.0,
+    0.8
+  ],
+  "ngm_spectral_radius_unit": 15.0023,
+  "nndrs_base_lt1y_raw_per100k": 51.927,
+  "kernels": {
+    "omega_40_yr": 4.27586,
+    "omega_40_nominal_yr": 4.27586,
+    "omega_40_serion_yr": 1.46296,
+    "omega_80_nominal_yr": 2.28158,
+    "omega_80_serion_yr": 0.78063,
+    "omega_80_cal_yr": 0.78063,
+    "omega_100_nominal_yr": 1.82428,
+    "omega_100_serion_yr": 0.62417,
+    "serion_100_scale_ratio": 0.34214,
+    "shaanxi_exp_ge100_nominal": 169.92489,
+    "shaanxi_exp_ge100_serion": 58.13882,
+    "shaanxi_obs_ge100": 53
+  },
+  "psi_base": 0.019052,
+  "xi_adolescent": 0.450638,
+  "xi_adult": 0.687871,
+  "resurgence_foi_multiplier": 1.8222,
+  "phi_pearson_primary": 5.206,
+  "fits": {
+    "nominal_ecdc_all_mixture_wpp": {
+      "n_sero_obs": 32,
+      "loglik_unweighted": -3441.376,
+      "chi2_sero": 145.78,
+      "df_sero": 28,
+      "phi_pearson": 5.206,
+      "psi_base": 0.019052,
+      "se_quasi_ln_psi_base": 0.375897,
+      "xi_adolescent": 0.450638,
+      "se_quasi_ln_xi_adolescent": 0.583799,
+      "xi_adult": 0.687871,
+      "se_quasi_ln_xi_adult": 0.405037,
+      "resurgence_foi_multiplier": 1.8222,
+      "se_quasi_ln_resurgence_mult": 0.183909,
+      "theta_hat": [
+        -3.9606057,
+        -0.7970905,
+        -0.3741538,
+        0.6000464
+      ],
+      "cov_quasi": [
+        [
+          0.14129853,
+          -0.13084685,
+          -0.137027,
+          -0.02600065
+        ],
+        [
+          -0.13084685,
+          0.34082174,
+          0.12261352,
+          -0.00286986
+        ],
+        [
+          -0.137027,
+          0.12261352,
+          0.1640551,
+          0.0036347
+        ],
+        [
+          -0.02600065,
+          -0.00286986,
+          0.0036347,
+          0.03382252
+        ]
+      ],
+      "inf_5_9y_base_per100k": 1664.91,
+      "inf_5_9y_resurg_per100k": 3013.01,
+      "inf_18_39y_base_per100k": 1235.26,
+      "inf_18_39y_resurg_per100k": 2239.46,
+      "inf_18_39y_base_stat_ci95": [
+        879.94,
+        1747.58
+      ],
+      "inf_18_39y_base_total_ui95": [
+        607.59,
+        1997.85
+      ],
+      "inf_18_39y_resurg_total_ui95": [
+        1307.98,
+        3517.44
+      ],
+      "resurgence_mult_total_ui95": [
+        1.305,
+        3.043
+      ]
+    },
+    "serion_2008_all_mixture_wpp": {
+      "n_sero_obs": 32,
+      "loglik_unweighted": -3441.376,
+      "chi2_sero": 145.78,
+      "df_sero": 28,
+      "phi_pearson": 5.206,
+      "psi_base": 0.055683,
+      "se_quasi_ln_psi_base": 0.375871,
+      "xi_adolescent": 0.450638,
+      "se_quasi_ln_xi_adolescent": 0.583704,
+      "xi_adult": 0.687871,
+      "se_quasi_ln_xi_adult": 0.405019,
+      "resurgence_foi_multiplier": 1.8222,
+      "se_quasi_ln_resurgence_mult": 0.183908,
+      "theta_hat": [
+        -2.8880827,
+        -0.7970912,
+        -0.3741538,
+        0.6000463
+      ],
+      "cov_quasi": [
+        [
+          0.14127889,
+          -0.13080635,
+          -0.13700986,
+          -0.02599783
+        ],
+        [
+          -0.13080635,
+          0.34071033,
+          0.12257911,
+          -0.00287149
+        ],
+        [
+          -0.13700986,
+          0.12257911,
+          0.16404049,
+          0.00363157
+        ],
+        [
+          -0.02599783,
+          -0.00287149,
+          0.00363157,
+          0.03382212
+        ]
+      ],
+      "inf_5_9y_base_per100k": 4788.61,
+      "inf_5_9y_resurg_per100k": 8553.55,
+      "inf_18_39y_base_per100k": 3567.65,
+      "inf_18_39y_resurg_per100k": 6405.43,
+      "inf_18_39y_base_stat_ci95": [
+        2554.11,
+        5034.83
+      ],
+      "inf_18_39y_base_total_ui95": [
+        1713.56,
+        5797.29
+      ],
+      "inf_18_39y_resurg_total_ui95": [
+        3850.05,
+        10231.7
+      ],
+      "resurgence_mult_total_ui95": [
+        1.306,
+        3.056
+      ]
+    },
+    "nominal_ecdc_strict_age_matched": {
+      "n_sero_obs": 16,
+      "loglik_unweighted": -715.402,
+      "chi2_sero": 14.37,
+      "df_sero": 12,
+      "phi_pearson": 1.198,
+      "psi_base": 0.015099,
+      "se_quasi_ln_psi_base": 0.221241,
+      "xi_adolescent": 0.635482,
+      "se_quasi_ln_xi_adolescent": 0.295576,
+      "xi_adult": 0.493279,
+      "se_quasi_ln_xi_adult": 0.231483,
+      "resurgence_foi_multiplier": 2.4978,
+      "se_quasi_ln_resurgence_mult": 0.20987,
+      "theta_hat": [
+        -4.1931164,
+        -0.4533721,
+        -0.706681,
+        0.9154221
+      ],
+      "cov_quasi": [
+        [
+          0.04894777,
+          -0.0278485,
+          -0.04003127,
+          -0.02862344
+        ],
+        [
+          -0.0278485,
+          0.087365,
+          0.02904654,
+          -0.00384466
+        ],
+        [
+          -0.04003127,
+          0.02904654,
+          0.05358423,
+          0.01490256
+        ],
+        [
+          -0.02862344,
+          -0.00384466,
+          0.01490256,
+          0.04404563
+        ]
+      ],
+      "inf_5_9y_base_per100k": 1321.8,
+      "inf_5_9y_resurg_per100k": 3269.02,
+      "inf_18_39y_base_per100k": 703.93,
+      "inf_18_39y_resurg_per100k": 1749.04,
+      "inf_18_39y_base_stat_ci95": [
+        528.37,
+        942.36
+      ],
+      "inf_18_39y_base_total_ui95": [
+        309.17,
+        1162.13
+      ],
+      "inf_18_39y_resurg_total_ui95": [
+        906.34,
+        2987.4
+      ],
+      "resurgence_mult_total_ui95": [
+        1.689,
+        4.705
+      ]
+    },
+    "serion_2008_strict_age_matched": {
+      "n_sero_obs": 16,
+      "loglik_unweighted": -715.402,
+      "chi2_sero": 14.37,
+      "df_sero": 12,
+      "phi_pearson": 1.198,
+      "psi_base": 0.044131,
+      "se_quasi_ln_psi_base": 0.221233,
+      "xi_adolescent": 0.635482,
+      "se_quasi_ln_xi_adolescent": 0.295571,
+      "xi_adult": 0.493279,
+      "se_quasi_ln_xi_adult": 0.231475,
+      "resurgence_foi_multiplier": 2.4978,
+      "se_quasi_ln_resurgence_mult": 0.209862,
+      "theta_hat": [
+        -3.1205936,
+        -0.453372,
+        -0.706681,
+        0.9154223
+      ],
+      "cov_quasi": [
+        [
+          0.0489439,
+          -0.02784715,
+          -0.0400274,
+          -0.0286202
+        ],
+        [
+          -0.02784715,
+          0.08736234,
+          0.02904446,
+          -0.00384457
+        ],
+        [
+          -0.0400274,
+          0.02904446,
+          0.05358051,
+          0.01489964
+        ],
+        [
+          -0.0286202,
+          -0.00384457,
+          0.01489964,
+          0.04404224
+        ]
+      ],
+      "inf_5_9y_base_per100k": 3814.4,
+      "inf_5_9y_resurg_per100k": 9257.27,
+      "inf_18_39y_base_per100k": 2043.52,
+      "inf_18_39y_resurg_per100k": 5026.51,
+      "inf_18_39y_base_stat_ci95": [
+        1529.72,
+        2682.18
+      ],
+      "inf_18_39y_base_total_ui95": [
+        859.02,
+        3318.02
+      ],
+      "inf_18_39y_resurg_total_ui95": [
+        2564.02,
+        8403.7
+      ],
+      "resurgence_mult_total_ui95": [
+        1.715,
+        4.768
+      ]
+    },
+    "nominal_ecdc_equal_strata_resurg": {
+      "n_sero_obs": 32,
+      "loglik_unweighted": -3444.177,
+      "chi2_sero": 148.81,
+      "df_sero": 28,
+      "phi_pearson": 5.315,
+      "psi_base": 0.017561,
+      "se_quasi_ln_psi_base": 0.372777,
+      "xi_adolescent": 0.481906,
+      "se_quasi_ln_xi_adolescent": 0.591073,
+      "xi_adult": 0.758448,
+      "se_quasi_ln_xi_adult": 0.391105,
+      "resurgence_foi_multiplier": 1.7775,
+      "se_quasi_ln_resurgence_mult": 0.187486,
+      "theta_hat": [
+        -4.0420998,
+        -0.7300066,
+        -0.2764817,
+        0.5751801
+      ],
+      "cov_quasi": [
+        [
+          0.13896277,
+          -0.13454618,
+          -0.13075608,
+          -0.03068968
+        ],
+        [
+          -0.13454618,
+          0.34936681,
+          0.12489999,
+          -0.00200656
+        ],
+        [
+          -0.13075608,
+          0.12489999,
+          0.1529633,
+          0.00896919
+        ],
+        [
+          -0.03068968,
+          -0.00200656,
+          0.00896919,
+          0.03515112
+        ]
+      ],
+      "inf_5_9y_base_per100k": 1535.61,
+      "inf_5_9y_resurg_per100k": 2713.17,
+      "inf_18_39y_base_per100k": 1255.28,
+      "inf_18_39y_resurg_per100k": 2220.31
+    },
+    "serion_2008_equal_strata_resurg": {
+      "n_sero_obs": 32,
+      "loglik_unweighted": -3444.177,
+      "chi2_sero": 148.81,
+      "df_sero": 28,
+      "phi_pearson": 5.315,
+      "psi_base": 0.051325,
+      "se_quasi_ln_psi_base": 0.37278,
+      "xi_adolescent": 0.481905,
+      "se_quasi_ln_xi_adolescent": 0.591045,
+      "xi_adult": 0.758446,
+      "se_quasi_ln_xi_adult": 0.391107,
+      "resurgence_foi_multiplier": 1.7775,
+      "se_quasi_ln_resurgence_mult": 0.18749,
+      "theta_hat": [
+        -2.9695753,
+        -0.7300083,
+        -0.2764834,
+        0.5751799
+      ],
+      "cov_quasi": [
+        [
+          0.13896527,
+          -0.1345341,
+          -0.13075769,
+          -0.03069323
+        ],
+        [
+          -0.1345341,
+          0.34933407,
+          0.12488628,
+          -0.00200465
+        ],
+        [
+          -0.13075769,
+          0.12488628,
+          0.1529646,
+          0.00897223
+        ],
+        [
+          -0.03069323,
+          -0.00200465,
+          0.00897223,
+          0.03515253
+        ]
+      ],
+      "inf_5_9y_base_per100k": 4422.27,
+      "inf_5_9y_resurg_per100k": 7724.79,
+      "inf_18_39y_base_per100k": 3624.77,
+      "inf_18_39y_resurg_per100k": 6351.82
+    }
+  },
+  "age_varying_resurgence_lrt": {
+    "nominal_ecdc": {
+      "shared_M_resurg": 2.498,
+      "age_specific_M_5_9y": 2.581,
+      "age_specific_M_10_17y": 2.246,
+      "age_specific_M_18_39y": 2.835,
+      "age_specific_M_40_64y": 1.24,
+      "lrt_chi2_df3": 1.551,
+      "lrt_p_value": 0.6705,
+      "quasi_F_p_value": 0.7354,
+      "interpretation": "Age-invariant M_resurg is an explicit structural parsimony assumption; point estimates vary across age (1.24x to 3.78x) though LRT does not reject homogeneity on the 4 strictly age-matched resurgence strata."
+    },
+    "serion_2008_scaled": {
+      "shared_M_resurg": 2.498,
+      "age_specific_M_5_9y": 2.581,
+      "age_specific_M_10_17y": 2.246,
+      "age_specific_M_18_39y": 2.835,
+      "age_specific_M_40_64y": 1.24,
+      "lrt_chi2_df3": 1.551,
+      "lrt_p_value": 0.6705,
+      "quasi_F_p_value": 0.7354,
+      "interpretation": "Age-invariant M_resurg is an explicit structural parsimony assumption; point estimates vary across age (1.24x to 3.78x) though LRT does not reject homogeneity on the 4 strictly age-matched resurgence strata."
+    }
+  },
+  "dai2025_infant_hospitalization": {
+    "yiwu_0_2m": {
+      "cases": 11,
+      "resident_pop": 3836,
+      "effective_pop": 3200.76,
+      "rate_per100k": 343.67,
+      "poisson_ci95": [
+        171.56,
+        614.92
+      ]
+    },
+    "yiwu_3_11m": {
+      "cases": 14,
+      "resident_pop": 9902,
+      "effective_pop": 8383.28,
+      "rate_per100k": 167.0,
+      "poisson_ci95": [
+        91.3,
+        280.2
+      ]
+    },
+    "yiwu_lt1y_t2sum": {
+      "cases": 25,
+      "resident_pop": 13738,
+      "effective_pop": 11584.04,
+      "rate_per100k": 215.81,
+      "poisson_ci95": [
+        139.66,
+        318.58
+      ]
+    },
+    "yiwu_ratio_0_2m_vs_3_11m": 2.058,
+    "yongcheng_0_2m": {
+      "cases": 5,
+      "resident_pop": 3193,
+      "effective_pop": 2711.81,
+      "rate_per100k": 184.38,
+      "poisson_ci95": [
+        59.87,
+        430.28
+      ]
+    },
+    "yongcheng_3_11m": {
+      "cases": 15,
+      "resident_pop": 7800,
+      "effective_pop": 6504.91,
+      "rate_per100k": 230.59,
+      "poisson_ci95": [
+        129.06,
+        380.33
+      ]
+    },
+    "yongcheng_lt1y_t2sum": {
+      "cases": 20,
+      "resident_pop": 10993,
+      "effective_pop": 9216.73,
+      "rate_per100k": 217.0,
+      "poisson_ci95": [
+        132.55,
+        335.13
+      ]
+    },
+    "yongcheng_ratio_0_2m_vs_3_11m": 0.8,
+    "two_city_pooled_0_2m": {
+      "cases": 16,
+      "resident_pop": 7029,
+      "effective_pop": 5912.57,
+      "rate_per100k": 270.61,
+      "poisson_ci95": [
+        154.68,
+        439.45
+      ]
+    },
+    "two_city_pooled_3_11m": {
+      "cases": 29,
+      "resident_pop": 17702,
+      "effective_pop": 14888.19,
+      "rate_per100k": 194.79,
+      "poisson_ci95": [
+        130.45,
+        279.74
+      ]
+    },
+    "two_city_pooled_lt1y_t2sum": {
+      "cases": 45,
+      "resident_pop": 24731,
+      "effective_pop": 20800.76,
+      "rate_per100k": 216.34,
+      "poisson_ci95": [
+        157.8,
+        289.48
+      ]
+    },
+    "two_city_pooled_ratio_0_2m_vs_3_11m": 1.389,
+    "yiwu_lt1y_t3_poisson_ci95": [
+      139.55,
+      318.32
+    ],
+    "yiwu_lt1y_actual_coverage_pct": 84.39,
+    "yiwu_1y_zero_case_poisson_upper95": 22.5,
+    "yongcheng_lt1y_actual_coverage_pct": 83.59,
+    "yiwu_same_city_cond_hosp_given_sym": {
+      "lt3m_pct": 63.1,
+      "lt3m_cri95": [
+        51.5,
+        86.1
+      ],
+      "m3_11_pooled_pct": 22.45,
+      "m3_11_inpatient_n": 16.7,
+      "m3_11_community_sym_n": 74.4,
+      "lt1y_broad_inpatient_over_sym_pct": 25.87
+    },
+    "hospital_confirmed_infant_benchmarks": {
+      "cai2025_lt3m_admit": {
+        "k": 227,
+        "n": 426,
+        "pct": 53.29
+      },
+      "cai2025_lt3m_icu": {
+        "k": 32,
+        "n": 426,
+        "pct": 7.51
+      },
+      "cai2025_3_11m_admit": {
+        "k": 290,
+        "n": 1001,
+        "pct": 28.97
+      },
+      "xu2025_hubei_lt3m_admit_known": {
+        "k": 48,
+        "n": 90,
+        "pct": 53.33
+      },
+      "xu2025_hubei_3_11m_admit_known": {
+        "k": 39,
+        "n": 252,
+        "pct": 15.48
+      }
+    },
+    "peak_single_month_both_cities": {
+      "month": "4 m",
+      "yiwu_rate_per100k": 636.09,
+      "yongcheng_rate_per100k": 724.77
+    }
+  },
+  "identifiability_regimes": {
+    "S1_SingleCutoff_FreeBg_Nominal": {
+      "mle_inf_per100k": 20.0,
+      "mle_b0_pct": 1.4306,
+      "empirical_phi_pearson": 1.003,
+      "unweighted_ci95_inf_per100k": [
+        20.0,
+        1038.87
+      ],
+      "quasi_ci95_inf_per100k": [
+        20.0,
+        1038.87
+      ],
+      "quasi_ci95_cross_source_ratio": [
+        738.1,
+        38344.9
+      ],
+      "grid_min_inf_per100k": 20.0,
+      "exact_flat_ridge_upper_inf_per100k": 806.6,
+      "pooled_18_39_ge100_k": 43,
+      "pooled_18_39_ge100_n": 2932,
+      "note": "Exact flat ridge spans [0, exact_flat_ridge_upper_inf_per100k]; lower CI value reflects scan grid start."
+    },
+    "S2_MultiSero_Nominal_FixedBg": {
+      "mle_inf_per100k": 1235.26,
+      "mle_b0_pct": 0.25,
+      "empirical_phi_pearson": 5.206,
+      "unweighted_ci95_inf_per100k": [
+        1082.33,
+        1383.75
+      ],
+      "quasi_ci95_inf_per100k": [
+        881.72,
+        1697.61
+      ],
+      "quasi_ci95_cross_source_ratio": [
+        32544.4,
+        62659.2
+      ],
+      "grid_min_inf_per100k": 20.0
+    },
+    "S3a_PlusYiwu_FlatS_Nominal": {
+      "mle_inf_per100k": 1235.26,
+      "mle_b0_pct": 0.25,
+      "empirical_phi_pearson": 5.206,
+      "unweighted_ci95_inf_per100k": [
+        1082.33,
+        1383.75
+      ],
+      "quasi_ci95_inf_per100k": [
+        881.72,
+        1697.61
+      ],
+      "quasi_ci95_cross_source_ratio": [
+        32544.4,
+        62659.2
+      ],
+      "grid_min_inf_per100k": 20.0
+    },
+    "S3b_PlusYiwu_WeakPriorS_Nominal": {
+      "mle_inf_per100k": 1275.0,
+      "mle_b0_pct": 0.25,
+      "empirical_phi_pearson": 5.206,
+      "unweighted_ci95_inf_per100k": [
+        1127.59,
+        1441.54
+      ],
+      "quasi_ci95_inf_per100k": [
+        881.72,
+        1697.61
+      ],
+      "quasi_ci95_cross_source_ratio": [
+        32544.4,
+        62659.2
+      ],
+      "grid_min_inf_per100k": 20.0
+    },
+    "S4a_MultiSero_FreeBg_Nominal": {
+      "mle_inf_per100k": 1127.59,
+      "mle_b0_pct": 0.4131,
+      "empirical_phi_pearson": 5.206,
+      "unweighted_ci95_inf_per100k": [
+        438.63,
+        1564.38
+      ],
+      "quasi_ci95_inf_per100k": [
+        45.58,
+        1842.07
+      ],
+      "quasi_ci95_cross_source_ratio": [
+        1682.5,
+        67991.3
+      ],
+      "grid_min_inf_per100k": 20.0
+    },
+    "S4b_MultiSero_Serion2008_FixedBg": {
+      "mle_inf_per100k": 3567.65,
+      "mle_b0_pct": 0.25,
+      "empirical_phi_pearson": 5.206,
+      "unweighted_ci95_inf_per100k": [
+        3126.62,
+        3985.79
+      ],
+      "quasi_ci95_inf_per100k": [
+        2552.02,
+        4875.04
+      ],
+      "quasi_ci95_cross_source_ratio": [
+        94196.0,
+        179939.2
+      ],
+      "grid_min_inf_per100k": 20.0
+    }
+  },
+  "mle_alignment_check": {
+    "nominal_pyramid_vs_profile_diff": 0.0,
+    "serion_pyramid_vs_profile_diff": 0.0,
+    "aligned_pass": true
+  },
+  "symptomatic_prior_sensitivity_summary": {
+    "nominal_ecdc_adult_s_prior_0.3_to_3.0pct_range_inf18_39": [
+      1228.25,
+      1277.8
+    ],
+    "nominal_ecdc_adult_s_prior_0.3_to_3.0pct_profiled_s_pct": [
+      1.329,
+      1.41
+    ],
+    "serion_2008_adult_s_prior_0.3_to_3.0pct_range_inf18_39": [
+      3459.49,
+      3599.71
+    ],
+    "serion_2008_adult_s_prior_0.3_to_3.0pct_profiled_s_pct": [
+      0.476,
+      0.505
+    ]
+  }
+}

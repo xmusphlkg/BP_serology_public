@@ -1,0 +1,6 @@
+age_group,month_lo,month_hi,month_mid,estimated_inpatient_cases_n,estimated_community_cases_n,resident_population_n,hosp_rate_per100k,sym_rate_per100k
+<3 m,0.0,3.0,1.5,13.2,20.9,3836,344.11,544.84
+3 m,3.0,4.0,3.5,5.8,9.4,1151,503.91,816.68
+4 m,4.0,5.0,4.5,7.3,13.8,1141,639.79,1209.47
+5 m,5.0,6.0,5.5,3.6,12.0,1159,310.61,1035.38
+6–11 m,6.0,12.0,9.0,0.0,39.2,6451,0.0,607.66

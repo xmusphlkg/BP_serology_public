@@ -1,0 +1,6 @@
+{
+  "url": "https://api.openalex.org/works?filter=title.search%3Apertussis%2Ctitle.search%3Aseroprevalence%7Cseroepidemiology%7Cserosurvey%7Cserosurveillance%7Cseroepidemiological%7Cseropositivity&per_page=200&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Clanguage%2Cids%2Cabstract_inverted_index%2Cprimary_location%2Ctype%2Cauthorships%2Cbiblio&page=2",
+  "status": 200,
+  "retrieved_utc": "2026-12-11T01:30:40+00:00",
+  "sha256": "cad6fa98b065d12bb27699426eb83b5242c21182e5caa8c56ef4bc25fb2ce47e"
+}

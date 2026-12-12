@@ -1,0 +1,250 @@
+{
+  "netherlands_ridge_transfer": {
+    "n_ridge_cells": 9,
+    "n_unique_dr_eta_pairs": 6,
+    "contact_matrix_source": "Prem et al. 2021 PLOS Comput Biol (NLD 16x16 home/school/work/others)",
+    "r0_per_beta": 202.0496,
+    "R0_range": [
+      10.08,
+      10.75
+    ],
+    "rho_nld_pct_range": [
+      8.12,
+      10.37
+    ],
+    "monthly_log_corr_range": [
+      0.9537,
+      0.9562
+    ],
+    "pred_2025_collapse_pct_range": [
+      -94.47,
+      -93.74
+    ],
+    "obs_2025_collapse_pct": -98.17,
+    "pred_2yr_cum_all_age_pct_range": [
+      4.83,
+      8.1
+    ],
+    "obs_2yr_cum_all_age_pct": 6.3,
+    "pred_2yr_cum_6_18y_pct_range": [
+      10.77,
+      13.9
+    ],
+    "obs_2yr_cum_6_18y_pct": 35.4,
+    "pienter3_6_18y_obs_ge100_pct": 10.95,
+    "oct24_6_18y_obs_ge100_pct": 3.15,
+    "oct24_6_18y_obs_ge50_pct": 14.25,
+    "oct24_6_18y_n_participants": 64,
+    "static_cat_oct24_6_18y_ann_pct": 5.13,
+    "const_ppv_oct24_6_18y_ann_pct": 2.07,
+    "obs_12m_resurg_6_18y_pct": 28.1
+  },
+  "pienter3_platform_anchored_sensitivity": {
+    "calibration_target": "Single scalar Dutch RIVM-MIA-to-Serion log-hazard offset delta_MIA fitted by Binomial MLE solely to pre-pandemic PIENTER-3 (2016/2017, 4 age strata >=100 IU/mL, N=4,963); 100% of 2022\u20132024 longitudinal & Oct 2024 cross-sectional serology held out",
+    "delta_mia_log_offset_range": [
+      1.2065,
+      1.554
+    ],
+    "delta_mia_log_offset_mean": 1.3844,
+    "mia_to_serion_hazard_mult_range": [
+      3.342,
+      4.73
+    ],
+    "mia_to_serion_hazard_mult_mean": 4.032,
+    "pienter3_2016_2017_mae_ge100_pp": {
+      "raw_zero_refit": 4.72,
+      "pienter3_anchored": 1.12
+    },
+    "pienter3_2016_2017_mae_ge50_pp": {
+      "raw_zero_refit": 11.07,
+      "pienter3_anchored": 3.12
+    },
+    "heldout_oct2024_mae_ge100_pp": {
+      "raw_zero_refit": 2.04,
+      "pienter3_anchored": 9.73
+    },
+    "heldout_oct2024_mae_ge50_pp": {
+      "raw_zero_refit": 4.62,
+      "pienter3_anchored": 8.08
+    },
+    "pienter3_2016_2017_by_age_ridge_mean": {
+      "6-18y": {
+        "obs_ge100_pct": 10.95,
+        "raw_pred_ge100_pct": 3.07,
+        "pienter3_anchored_pred_ge100_pct": 10.95,
+        "obs_ge50_pct": 21.38,
+        "raw_pred_ge50_pct": 5.91,
+        "pienter3_anchored_pred_ge50_pct": 20.7,
+        "raw_dynamic_ppv_lt1y_pct": 13.69,
+        "anchored_dynamic_ppv_lt1y_pct": 14.52
+      },
+      "19-39y": {
+        "obs_ge100_pct": 4.05,
+        "raw_pred_ge100_pct": 1.73,
+        "pienter3_anchored_pred_ge100_pct": 5.97,
+        "obs_ge50_pct": 9.7,
+        "raw_pred_ge50_pct": 3.03,
+        "pienter3_anchored_pred_ge50_pct": 10.77,
+        "raw_dynamic_ppv_lt1y_pct": 10.28,
+        "anchored_dynamic_ppv_lt1y_pct": 11.54
+      },
+      "40-59y": {
+        "obs_ge100_pct": 5.6,
+        "raw_pred_ge100_pct": 1.5,
+        "pienter3_anchored_pred_ge100_pct": 5.08,
+        "obs_ge50_pct": 13.3,
+        "raw_pred_ge50_pct": 2.61,
+        "pienter3_anchored_pred_ge50_pct": 9.23,
+        "raw_dynamic_ppv_lt1y_pct": 10.22,
+        "anchored_dynamic_ppv_lt1y_pct": 11.69
+      },
+      "60+y": {
+        "obs_ge100_pct": 5.71,
+        "raw_pred_ge100_pct": 1.13,
+        "pienter3_anchored_pred_ge100_pct": 3.67,
+        "obs_ge50_pct": 13.4,
+        "raw_pred_ge50_pct": 1.95,
+        "pienter3_anchored_pred_ge50_pct": 6.75,
+        "raw_dynamic_ppv_lt1y_pct": 10.23,
+        "anchored_dynamic_ppv_lt1y_pct": 12.27
+      }
+    },
+    "heldout_oct2024_by_age_ridge_mean": {
+      "6-18y": {
+        "obs_ge100_pct": 3.15,
+        "raw_pred_ge100_pct": 5.75,
+        "pienter3_anchored_pred_ge100_pct": 20.2,
+        "obs_ge50_pct": 14.25,
+        "raw_pred_ge50_pct": 8.51,
+        "pienter3_anchored_pred_ge50_pct": 28.86,
+        "obs_50_100_pct": 11.1,
+        "obs_longitudinal_2yr_pct": 35.4,
+        "pred_longitudinal_2yr_shedding_pct": 12.44,
+        "pred_longitudinal_2yr_serojump_pct": 15.17,
+        "raw_dynamic_ppv_lt1y_pct": 48.38,
+        "anchored_dynamic_ppv_lt1y_pct": 49.72
+      },
+      "19-39y": {
+        "obs_ge100_pct": 0.94,
+        "raw_pred_ge100_pct": 3.52,
+        "pienter3_anchored_pred_ge100_pct": 12.52,
+        "obs_ge50_pct": 6.34,
+        "raw_pred_ge50_pct": 4.82,
+        "pienter3_anchored_pred_ge50_pct": 17.07,
+        "obs_50_100_pct": 5.4,
+        "obs_longitudinal_2yr_pct": 1.6,
+        "pred_longitudinal_2yr_shedding_pct": 5.07,
+        "pred_longitudinal_2yr_serojump_pct": 8.26,
+        "raw_dynamic_ppv_lt1y_pct": 30.36,
+        "anchored_dynamic_ppv_lt1y_pct": 32.08
+      },
+      "40-59y": {
+        "obs_ge100_pct": 3.24,
+        "raw_pred_ge100_pct": 3.11,
+        "pienter3_anchored_pred_ge100_pct": 10.99,
+        "obs_ge50_pct": 8.73,
+        "raw_pred_ge50_pct": 4.23,
+        "pienter3_anchored_pred_ge50_pct": 14.97,
+        "obs_50_100_pct": 5.49,
+        "obs_longitudinal_2yr_pct": 0.9,
+        "pred_longitudinal_2yr_shedding_pct": 4.6,
+        "pred_longitudinal_2yr_serojump_pct": 7.26,
+        "raw_dynamic_ppv_lt1y_pct": 31.35,
+        "anchored_dynamic_ppv_lt1y_pct": 33.38
+      },
+      "60+y": {
+        "obs_ge100_pct": 5.03,
+        "raw_pred_ge100_pct": 2.17,
+        "pienter3_anchored_pred_ge100_pct": 7.55,
+        "obs_ge50_pct": 9.69,
+        "raw_pred_ge50_pct": 2.96,
+        "pienter3_anchored_pred_ge50_pct": 10.42,
+        "obs_50_100_pct": 4.66,
+        "obs_longitudinal_2yr_pct": 0.0,
+        "pred_longitudinal_2yr_shedding_pct": 3.37,
+        "pred_longitudinal_2yr_serojump_pct": 4.97,
+        "raw_dynamic_ppv_lt1y_pct": 33.22,
+        "anchored_dynamic_ppv_lt1y_pct": 36.41
+      }
+    },
+    "heldout_longitudinal_5wave_all_ages_ridge_mean": [
+      {
+        "survey_label": "Wave 1->2 (Nov 2022 - Apr 2023)",
+        "age_group": "2-87y",
+        "obs_weighted_pct": 0.6,
+        "obs_ci95_pct": [
+          0.0,
+          1.3
+        ],
+        "pred_shedding_inf_pct": 0.01,
+        "pred_total_serojump_pct": 0.01
+      },
+      {
+        "survey_label": "Wave 2->3 (Apr 2023 - Nov 2023)",
+        "age_group": "2-87y",
+        "obs_weighted_pct": 1.4,
+        "obs_ci95_pct": [
+          0.3,
+          2.6
+        ],
+        "pred_shedding_inf_pct": 0.82,
+        "pred_total_serojump_pct": 1.09
+      },
+      {
+        "survey_label": "Wave 3->4 (Nov 2023 - Apr 2024)",
+        "age_group": "2-87y",
+        "obs_weighted_pct": 3.5,
+        "obs_ci95_pct": [
+          2.0,
+          4.9
+        ],
+        "pred_shedding_inf_pct": 2.79,
+        "pred_total_serojump_pct": 3.78
+      },
+      {
+        "survey_label": "Wave 4->5 (Apr 2024 - Oct 2024)",
+        "age_group": "2-87y",
+        "obs_weighted_pct": 1.5,
+        "obs_ci95_pct": [
+          0.1,
+          3.0
+        ],
+        "pred_shedding_inf_pct": 3.35,
+        "pred_total_serojump_pct": 4.72
+      },
+      {
+        "survey_label": "Cumulative 2-yr (Nov 2022 - Oct 2024)",
+        "age_group": "2-87y",
+        "obs_weighted_pct": 6.3,
+        "obs_ci95_pct": [
+          4.4,
+          8.2
+        ],
+        "pred_shedding_inf_pct": 6.66,
+        "pred_total_serojump_pct": 9.16
+      }
+    ],
+    "mechanistic_longitudinal_invariance_note": "Cross-sectional assay-platform calibration delta_MIA rescales only the antibody-threshold detection hazard between RIVM MIA and Serion ELISA while leaving the underlying Dutch ODE shedding-infection incidence and 5-wave longitudinal predictions strictly invariant."
+  },
+  "yiwu_heldout_active_surveillance": {
+    "n_ridge_cells": 9,
+    "obs_all_age_per_100k": 108.3,
+    "obs_all_age_95cri": [
+      91.7,
+      126.4
+    ],
+    "pred_mle_all_age_per_100k": 104.06,
+    "pred_ridge_range_all_age_per_100k": [
+      104.06,
+      140.56
+    ],
+    "pred_eta0_rejected_all_age_per_100k": 236.17,
+    "obs_adult_20_59y_per_100k": 11.2,
+    "pred_mle_adult_18_64y_per_100k": 17.89,
+    "pred_eta0_rejected_adult_18_64y_per_100k": 135.27
+  },
+  "who_jrf_14_resurgence_countries_2025_collapse_pct_range": [
+    -98.17,
+    -55.78
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://api.openalex.org/works?filter=title.search%3Apertussis%2Ctitle_and_abstract.search%3AChina%7CChinese%2Ctitle.search%3Aantibody%7Cantibodies%7CIgG%7Cimmunity%7Cserological&per_page=200&cursor=%2A&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Clanguage%2Cids%2Cabstract_inverted_index%2Cprimary_location%2Ctype%2Cauthorships%2Cbiblio",
+  "status": 200,
+  "retrieved_utc": "2026-12-11T01:25:43+00:00",
+  "sha256": "d8f55b8055dc315084b5365db64a36316e15e567f84c5323557ee09cf56f6e23"
+}

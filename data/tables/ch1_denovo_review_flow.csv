@@ -1,0 +1,15 @@
+stage,category,count
+database_records_deduplicated,all,899
+citation_only_deduplicated,all,20
+database_decisions,exclude,386
+database_decisions,include,449
+database_decisions,linked_report,9
+database_decisions,pending,55
+citation_only_decisions,exclude,1
+citation_only_decisions,include,8
+citation_only_decisions,pending,11
+Ma2026_check,citation_only,19
+Ma2026_check,identified_in_search,145
+Zhu2024_check,citation_only,2
+Zhu2024_check,identified_in_search,37
+direct_structured_extraction,distinct_report_records,348

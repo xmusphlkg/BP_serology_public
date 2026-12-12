@@ -1,0 +1,342 @@
+{
+  "n_territories_total": 203,
+  "n_territories_sdi_mapped": 181,
+  "china_2021_inc": 0.6703,
+  "china_2021_daly": 0.3225,
+  "china_2020_2021_forecast_ratio": 3.5187,
+  "global_2020_2021_forecasted_cases_sum": 933244.2,
+  "global_2020_2021_observed_cases_sum": 388171.5,
+  "global_2020_2021_case_ratio": 2.4,
+  "n_territories_aapc_1990_2019_gt0": 37,
+  "n_territories_aapc_1990_2019_sig_gt0": 23,
+  "n_territories_apc_2009_2019_gt0": 84,
+  "n_territories_apc_2009_2019_sig_gt0": 67,
+  "aggregate_sdi_inequality": {
+    "incidence_rate": {
+      "low_1990": 34.85,
+      "high_1990": 7.14,
+      "diff_1990": 27.71,
+      "ratio_1990": 4.88,
+      "low_2019": 18.59,
+      "high_2019": 3.96,
+      "diff_2019": 14.63,
+      "ratio_2019": 4.69,
+      "low_2021": 8.46,
+      "high_2021": 0.39,
+      "diff_2021": 8.07,
+      "ratio_2021": 21.69,
+      "low_2021_vs_2019_retain": 0.4551,
+      "high_2021_vs_2019_retain": 0.0985,
+      "pandemic_asymmetry_multiplier": 4.62,
+      "check_ratio19_times_asym": 21.69
+    },
+    "dalys_rate": {
+      "low_1990": 26.44,
+      "high_1990": 0.32,
+      "diff_1990": 26.12,
+      "ratio_1990": 82.62,
+      "low_2019": 10.77,
+      "high_2019": 0.08,
+      "diff_2019": 10.69,
+      "ratio_2019": 134.62,
+      "low_2021": 4.62,
+      "high_2021": 0.02,
+      "diff_2021": 4.6,
+      "ratio_2021": 231.0,
+      "low_2021_vs_2019_retain": 0.429,
+      "high_2021_vs_2019_retain": 0.25,
+      "pandemic_asymmetry_multiplier": 1.72,
+      "check_ratio19_times_asym": 231.0
+    }
+  },
+  "national_181_sdi_tests": {
+    "inc_2021": {
+      "kruskal_H": 71.5989,
+      "kruskal_p": 1.0431404084409358e-14,
+      "spearman_rho": -0.6001,
+      "spearman_p": 4.318502482123113e-19,
+      "ols_log_scale": true,
+      "slope_per_sdi_tier": -0.9409,
+      "se_hc3": 0.0882,
+      "p_hc3": 0.0,
+      "r2": 0.352,
+      "by_quintile": {
+        "Low SDI": {
+          "n": 32,
+          "median": 4.901,
+          "q25": 3.1734,
+          "q75": 8.9637
+        },
+        "Low-middle SDI": {
+          "n": 39,
+          "median": 1.4318,
+          "q25": 0.4148,
+          "q75": 2.9659
+        },
+        "Middle SDI": {
+          "n": 35,
+          "median": 0.4355,
+          "q25": 0.0557,
+          "q75": 2.1343
+        },
+        "High-middle SDI": {
+          "n": 43,
+          "median": 0.1222,
+          "q25": 0.0709,
+          "q75": 0.3627
+        },
+        "High SDI": {
+          "n": 32,
+          "median": 0.1519,
+          "q25": 0.0448,
+          "q75": 0.3378
+        }
+      },
+      "mult_per_sdi_tier": 0.3903,
+      "pct_change_per_sdi_tier": -60.97
+    },
+    "daly_2021": {
+      "kruskal_H": 89.7182,
+      "kruskal_p": 1.5113630176480434e-18,
+      "spearman_rho": -0.6947,
+      "spearman_p": 2.054041906220992e-27,
+      "ols_log_scale": true,
+      "slope_per_sdi_tier": -1.727,
+      "se_hc3": 0.1137,
+      "p_hc3": 0.0,
+      "r2": 0.4743,
+      "by_quintile": {
+        "Low SDI": {
+          "n": 32,
+          "median": 2.763,
+          "q25": 1.6307,
+          "q75": 5.8005
+        },
+        "Low-middle SDI": {
+          "n": 39,
+          "median": 0.4711,
+          "q25": 0.095,
+          "q75": 3.4907
+        },
+        "Middle SDI": {
+          "n": 35,
+          "median": 0.0602,
+          "q25": 0.004,
+          "q75": 0.3341
+        },
+        "High-middle SDI": {
+          "n": 43,
+          "median": 0.0062,
+          "q25": 0.0009,
+          "q75": 0.1196
+        },
+        "High SDI": {
+          "n": 32,
+          "median": 0.0024,
+          "q25": 0.0006,
+          "q75": 0.0117
+        }
+      },
+      "mult_per_sdi_tier": 0.1778,
+      "pct_change_per_sdi_tier": -82.22
+    },
+    "aapc_1990_2019": {
+      "kruskal_H": 3.7361,
+      "kruskal_p": 0.4428922959577568,
+      "spearman_rho": 0.0949,
+      "spearman_p": 0.20376292249503913,
+      "ols_log_scale": false,
+      "slope_per_sdi_tier": 0.2243,
+      "se_hc3": 0.1558,
+      "p_hc3": 0.15163448527104073,
+      "r2": 0.0103,
+      "by_quintile": {
+        "Low SDI": {
+          "n": 32,
+          "median": -2.02,
+          "q25": -3.6175,
+          "q75": -0.89
+        },
+        "Low-middle SDI": {
+          "n": 39,
+          "median": -1.89,
+          "q25": -3.36,
+          "q75": -0.72
+        },
+        "Middle SDI": {
+          "n": 35,
+          "median": -1.2,
+          "q25": -3.75,
+          "q75": -0.48
+        },
+        "High-middle SDI": {
+          "n": 43,
+          "median": -1.64,
+          "q25": -2.52,
+          "q75": 0.075
+        },
+        "High SDI": {
+          "n": 32,
+          "median": -2.315,
+          "q25": -3.7075,
+          "q75": -0.0625
+        }
+      }
+    },
+    "apc_2009_2019": {
+      "kruskal_H": 3.3218,
+      "kruskal_p": 0.505478529503774,
+      "spearman_rho": 0.1308,
+      "spearman_p": 0.07921832169001472,
+      "ols_log_scale": false,
+      "slope_per_sdi_tier": 0.6256,
+      "se_hc3": 0.2933,
+      "p_hc3": 0.03427206603685984,
+      "r2": 0.021,
+      "by_quintile": {
+        "Low SDI": {
+          "n": 32,
+          "median": -1.605,
+          "q25": -4.0575,
+          "q75": 0.2975
+        },
+        "Low-middle SDI": {
+          "n": 39,
+          "median": -1.2,
+          "q25": -4.605,
+          "q75": 2.95
+        },
+        "Middle SDI": {
+          "n": 35,
+          "median": -0.86,
+          "q25": -3.57,
+          "q75": 1.53
+        },
+        "High-middle SDI": {
+          "n": 43,
+          "median": -0.44,
+          "q25": -2.425,
+          "q75": 2.45
+        },
+        "High SDI": {
+          "n": 32,
+          "median": -0.43,
+          "q25": -3.0625,
+          "q75": 2.05
+        }
+      }
+    },
+    "apc_2019_2021": {
+      "kruskal_H": 51.1756,
+      "kruskal_p": 2.051323218301036e-10,
+      "spearman_rho": -0.4921,
+      "spearman_p": 1.977094540970669e-12,
+      "ols_log_scale": false,
+      "slope_per_sdi_tier": -8.7933,
+      "se_hc3": 1.04,
+      "p_hc3": 9.547918011776346e-15,
+      "r2": 0.2603,
+      "by_quintile": {
+        "Low SDI": {
+          "n": 32,
+          "median": -36.37,
+          "q25": -43.3825,
+          "q75": -26.29
+        },
+        "Low-middle SDI": {
+          "n": 39,
+          "median": -54.13,
+          "q25": -76.81,
+          "q75": -42.005
+        },
+        "Middle SDI": {
+          "n": 35,
+          "median": -73.14,
+          "q25": -87.26,
+          "q75": -50.92
+        },
+        "High-middle SDI": {
+          "n": 43,
+          "median": -79.11,
+          "q25": -84.725,
+          "q75": -73.72
+        },
+        "High SDI": {
+          "n": 32,
+          "median": -75.615,
+          "q25": -85.505,
+          "q75": -68.52
+        }
+      }
+    },
+    "forecast_ratio_2020_2021": {
+      "kruskal_H": 35.3826,
+      "kruskal_p": 3.8761970292174205e-07,
+      "spearman_rho": 0.3734,
+      "spearman_p": 2.2595508308128986e-07,
+      "ols_log_scale": true,
+      "slope_per_sdi_tier": 0.2519,
+      "se_hc3": 0.0532,
+      "p_hc3": 4.408457507265595e-06,
+      "r2": 0.0761,
+      "by_quintile": {
+        "Low SDI": {
+          "n": 32,
+          "median": 2.1206,
+          "q25": 1.9575,
+          "q75": 2.3878
+        },
+        "Low-middle SDI": {
+          "n": 39,
+          "median": 3.9854,
+          "q25": 2.2945,
+          "q75": 7.865
+        },
+        "Middle SDI": {
+          "n": 35,
+          "median": 3.9533,
+          "q25": 2.3224,
+          "q75": 8.2896
+        },
+        "High-middle SDI": {
+          "n": 43,
+          "median": 3.8881,
+          "q25": 2.7893,
+          "q75": 15.1179
+        },
+        "High SDI": {
+          "n": 32,
+          "median": 3.7529,
+          "q25": 2.8425,
+          "q75": 10.8571
+        }
+      },
+      "mult_per_sdi_tier": 1.2865,
+      "pct_change_per_sdi_tier": 28.65
+    }
+  },
+  "nonlow_vs_low_sdi_forecast_ratio_mw": {
+    "nonlow_median": 3.92,
+    "nonlow_iqr": [
+      2.56,
+      8.84
+    ],
+    "low_median": 2.12,
+    "low_iqr": [
+      1.96,
+      2.39
+    ],
+    "mann_whitney_U": 3913.0,
+    "mann_whitney_p": 1.3159861978213092e-08
+  },
+  "multivariable_log_forecast_ratio_hc3": {
+    "beta_sdi_rank": 0.265,
+    "se_sdi_rank": 0.0532,
+    "p_sdi_rank": 1.4642065546688343e-06,
+    "mult_per_sdi_tier": 1.3034,
+    "beta_aapc_1990_2019": -0.0583,
+    "se_aapc_1990_2019": 0.03,
+    "p_aapc_1990_2019": 0.05394886662074061,
+    "r2": 0.0958
+  }
+}

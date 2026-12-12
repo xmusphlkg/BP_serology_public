@@ -1,0 +1,6 @@
+source_id,geography,sample_window,age_group,sample_n,anti_pt_threshold_iu_ml,anti_pt_positive_n,estimated_rate_percent,reported_notification_rate_per_100k,excess_incidence_metric,assay,notes
+S51,Jiangsu China,2019-06 to 2022-12,3-4,160,80,6,3.8,2.2,1728,quantitative ELISA anti-PT IgG,Published Table 1 analysis set
+S51,Jiangsu China,2019-06 to 2022-12,5-6,119,80,6,5.0,4.3,1175,quantitative ELISA anti-PT IgG,Published Table 1 analysis set
+S51,Jiangsu China,2019-06 to 2022-12,7-9,139,80,6,4.3,2.8,1550,quantitative ELISA anti-PT IgG,Published Table 1 analysis set
+S51,Jiangsu China,2019-06 to 2022-12,10-14,196,80,7,3.6,0.7,5492,quantitative ELISA anti-PT IgG,Published Table 1 analysis set
+S51,Jiangsu China,2019-06 to 2022-12,15+,780,80,48,6.2,0.2,25625,quantitative ELISA anti-PT IgG,Published Table 1 analysis set; combines adolescents and adults in the published table

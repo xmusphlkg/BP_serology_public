@@ -1,0 +1,34 @@
+{
+  "total_dual_reviewed": 324,
+  "percent_agreement": 98.46,
+  "cohens_kappa": 0.97,
+  "batch_metrics": {
+    "CN_BORDERLINE_AUDIT_2023_2026": {
+      "n": 21,
+      "percent_agreement": 100.0,
+      "cohens_kappa": 1.0
+    },
+    "CN_HISTORICAL_PRE2015": {
+      "n": 163,
+      "percent_agreement": 98.16,
+      "cohens_kappa": 0.9526
+    },
+    "CN_MODERN_2015_2026": {
+      "n": 73,
+      "percent_agreement": 97.26,
+      "cohens_kappa": 0.9175
+    },
+    "GLOBAL_POST2020_NEW": {
+      "n": 67,
+      "percent_agreement": 100.0,
+      "cohens_kappa": 1.0
+    }
+  },
+  "already_downloaded_fulltexts": 16,
+  "need_manual_p1_china_2023_2026": 30,
+  "need_manual_p2_china_2015_2022": 19,
+  "need_manual_p3_global_2020_2027": 11,
+  "need_manual_p4_china_pre2015": 125,
+  "checklist_xlsx": "data/serology/workbooks/need_manual_download_checklist.xlsx",
+  "checklist_md": "data/serology/literature_search/need_manual_download_checklist.md"
+}

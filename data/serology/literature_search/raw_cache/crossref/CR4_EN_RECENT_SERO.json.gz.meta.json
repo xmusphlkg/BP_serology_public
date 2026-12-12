@@ -1,0 +1,6 @@
+{
+  "url": "https://api.crossref.org/works?rows=100&query.title=pertussis+seroprevalence+seroepidemiology+IgG&filter=from-pub-date%3A2023-01-01",
+  "status": 200,
+  "retrieved_utc": "2026-12-11T01:26:34+00:00",
+  "sha256": "e266a2e3e9cd7a7b03db1ba0297fa49ff1d8e138fe32db190722aee71e71688d"
+}

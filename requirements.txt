@@ -1,0 +1,28 @@
+# Standalone BP_serology Pipeline Dependencies
+# Verified Runtime Environment:
+#   Python 3.13.5 (Linux x86_64)
+#   R 4.5.0 (Base R RK4 cross-verification + ggplot2 publication figures)
+
+# Python packages (pip install -r requirements.txt)
+numpy==2.2.4
+scipy==1.15.3
+pandas==2.2.3
+numba==0.61.2
+openpyxl==3.1.5
+PyYAML==6.0.2
+
+# Manuscript export (make docx) — optional, degrades gracefully if absent.
+# Requires pandoc >= 3 and prince (or weasyprint) for PDF output.
+PyMuPDF==1.28.2
+
+# R packages (detected in current R 4.5.0 environment):
+#   jsonlite==2.0.0   (Base R cross-verification JSON parsing)
+#   ggplot2==4.0.3    (Publication figures)
+#   readr==2.2.0      (Fast CSV ingestion)
+#   dplyr==1.2.1      (Data wrangling)
+#   tidyr==1.3.2      (Pivoting & tidying)
+#   tibble==3.3.1     (Data frames)
+#   scales==1.4.0     (Axis formatting)
+#   patchwork==1.3.2  (Multi-panel layout inspection)
+#   ggrepel==0.9.8    (Non-overlapping labels)
+#   rlang==1.3.0      (Tidy evaluation in standard map helper)

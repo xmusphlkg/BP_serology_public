@@ -1,0 +1,25 @@
+sample_size_N,design_id,design_label,annual_blood_draws,child_5_9y_rel_bias_pct,child_5_9y_rrmse_pct,child_5_9y_ci95_cov_pct,community_ge1y_rel_bias_pct,community_ge1y_rrmse_pct,community_ge1y_ci95_cov_pct,est_5_9y_policy_reduction_pct_true_7p3,sign_reversal_false_worsening_pct,false_alarm_sig_increase_pct,power_two_sided_alpha05_pct,null_type1_error_pct
+500,D1_single_cutoff_100_xsec,D1: Single-cutoff (>=100 IU/mL) cross-sectional,1.0N (1x PT-IgG),311.5,363.1,0.0,182.4,246.7,0.0,-57.4,94.3,39.0,0.0,5.7
+500,D2_multicutoff_4bin_xsec,"D2: Multi-cutoff 4-bin (<5, 5–40, 40–100, >=100) cross-sectional",1.0N (1x quantitative PT-IgG),73.5,140.5,2.7,18.8,113.7,81.7,-10.4,64.7,4.7,1.7,2.7
+500,D3_repeat_xsec_lagrangian_deconv,D3: Repeat cross-sectional Volterra deconvolution (registry vax prior),1.0N (1x quantitative PT-IgG),22.4,144.1,94.3,-16.2,96.5,94.0,9.3,34.7,1.0,7.3,4.3
+500,D4_paired_12m_dual_marker,"D4: 12-month paired sera (PT-IgG + Ttx-IgG + PT-IgA, N pairs)",2.0N draws (+ Ttx/IgA screen on jumps),-6.0,82.1,96.7,-15.4,58.0,99.3,-12.4,46.0,0.0,0.0,1.7
+500,D4b_paired_12m_equal_assay_cost,"D4b: 12-month paired sera (equal lab budget, N/2 pairs)",1.0N draws (N/2 pairs),-17.6,110.9,97.3,-20.3,79.6,99.3,-67.3,46.3,0.0,0.0,0.3
+500,D5_paired_6m_equal_annual_assays,"D5: 6-month semi-annual paired sera (equal budget, N/3 pairs x 2)",1.0N incremental draws (N/3 pairs x 3),-16.9,108.3,89.0,-18.0,81.6,98.0,-37.7,40.3,0.7,0.7,1.7
+1000,D1_single_cutoff_100_xsec,D1: Single-cutoff (>=100 IU/mL) cross-sectional,1.0N (1x PT-IgG),311.4,351.2,0.0,176.3,231.3,0.0,-54.6,98.7,56.0,0.0,5.3
+1000,D2_multicutoff_4bin_xsec,"D2: Multi-cutoff 4-bin (<5, 5–40, 40–100, >=100) cross-sectional",1.0N (1x quantitative PT-IgG),74.3,135.2,0.7,17.4,111.8,65.7,-10.6,71.7,8.0,1.3,4.0
+1000,D3_repeat_xsec_lagrangian_deconv,D3: Repeat cross-sectional Volterra deconvolution (registry vax prior),1.0N (1x quantitative PT-IgG),33.0,138.9,94.0,-12.3,90.6,94.0,8.9,30.0,1.0,5.0,7.0
+1000,D4_paired_12m_dual_marker,"D4: 12-month paired sera (PT-IgG + Ttx-IgG + PT-IgA, N pairs)",2.0N draws (+ Ttx/IgA screen on jumps),-7.2,62.0,93.0,-9.7,44.7,96.3,2.3,42.0,0.0,4.3,1.3
+1000,D4b_paired_12m_equal_assay_cost,"D4b: 12-month paired sera (equal lab budget, N/2 pairs)",1.0N draws (N/2 pairs),-11.7,79.9,95.3,-14.7,57.8,96.7,-18.5,39.0,0.3,1.3,1.7
+1000,D5_paired_6m_equal_annual_assays,"D5: 6-month semi-annual paired sera (equal budget, N/3 pairs x 2)",1.0N incremental draws (N/3 pairs x 3),-14.9,79.4,93.3,-13.4,64.4,95.7,-4.1,40.0,0.7,2.3,2.0
+2000,D1_single_cutoff_100_xsec,D1: Single-cutoff (>=100 IU/mL) cross-sectional,1.0N (1x PT-IgG),318.8,352.9,0.0,178.9,229.8,0.0,-54.8,99.0,66.0,0.0,6.7
+2000,D2_multicutoff_4bin_xsec,"D2: Multi-cutoff 4-bin (<5, 5–40, 40–100, >=100) cross-sectional",1.0N (1x quantitative PT-IgG),72.7,132.2,0.0,15.7,110.3,54.3,-8.1,70.7,3.7,0.3,5.0
+2000,D3_repeat_xsec_lagrangian_deconv,D3: Repeat cross-sectional Volterra deconvolution (registry vax prior),1.0N (1x quantitative PT-IgG),36.7,135.0,92.0,-7.3,89.1,93.0,13.5,29.3,0.0,6.7,5.7
+2000,D4_paired_12m_dual_marker,"D4: 12-month paired sera (PT-IgG + Ttx-IgG + PT-IgA, N pairs)",2.0N draws (+ Ttx/IgA screen on jumps),-5.7,44.7,94.3,-6.1,33.2,92.7,6.5,31.3,0.3,2.7,5.0
+2000,D4b_paired_12m_equal_assay_cost,"D4b: 12-month paired sera (equal lab budget, N/2 pairs)",1.0N draws (N/2 pairs),-12.7,62.3,90.7,-10.3,44.0,95.3,7.9,35.3,0.7,3.7,1.7
+2000,D5_paired_6m_equal_annual_assays,"D5: 6-month semi-annual paired sera (equal budget, N/3 pairs x 2)",1.0N incremental draws (N/3 pairs x 3),-9.6,55.6,94.7,-12.5,47.2,90.3,5.0,38.0,0.3,2.3,3.0
+5000,D1_single_cutoff_100_xsec,D1: Single-cutoff (>=100 IU/mL) cross-sectional,1.0N (1x PT-IgG),315.0,346.1,0.0,175.6,224.4,0.0,-51.0,98.7,72.0,0.0,7.7
+5000,D2_multicutoff_4bin_xsec,"D2: Multi-cutoff 4-bin (<5, 5–40, 40–100, >=100) cross-sectional",1.0N (1x quantitative PT-IgG),74.2,132.4,0.0,16.1,109.9,43.0,-9.1,73.3,8.3,1.0,4.0
+5000,D3_repeat_xsec_lagrangian_deconv,D3: Repeat cross-sectional Volterra deconvolution (registry vax prior),1.0N (1x quantitative PT-IgG),40.8,131.3,81.7,-4.5,85.2,93.3,10.9,26.7,0.7,6.0,3.3
+5000,D4_paired_12m_dual_marker,"D4: 12-month paired sera (PT-IgG + Ttx-IgG + PT-IgA, N pairs)",2.0N draws (+ Ttx/IgA screen on jumps),-3.7,31.5,91.0,-3.6,22.9,93.0,8.4,30.3,0.7,8.7,3.7
+5000,D4b_paired_12m_equal_assay_cost,"D4b: 12-month paired sera (equal lab budget, N/2 pairs)",1.0N draws (N/2 pairs),-4.1,40.9,95.0,-5.4,29.7,94.7,6.9,33.7,0.3,1.7,5.3
+5000,D5_paired_6m_equal_annual_assays,"D5: 6-month semi-annual paired sera (equal budget, N/3 pairs x 2)",1.0N incremental draws (N/3 pairs x 3),-10.7,40.4,89.0,-9.0,30.6,88.7,9.0,33.0,0.7,8.3,5.0

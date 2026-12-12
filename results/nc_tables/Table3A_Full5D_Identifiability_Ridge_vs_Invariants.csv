@@ -1,0 +1,13 @@
+panel_section,grid_rank_of_240,antibody_kernel,D_R_yr,eta_b,psi_boost,logL_joint,delta_logL,R0,capture_rho2024_pct,inferred_2024_infections_millions,hysteresis_D_2021_trough,hysteresis_D_2024_peak,hysteresis_D_2025_hangover_pred,ppv_18_39y_swing_fold,collapse_2025_over_2024_ratio
+95% Profile Confidence Set (dLogL >= -3.0),1,serion_2008,80.0,0.95,1.0,-1837.32,0.0,15.06,4.99,50.64,3.54,0.46,9.2,12.9,0.049
+95% Profile Confidence Set (dLogL >= -3.0),2,serion_2008,50.0,0.95,0.7,-1837.91,-0.59,13.83,4.05,65.09,3.41,0.45,8.07,12.66,0.054
+95% Profile Confidence Set (dLogL >= -3.0),3,serion_2008,50.0,0.85,0.7,-1838.45,-1.14,13.56,3.74,68.21,3.37,0.45,7.67,12.44,0.057
+95% Profile Confidence Set (dLogL >= -3.0),4,serion_2008,80.0,0.85,1.0,-1838.82,-1.5,14.63,4.57,53.91,3.29,0.45,8.45,10.83,0.052
+95% Profile Confidence Set (dLogL >= -3.0),5,serion_2008,50.0,0.95,1.0,-1838.99,-1.67,13.77,4.01,65.06,3.4,0.45,8.07,12.33,0.055
+95% Profile Confidence Set (dLogL >= -3.0),6,serion_2008,80.0,0.7,1.0,-1839.0,-1.68,14.34,4.11,59.08,3.45,0.44,8.03,11.98,0.054
+95% Profile Confidence Set (dLogL >= -3.0),7,serion_2008,50.0,0.85,1.0,-1839.16,-1.84,12.86,3.7,71.06,3.31,0.44,7.71,13.09,0.056
+95% Profile Confidence Set (dLogL >= -3.0),8,serion_2008,50.0,0.7,0.7,-1839.39,-2.07,12.41,3.24,78.93,3.35,0.43,7.3,11.93,0.059
+95% Profile Confidence Set (dLogL >= -3.0),9,serion_2008,50.0,0.7,1.0,-1840.12,-2.8,12.04,3.24,80.76,3.34,0.43,7.45,12.29,0.057
+Rejected Zero-Boosting Benchmark (eta_b = 0),34,serion_2008,50.0,0.0,0.0,-1846.2,-8.88,9.46,1.29,174.13,3.62,0.4,5.43,11.37,0.075
+Rejected Lifelong-Immunity Benchmark (D_R = 500y),97,serion_2008,500.0,0.95,1.0,-1874.71,-37.39,14.62,5.99,39.92,3.72,0.4,8.48,14.38,0.046
+Rejected Nominal ECDC Clinical Kernel,121,nominal_ecdc,120.0,0.95,1.0,-1897.03,-59.71,14.93,5.54,44.52,3.48,0.46,9.6,13.31,0.047

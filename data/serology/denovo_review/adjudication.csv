@@ -1,0 +1,9 @@
+report_id,decision,reason
+global/doi:10.1101/2025.10.07.25337523,linked_report,Kilifi预印本；发表版本PMID 41544842
+global/doi:10.21203/rs.3.rs-4855165/v1,linked_report,山东预印本；发表版本PMID 41136990
+pmid:31094415,exclude,原摘要完整检测清单无百日咳抗体；DTP出现于背景接种率
+pmid:33124529,include,原摘要抗原包含百日咳且报告巴西女性分层百日咳抗体结果；免疫印迹不与抗PT的IU/mL阈值混用
+pmid:29577759,linked_report,匈牙利同一人群的匈文再报道及资料库存档。选用英文正式报告PMID 28376739的估计
+openalex/W7162269730,linked_report,土耳其青年13至30岁研究学位版本；2009至2010年460人及373例阳性与2013年期刊报告W2323654256吻合
+openalex/W2998734729,linked_report,同一的黎波里入学儿童调查的其他语种或发表版本；2015年2月791人及性别分布与W2974219519吻合
+openalex/W4238154559,linked_report,同一的黎波里入学儿童调查的其他语种或发表版本；选用W2974219519

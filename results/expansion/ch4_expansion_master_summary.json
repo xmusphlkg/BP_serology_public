@@ -1,0 +1,2358 @@
+{
+  "module_4a": {
+    "n_territories_total": 203,
+    "n_territories_sdi_mapped": 181,
+    "china_2021_inc": 0.6703,
+    "china_2021_daly": 0.3225,
+    "china_2020_2021_forecast_ratio": 3.5187,
+    "global_2020_2021_forecasted_cases_sum": 933244.2,
+    "global_2020_2021_observed_cases_sum": 388171.5,
+    "global_2020_2021_case_ratio": 2.4,
+    "n_territories_aapc_1990_2019_gt0": 37,
+    "n_territories_aapc_1990_2019_sig_gt0": 23,
+    "n_territories_apc_2009_2019_gt0": 84,
+    "n_territories_apc_2009_2019_sig_gt0": 67,
+    "aggregate_sdi_inequality": {
+      "incidence_rate": {
+        "low_1990": 34.85,
+        "high_1990": 7.14,
+        "diff_1990": 27.71,
+        "ratio_1990": 4.88,
+        "low_2019": 18.59,
+        "high_2019": 3.96,
+        "diff_2019": 14.63,
+        "ratio_2019": 4.69,
+        "low_2021": 8.46,
+        "high_2021": 0.39,
+        "diff_2021": 8.07,
+        "ratio_2021": 21.69,
+        "low_2021_vs_2019_retain": 0.4551,
+        "high_2021_vs_2019_retain": 0.0985,
+        "pandemic_asymmetry_multiplier": 4.62,
+        "check_ratio19_times_asym": 21.69
+      },
+      "dalys_rate": {
+        "low_1990": 26.44,
+        "high_1990": 0.32,
+        "diff_1990": 26.12,
+        "ratio_1990": 82.62,
+        "low_2019": 10.77,
+        "high_2019": 0.08,
+        "diff_2019": 10.69,
+        "ratio_2019": 134.62,
+        "low_2021": 4.62,
+        "high_2021": 0.02,
+        "diff_2021": 4.6,
+        "ratio_2021": 231.0,
+        "low_2021_vs_2019_retain": 0.429,
+        "high_2021_vs_2019_retain": 0.25,
+        "pandemic_asymmetry_multiplier": 1.72,
+        "check_ratio19_times_asym": 231.0
+      }
+    },
+    "national_181_sdi_tests": {
+      "inc_2021": {
+        "kruskal_H": 71.5989,
+        "kruskal_p": 1.0431404084409358e-14,
+        "spearman_rho": -0.6001,
+        "spearman_p": 4.318502482123113e-19,
+        "ols_log_scale": true,
+        "slope_per_sdi_tier": -0.9409,
+        "se_hc3": 0.0882,
+        "p_hc3": 0.0,
+        "r2": 0.352,
+        "by_quintile": {
+          "Low SDI": {
+            "n": 32,
+            "median": 4.901,
+            "q25": 3.1734,
+            "q75": 8.9637
+          },
+          "Low-middle SDI": {
+            "n": 39,
+            "median": 1.4318,
+            "q25": 0.4148,
+            "q75": 2.9659
+          },
+          "Middle SDI": {
+            "n": 35,
+            "median": 0.4355,
+            "q25": 0.0557,
+            "q75": 2.1343
+          },
+          "High-middle SDI": {
+            "n": 43,
+            "median": 0.1222,
+            "q25": 0.0709,
+            "q75": 0.3627
+          },
+          "High SDI": {
+            "n": 32,
+            "median": 0.1519,
+            "q25": 0.0448,
+            "q75": 0.3378
+          }
+        },
+        "mult_per_sdi_tier": 0.3903,
+        "pct_change_per_sdi_tier": -60.97
+      },
+      "daly_2021": {
+        "kruskal_H": 89.7182,
+        "kruskal_p": 1.5113630176480434e-18,
+        "spearman_rho": -0.6947,
+        "spearman_p": 2.054041906220992e-27,
+        "ols_log_scale": true,
+        "slope_per_sdi_tier": -1.727,
+        "se_hc3": 0.1137,
+        "p_hc3": 0.0,
+        "r2": 0.4743,
+        "by_quintile": {
+          "Low SDI": {
+            "n": 32,
+            "median": 2.763,
+            "q25": 1.6307,
+            "q75": 5.8005
+          },
+          "Low-middle SDI": {
+            "n": 39,
+            "median": 0.4711,
+            "q25": 0.095,
+            "q75": 3.4907
+          },
+          "Middle SDI": {
+            "n": 35,
+            "median": 0.0602,
+            "q25": 0.004,
+            "q75": 0.3341
+          },
+          "High-middle SDI": {
+            "n": 43,
+            "median": 0.0062,
+            "q25": 0.0009,
+            "q75": 0.1196
+          },
+          "High SDI": {
+            "n": 32,
+            "median": 0.0024,
+            "q25": 0.0006,
+            "q75": 0.0117
+          }
+        },
+        "mult_per_sdi_tier": 0.1778,
+        "pct_change_per_sdi_tier": -82.22
+      },
+      "aapc_1990_2019": {
+        "kruskal_H": 3.7361,
+        "kruskal_p": 0.4428922959577568,
+        "spearman_rho": 0.0949,
+        "spearman_p": 0.20376292249503913,
+        "ols_log_scale": false,
+        "slope_per_sdi_tier": 0.2243,
+        "se_hc3": 0.1558,
+        "p_hc3": 0.15163448527104073,
+        "r2": 0.0103,
+        "by_quintile": {
+          "Low SDI": {
+            "n": 32,
+            "median": -2.02,
+            "q25": -3.6175,
+            "q75": -0.89
+          },
+          "Low-middle SDI": {
+            "n": 39,
+            "median": -1.89,
+            "q25": -3.36,
+            "q75": -0.72
+          },
+          "Middle SDI": {
+            "n": 35,
+            "median": -1.2,
+            "q25": -3.75,
+            "q75": -0.48
+          },
+          "High-middle SDI": {
+            "n": 43,
+            "median": -1.64,
+            "q25": -2.52,
+            "q75": 0.075
+          },
+          "High SDI": {
+            "n": 32,
+            "median": -2.315,
+            "q25": -3.7075,
+            "q75": -0.0625
+          }
+        }
+      },
+      "apc_2009_2019": {
+        "kruskal_H": 3.3218,
+        "kruskal_p": 0.505478529503774,
+        "spearman_rho": 0.1308,
+        "spearman_p": 0.07921832169001472,
+        "ols_log_scale": false,
+        "slope_per_sdi_tier": 0.6256,
+        "se_hc3": 0.2933,
+        "p_hc3": 0.03427206603685984,
+        "r2": 0.021,
+        "by_quintile": {
+          "Low SDI": {
+            "n": 32,
+            "median": -1.605,
+            "q25": -4.0575,
+            "q75": 0.2975
+          },
+          "Low-middle SDI": {
+            "n": 39,
+            "median": -1.2,
+            "q25": -4.605,
+            "q75": 2.95
+          },
+          "Middle SDI": {
+            "n": 35,
+            "median": -0.86,
+            "q25": -3.57,
+            "q75": 1.53
+          },
+          "High-middle SDI": {
+            "n": 43,
+            "median": -0.44,
+            "q25": -2.425,
+            "q75": 2.45
+          },
+          "High SDI": {
+            "n": 32,
+            "median": -0.43,
+            "q25": -3.0625,
+            "q75": 2.05
+          }
+        }
+      },
+      "apc_2019_2021": {
+        "kruskal_H": 51.1756,
+        "kruskal_p": 2.051323218301036e-10,
+        "spearman_rho": -0.4921,
+        "spearman_p": 1.977094540970669e-12,
+        "ols_log_scale": false,
+        "slope_per_sdi_tier": -8.7933,
+        "se_hc3": 1.04,
+        "p_hc3": 9.547918011776346e-15,
+        "r2": 0.2603,
+        "by_quintile": {
+          "Low SDI": {
+            "n": 32,
+            "median": -36.37,
+            "q25": -43.3825,
+            "q75": -26.29
+          },
+          "Low-middle SDI": {
+            "n": 39,
+            "median": -54.13,
+            "q25": -76.81,
+            "q75": -42.005
+          },
+          "Middle SDI": {
+            "n": 35,
+            "median": -73.14,
+            "q25": -87.26,
+            "q75": -50.92
+          },
+          "High-middle SDI": {
+            "n": 43,
+            "median": -79.11,
+            "q25": -84.725,
+            "q75": -73.72
+          },
+          "High SDI": {
+            "n": 32,
+            "median": -75.615,
+            "q25": -85.505,
+            "q75": -68.52
+          }
+        }
+      },
+      "forecast_ratio_2020_2021": {
+        "kruskal_H": 35.3826,
+        "kruskal_p": 3.8761970292174205e-07,
+        "spearman_rho": 0.3734,
+        "spearman_p": 2.2595508308128986e-07,
+        "ols_log_scale": true,
+        "slope_per_sdi_tier": 0.2519,
+        "se_hc3": 0.0532,
+        "p_hc3": 4.408457507265595e-06,
+        "r2": 0.0761,
+        "by_quintile": {
+          "Low SDI": {
+            "n": 32,
+            "median": 2.1206,
+            "q25": 1.9575,
+            "q75": 2.3878
+          },
+          "Low-middle SDI": {
+            "n": 39,
+            "median": 3.9854,
+            "q25": 2.2945,
+            "q75": 7.865
+          },
+          "Middle SDI": {
+            "n": 35,
+            "median": 3.9533,
+            "q25": 2.3224,
+            "q75": 8.2896
+          },
+          "High-middle SDI": {
+            "n": 43,
+            "median": 3.8881,
+            "q25": 2.7893,
+            "q75": 15.1179
+          },
+          "High SDI": {
+            "n": 32,
+            "median": 3.7529,
+            "q25": 2.8425,
+            "q75": 10.8571
+          }
+        },
+        "mult_per_sdi_tier": 1.2865,
+        "pct_change_per_sdi_tier": 28.65
+      }
+    },
+    "nonlow_vs_low_sdi_forecast_ratio_mw": {
+      "nonlow_median": 3.92,
+      "nonlow_iqr": [
+        2.56,
+        8.84
+      ],
+      "low_median": 2.12,
+      "low_iqr": [
+        1.96,
+        2.39
+      ],
+      "mann_whitney_U": 3913.0,
+      "mann_whitney_p": 1.3159861978213092e-08
+    },
+    "multivariable_log_forecast_ratio_hc3": {
+      "beta_sdi_rank": 0.265,
+      "se_sdi_rank": 0.0532,
+      "p_sdi_rank": 1.4642065546688343e-06,
+      "mult_per_sdi_tier": 1.3034,
+      "beta_aapc_1990_2019": -0.0583,
+      "se_aapc_1990_2019": 0.03,
+      "p_aapc_1990_2019": 0.05394886662074061,
+      "r2": 0.0958
+    }
+  },
+  "module_4b": {
+    "hospital_5cohorts_total_tested": 76162,
+    "hospital_5cohorts_total_positive": 11950,
+    "all_6cohorts_incl_platform_tested": 143400,
+    "all_6cohorts_incl_platform_positive": 15306,
+    "testing_cohorts": {
+      "hubei": {
+        "tested": 20727,
+        "positive": 2523,
+        "overall_pos_pct": 12.17,
+        "chi2": 731.92,
+        "dof": 4,
+        "chi2_p": 4.2577342368723227e-157,
+        "ca_trend_z": 9.74,
+        "ca_trend_p": 0.0,
+        "pr_5_9y_vs_1_4y": [
+          3.56,
+          3.21,
+          3.94
+        ]
+      },
+      "chengdu": {
+        "tested": 19084,
+        "positive": 3905,
+        "overall_pos_pct": 20.46,
+        "age_chi2": 1098.21,
+        "age_dof": 4,
+        "age_chi2_p": 1.846967621089696e-236,
+        "ca_trend_z": 24.97,
+        "ca_trend_p": 0.0,
+        "pr_school_vs_toddler": [
+          3.41,
+          3.02,
+          3.86
+        ],
+        "pr_school_vs_preschool": [
+          2.41,
+          2.26,
+          2.57
+        ],
+        "season_chi2": 614.37,
+        "season_dof": 3,
+        "season_p": 7.73740701930069e-133,
+        "summer_pos_pct": 25.62,
+        "winter_pos_pct": 5.87,
+        "pr_summer_vs_winter": [
+          4.37,
+          3.45,
+          5.53
+        ]
+      },
+      "zhejiang": {
+        "tested": 8560,
+        "positive": 2019,
+        "overall_pos_pct": 23.59,
+        "age_chi2": 423.93,
+        "age_dof": 4,
+        "age_chi2_p": 1.8758110106672868e-90,
+        "pediatric_ca_trend_z": 16.44,
+        "pediatric_ca_trend_p": 0.0,
+        "pr_5_10y_vs_0_4y": [
+          2.5,
+          2.26,
+          2.76
+        ],
+        "adult_19_40_pct": 14.66,
+        "adult_gt40_pct": 16.34
+      },
+      "beijing_bch": {
+        "tested": 7732,
+        "positive": 1531,
+        "overall_pos_pct": 19.8,
+        "period_chi2": 137.34,
+        "period_dof": 6,
+        "period_p": 3.6479721182531664e-27,
+        "age_chi2": 164.95,
+        "age_dof": 5,
+        "age_p": 8.707489879509847e-34,
+        "age_ca_trend_z": -7.61,
+        "age_ca_trend_p": 2.6423307986078726e-14,
+        "pos_2021_trough_pct": 4.25,
+        "pos_2024q1_pct": 22.35,
+        "share_6_16y_2018_pct": 1.96,
+        "share_6_16y_2024q1_pct": 40.82,
+        "pr_6_16y_share_2024_vs_2018": [
+          20.82,
+          10.67,
+          40.62
+        ]
+      },
+      "jinan_tngs": {
+        "tested": 20059,
+        "positive": 1972,
+        "overall_pos_pct": 9.83,
+        "pos_2022_pct": 14.56,
+        "pos_2023_pct": 3.26,
+        "pos_2024_pct": 32.24,
+        "year_chi2": 2698.35,
+        "year_dof": 2,
+        "year_p": 0.0,
+        "pr_2024_vs_2023": [
+          9.89,
+          8.92,
+          10.96
+        ]
+      },
+      "digital_platform": {
+        "tested": 67238,
+        "positive": 3356,
+        "overall_pos_pct": 4.99,
+        "overall_pos_ci": [
+          4.83,
+          5.16
+        ],
+        "shanghai_pos_pct": 7.82,
+        "gz_sz_pos_pct": 2.6,
+        "beijing_pos_pct": 2.08,
+        "city_chi2": 1104.66,
+        "city_dof": 2,
+        "city_p": 1.336916258114831e-240,
+        "positive_6_17y_pct": 52.41,
+        "positive_ge18y_n": 894,
+        "positive_ge18y_pct": 26.64,
+        "positive_ge18y_ci": [
+          25.17,
+          28.16
+        ]
+      }
+    },
+    "five_province_14874_severity": {
+      "hospitalization": {
+        "label_cn": "住院",
+        "total_events": 828,
+        "total_pct": 5.567,
+        "events_0_2m": 227,
+        "rate_0_2m_pct": 53.29,
+        "ci_0_2m_pct": [
+          48.54,
+          57.97
+        ],
+        "events_6_10y": 144,
+        "rate_6_10y_pct": 1.85,
+        "share_in_0_2m_pct": 27.42,
+        "enrichment_0_2m_factor": 9.57,
+        "ca_trend_z": -50.77,
+        "ca_trend_p": 0.0,
+        "pr_0_2m_vs_6_10y": [
+          28.8,
+          23.94,
+          34.64
+        ],
+        "pr_0_2m_vs_6_10y_haldane_adj": false,
+        "fisher_p_0_2m_vs_6_10y": 5.399959913142135e-219,
+        "pr_0_2m_vs_3_11m": [
+          1.84,
+          1.61,
+          2.1
+        ],
+        "pr_0_2m_vs_3_11m_haldane_adj": false,
+        "pr_0_2m_vs_ge1y": [
+          23.04,
+          20.0,
+          26.54
+        ],
+        "pr_0_2m_vs_ge1y_haldane_adj": false
+      },
+      "complications": {
+        "label_cn": "并发症",
+        "total_events": 594,
+        "total_pct": 3.994,
+        "events_0_2m": 160,
+        "rate_0_2m_pct": 37.56,
+        "ci_0_2m_pct": [
+          33.09,
+          42.25
+        ],
+        "events_6_10y": 119,
+        "rate_6_10y_pct": 1.53,
+        "share_in_0_2m_pct": 26.94,
+        "enrichment_0_2m_factor": 9.4,
+        "ca_trend_z": -41.75,
+        "ca_trend_p": 0.0,
+        "pr_0_2m_vs_6_10y": [
+          24.56,
+          19.78,
+          30.49
+        ],
+        "pr_0_2m_vs_6_10y_haldane_adj": false,
+        "fisher_p_0_2m_vs_6_10y": 5.53960260098871e-141,
+        "pr_0_2m_vs_3_11m": [
+          1.83,
+          1.54,
+          2.18
+        ],
+        "pr_0_2m_vs_3_11m_haldane_adj": false,
+        "pr_0_2m_vs_ge1y": [
+          22.05,
+          18.47,
+          26.34
+        ],
+        "pr_0_2m_vs_ge1y_haldane_adj": false
+      },
+      "pneumonia": {
+        "label_cn": "肺炎",
+        "total_events": 577,
+        "total_pct": 3.879,
+        "events_0_2m": 147,
+        "rate_0_2m_pct": 34.51,
+        "ci_0_2m_pct": [
+          30.15,
+          39.14
+        ],
+        "events_6_10y": 119,
+        "rate_6_10y_pct": 1.53,
+        "share_in_0_2m_pct": 25.48,
+        "enrichment_0_2m_factor": 8.9,
+        "ca_trend_z": -40.21,
+        "ca_trend_p": 0.0,
+        "pr_0_2m_vs_6_10y": [
+          22.57,
+          18.09,
+          28.15
+        ],
+        "pr_0_2m_vs_6_10y_haldane_adj": false,
+        "fisher_p_0_2m_vs_6_10y": 3.44228614428711e-125,
+        "pr_0_2m_vs_3_11m": [
+          1.71,
+          1.43,
+          2.05
+        ],
+        "pr_0_2m_vs_3_11m_haldane_adj": false,
+        "pr_0_2m_vs_ge1y": [
+          20.35,
+          16.94,
+          24.45
+        ],
+        "pr_0_2m_vs_ge1y_haldane_adj": false
+      },
+      "icu_admission": {
+        "label_cn": "ICU收治",
+        "total_events": 47,
+        "total_pct": 0.316,
+        "events_0_2m": 32,
+        "rate_0_2m_pct": 7.51,
+        "ci_0_2m_pct": [
+          5.37,
+          10.41
+        ],
+        "events_6_10y": 0,
+        "rate_6_10y_pct": 0.0,
+        "share_in_0_2m_pct": 68.09,
+        "enrichment_0_2m_factor": 23.77,
+        "ca_trend_z": -19.72,
+        "ca_trend_p": 0.0,
+        "pr_0_2m_vs_6_10y": [
+          1184.77,
+          72.67,
+          19315.22
+        ],
+        "pr_0_2m_vs_6_10y_haldane_adj": true,
+        "fisher_p_0_2m_vs_6_10y": 2.4727864401851488e-42,
+        "pr_0_2m_vs_3_11m": [
+          6.27,
+          3.26,
+          12.05
+        ],
+        "pr_0_2m_vs_3_11m_haldane_adj": false,
+        "pr_0_2m_vs_ge1y": [
+          336.7,
+          103.51,
+          1095.21
+        ],
+        "pr_0_2m_vs_ge1y_haldane_adj": false
+      },
+      "pulmonary_hypertension": {
+        "label_cn": "肺动脉高压",
+        "total_events": 9,
+        "total_pct": 0.061,
+        "events_0_2m": 8,
+        "rate_0_2m_pct": 1.88,
+        "ci_0_2m_pct": [
+          0.95,
+          3.66
+        ],
+        "events_6_10y": 0,
+        "rate_6_10y_pct": 0.0,
+        "share_in_0_2m_pct": 88.89,
+        "enrichment_0_2m_factor": 31.04,
+        "ca_trend_z": -8.77,
+        "ca_trend_p": 0.0,
+        "pr_0_2m_vs_6_10y": [
+          309.86,
+          17.91,
+          5359.52
+        ],
+        "pr_0_2m_vs_6_10y_haldane_adj": true,
+        "fisher_p_0_2m_vs_6_10y": 4.944766564421376e-11,
+        "pr_0_2m_vs_3_11m": [
+          39.89,
+          2.31,
+          689.59
+        ],
+        "pr_0_2m_vs_3_11m_haldane_adj": true,
+        "pr_0_2m_vs_ge1y": [
+          252.53,
+          31.66,
+          2014.51
+        ],
+        "pr_0_2m_vs_ge1y_haldane_adj": false
+      },
+      "encephalopathy": {
+        "label_cn": "百日咳脑病",
+        "total_events": 6,
+        "total_pct": 0.04,
+        "events_0_2m": 4,
+        "rate_0_2m_pct": 0.94,
+        "ci_0_2m_pct": [
+          0.37,
+          2.39
+        ],
+        "events_6_10y": 0,
+        "rate_6_10y_pct": 0.0,
+        "share_in_0_2m_pct": 66.67,
+        "enrichment_0_2m_factor": 23.28,
+        "ca_trend_z": -7.36,
+        "ca_trend_p": 1.8118839761882555e-13,
+        "pr_0_2m_vs_6_10y": [
+          164.04,
+          8.85,
+          3041.95
+        ],
+        "pr_0_2m_vs_6_10y_haldane_adj": true,
+        "fisher_p_0_2m_vs_6_10y": 7.159338123657734e-06,
+        "pr_0_2m_vs_3_11m": [
+          4.7,
+          0.86,
+          25.56
+        ],
+        "pr_0_2m_vs_3_11m_haldane_adj": false,
+        "pr_0_2m_vs_ge1y": [
+          283.45,
+          15.29,
+          5256.28
+        ],
+        "pr_0_2m_vs_ge1y_haldane_adj": true
+      },
+      "seizures": {
+        "label_cn": "惊厥",
+        "total_events": 2,
+        "total_pct": 0.013,
+        "events_0_2m": 1,
+        "rate_0_2m_pct": 0.23,
+        "ci_0_2m_pct": [
+          0.04,
+          1.32
+        ],
+        "events_6_10y": 0,
+        "rate_6_10y_pct": 0.0,
+        "share_in_0_2m_pct": 50.0,
+        "enrichment_0_2m_factor": 17.46,
+        "ca_trend_z": -4.07,
+        "ca_trend_p": 4.650926257743215e-05,
+        "pr_0_2m_vs_6_10y": [
+          54.68,
+          2.23,
+          1340.3
+        ],
+        "pr_0_2m_vs_6_10y_haldane_adj": true,
+        "fisher_p_0_2m_vs_6_10y": 0.051900584795321635,
+        "pr_0_2m_vs_3_11m": [
+          2.35,
+          0.15,
+          37.48
+        ],
+        "pr_0_2m_vs_3_11m_haldane_adj": false,
+        "pr_0_2m_vs_ge1y": [
+          94.48,
+          3.85,
+          2315.94
+        ],
+        "pr_0_2m_vs_ge1y_haldane_adj": true
+      }
+    },
+    "five_province_ser_by_age": {
+      "0-2m": {
+        "hosp_n": 227,
+        "icu_given_hosp_pct": 14.1,
+        "icu_given_hosp_ci": [
+          10.17,
+          19.22
+        ],
+        "comp_given_hosp_pct": 70.48,
+        "pneum_given_hosp_pct": 64.76,
+        "ph_given_hosp_pct": 3.52,
+        "enc_given_hosp_pct": 1.76
+      },
+      "3-6m": {
+        "hosp_n": 253,
+        "icu_given_hosp_pct": 4.35,
+        "icu_given_hosp_ci": [
+          2.44,
+          7.62
+        ],
+        "comp_given_hosp_pct": 70.36,
+        "pneum_given_hosp_pct": 69.17,
+        "ph_given_hosp_pct": 0.0,
+        "enc_given_hosp_pct": 0.79
+      },
+      "7-11m": {
+        "hosp_n": 37,
+        "icu_given_hosp_pct": 2.7,
+        "icu_given_hosp_ci": [
+          0.48,
+          13.82
+        ],
+        "comp_given_hosp_pct": 72.97,
+        "pneum_given_hosp_pct": 72.97,
+        "ph_given_hosp_pct": 0.0,
+        "enc_given_hosp_pct": 0.0
+      },
+      "1-2y": {
+        "hosp_n": 57,
+        "icu_given_hosp_pct": 1.75,
+        "icu_given_hosp_ci": [
+          0.31,
+          9.29
+        ],
+        "comp_given_hosp_pct": 73.68,
+        "pneum_given_hosp_pct": 73.68,
+        "ph_given_hosp_pct": 0.0,
+        "enc_given_hosp_pct": 0.0
+      },
+      "3-5y": {
+        "hosp_n": 91,
+        "icu_given_hosp_pct": 2.2,
+        "icu_given_hosp_ci": [
+          0.6,
+          7.66
+        ],
+        "comp_given_hosp_pct": 63.74,
+        "pneum_given_hosp_pct": 62.64,
+        "ph_given_hosp_pct": 1.1,
+        "enc_given_hosp_pct": 0.0
+      },
+      "6-10y": {
+        "hosp_n": 144,
+        "icu_given_hosp_pct": 0.0,
+        "icu_given_hosp_ci": [
+          0.0,
+          2.6
+        ],
+        "comp_given_hosp_pct": 82.64,
+        "pneum_given_hosp_pct": 82.64,
+        "ph_given_hosp_pct": 0.0,
+        "enc_given_hosp_pct": 0.0
+      },
+      "11-17y": {
+        "hosp_n": 19,
+        "icu_given_hosp_pct": 0.0,
+        "icu_given_hosp_ci": [
+          0.0,
+          16.82
+        ],
+        "comp_given_hosp_pct": 52.63,
+        "pneum_given_hosp_pct": 52.63,
+        "ph_given_hosp_pct": 0.0,
+        "enc_given_hosp_pct": 0.0
+      },
+      "total_lt12m": {
+        "hosp_n": 517,
+        "icu_given_hosp_pct": 8.51,
+        "icu_given_hosp_ci": [
+          6.4,
+          11.23
+        ],
+        "comp_given_hosp_pct": 70.6,
+        "pneum_given_hosp_pct": 67.5,
+        "ph_given_hosp_pct": 1.55,
+        "enc_given_hosp_pct": 1.16
+      },
+      "total_0_17y": {
+        "hosp_n": 828,
+        "icu_given_hosp_pct": 5.68,
+        "icu_given_hosp_ci": [
+          4.3,
+          7.47
+        ],
+        "comp_given_hosp_pct": 71.74,
+        "pneum_given_hosp_pct": 69.69,
+        "ph_given_hosp_pct": 1.09,
+        "enc_given_hosp_pct": 0.72
+      }
+    },
+    "ca_trend_icu_given_hosp": {
+      "z": -5.54,
+      "p": 3.049222363493698e-08
+    }
+  },
+  "module_4c": {
+    "n_raw_rows_original": 898,
+    "n_raw_studies_original": 65,
+    "beijing_2019_n735_present": false,
+    "twin_studies_removed": [
+      "PM-22",
+      "CNKI-107",
+      "CNKI-86"
+    ],
+    "n_dedup_raw_studies": 64,
+    "n_valid_iu_all_rows": 736,
+    "n_valid_iu_all_studies": 62,
+    "n_age_iu_rows": 644,
+    "n_age_iu_studies": 60,
+    "null_model_probit": {
+      "tau2_study": 0.4841,
+      "sigma2_within": 0.1839,
+      "tau2_total": 0.668,
+      "i2_total_pct": 97.58,
+      "i2_study_pct": 70.72,
+      "i2_within_pct": 26.87
+    },
+    "full_model_probit": {
+      "tau2_study": 0.2167,
+      "sigma2_within": 0.1119,
+      "tau2_total": 0.3286,
+      "r2_total_hetero_pct": 50.8,
+      "r2_between_study_pct": 55.23,
+      "r2_within_study_pct": 39.15,
+      "r2_marginal_ns_pct": 47.16,
+      "r2_conditional_ns_pct": 97.47,
+      "full_lrt_chi2": 309.37,
+      "full_lrt_df": 11,
+      "full_lrt_p": 0.0
+    },
+    "full_model_logit_sensitivity": {
+      "r2_total_hetero_pct": 51.86,
+      "r2_between_study_pct": 56.64,
+      "r2_within_study_pct": 40.03,
+      "r2_marginal_ns_pct": 49.01
+    },
+    "pt_igg_only_sensitivity": {
+      "n_rows": 487,
+      "n_studies": 41,
+      "probit_beta_lnc": -0.5987,
+      "probit_se_crve_lnc": 0.034,
+      "r2_total_hetero_pct": 39.4,
+      "r2_between_study_pct": 37.69,
+      "r2_within_study_pct": 42.04,
+      "r2_marginal_ns_pct": 35.75
+    },
+    "within_study_multicutoff_pt_sensitivity": {
+      "n_studies_ge2_cutoffs": 22,
+      "n_rows": 338,
+      "within_study_probit_beta_lnc": -0.5887,
+      "within_study_se_crve_lnc": 0.0307,
+      "within_study_p_crve": 0.0
+    },
+    "shapley_r2_total_pct": {
+      "cutoff": 26.23,
+      "age": 0.59,
+      "period": 7.82,
+      "target": 16.18
+    },
+    "shapley_r2_between_pct": {
+      "cutoff": 23.43,
+      "age": -1.0,
+      "period": 10.67,
+      "target": 22.13
+    },
+    "shapley_r2_within_pct": {
+      "cutoff": 33.3,
+      "age": 5.59,
+      "period": 0.02,
+      "target": 0.24
+    },
+    "shapley_r2_marginal_pct": {
+      "cutoff": 20.09,
+      "age": 1.93,
+      "period": 10.0,
+      "target": 15.15
+    }
+  },
+  "module_4d": {
+    "primary_kinetics_scenario": "nominal_ecdc",
+    "parallel_sensitivity_scenario": "serion_2008_scaled",
+    "wpp_2024_total_pop_wan": 142090.9,
+    "wpp_2021_total_pop_wan": 142677.6,
+    "wpp_2021_sensitivity_totals_wan": {
+      "inf_base_nominal_ecdc": 1429.4,
+      "inf_base_serion_2008": 4133.4,
+      "sym_base": 211.39,
+      "hosp_base": 6.49
+    },
+    "infant_0_2m_hosp_detail": {
+      "pop_wan": 221.3,
+      "pop_pct": 0.16,
+      "hosp_base_wan": 0.6,
+      "hosp_base_share_pct": 11.28,
+      "hosp_enrichment_vs_pop": 72.4,
+      "dai2025_rate_0_2m_per100k": 270.61,
+      "dai2025_rate_3_11m_per100k": 194.79
+    },
+    "macro_burden_by_scenario": {
+      "nominal_ecdc_all_mixture": {
+        "未满1岁婴儿（0～11月龄）": {
+          "pop_wan": 885.2,
+          "pop_pct": 0.62,
+          "inf_base_wan": 10.2,
+          "inf_base_ui95": [
+            4.5,
+            23.2
+          ],
+          "inf_base_share_pct": 0.72,
+          "inf_resurg_wan": 18.4,
+          "inf_resurg_ui95": [
+            8.4,
+            39.9
+          ],
+          "sym_base_wan": 6.19,
+          "sym_base_ui95": [
+            5.03,
+            7.49
+          ],
+          "sym_base_share_pct": 3.23,
+          "sym_resurg_wan": 11.29,
+          "hosp_base_wan": 1.89,
+          "hosp_base_ui95": [
+            1.38,
+            2.46
+          ],
+          "hosp_base_share_pct": 35.64,
+          "hosp_enrichment_vs_pop": 57.2,
+          "hosp_resurg_wan": 3.45,
+          "hosp_resurg_ui95": [
+            2.12,
+            5.38
+          ],
+          "notif_base_wan": 0.46,
+          "notif_base_share_pct": 50.61
+        },
+        "学龄及青少年（5～17岁）": {
+          "pop_wan": 22725.8,
+          "pop_pct": 15.99,
+          "inf_base_wan": 316.3,
+          "inf_base_ui95": [
+            159.3,
+            682.5
+          ],
+          "inf_base_share_pct": 22.55,
+          "inf_resurg_wan": 573.0,
+          "inf_resurg_ui95": [
+            307.8,
+            1174.9
+          ],
+          "sym_base_wan": 133.04,
+          "sym_base_ui95": [
+            125.68,
+            140.49
+          ],
+          "sym_base_share_pct": 69.33,
+          "sym_resurg_wan": 242.43,
+          "hosp_base_wan": 2.04,
+          "hosp_base_ui95": [
+            1.43,
+            2.73
+          ],
+          "hosp_base_share_pct": 38.41,
+          "hosp_enrichment_vs_pop": 2.4,
+          "hosp_resurg_wan": 3.72,
+          "hosp_resurg_ui95": [
+            2.26,
+            5.94
+          ],
+          "notif_base_wan": 0.139,
+          "notif_base_share_pct": 15.33
+        },
+        "成年人合计（≥18岁）": {
+          "pop_wan": 113881.4,
+          "pop_pct": 80.15,
+          "inf_base_wan": 1026.6,
+          "inf_base_ui95": [
+            613.4,
+            1723.0
+          ],
+          "inf_base_share_pct": 73.19,
+          "inf_resurg_wan": 1863.0,
+          "inf_resurg_ui95": [
+            1164.6,
+            2992.6
+          ],
+          "sym_base_wan": 15.25,
+          "sym_base_ui95": [
+            13.21,
+            17.47
+          ],
+          "sym_base_share_pct": 7.95,
+          "sym_resurg_wan": 27.79,
+          "hosp_base_wan": 0.19,
+          "hosp_base_ui95": [
+            0.04,
+            0.49
+          ],
+          "hosp_base_share_pct": 3.63,
+          "hosp_enrichment_vs_pop": 0.0,
+          "hosp_resurg_wan": 0.35,
+          "hosp_resurg_ui95": [
+            0.07,
+            0.95
+          ],
+          "notif_base_wan": 0.019,
+          "notif_base_share_pct": 2.13
+        },
+        "全国全年龄合计": {
+          "pop_wan": 142090.9,
+          "pop_pct": 100.0,
+          "inf_base_wan": 1402.7,
+          "inf_base_ui95": [
+            889.1,
+            2343.4
+          ],
+          "inf_base_share_pct": 100.0,
+          "inf_resurg_wan": 2544.5,
+          "inf_resurg_ui95": [
+            1691.4,
+            4039.6
+          ],
+          "sym_base_wan": 191.88,
+          "sym_base_ui95": [
+            183.63,
+            200.23
+          ],
+          "sym_base_share_pct": 100.0,
+          "sym_resurg_wan": 349.65,
+          "hosp_base_wan": 5.31,
+          "hosp_base_ui95": [
+            4.37,
+            6.33
+          ],
+          "hosp_base_share_pct": 100.0,
+          "hosp_enrichment_vs_pop": 1.0,
+          "hosp_resurg_wan": 9.67,
+          "hosp_resurg_ui95": [
+            6.41,
+            14.34
+          ],
+          "notif_base_wan": 0.908,
+          "notif_base_share_pct": 100.0
+        }
+      },
+      "serion_2008_all_mixture": {
+        "未满1岁婴儿（0～11月龄）": {
+          "pop_wan": 885.2,
+          "pop_pct": 0.62,
+          "inf_base_wan": 29.3,
+          "inf_base_ui95": [
+            12.8,
+            66.7
+          ],
+          "inf_base_share_pct": 0.72,
+          "inf_resurg_wan": 52.7,
+          "inf_resurg_ui95": [
+            24.3,
+            112.8
+          ],
+          "sym_base_wan": 6.19,
+          "sym_base_ui95": [
+            5.03,
+            7.49
+          ],
+          "sym_base_share_pct": 3.23,
+          "sym_resurg_wan": 11.29,
+          "hosp_base_wan": 1.89,
+          "hosp_base_ui95": [
+            1.38,
+            2.46
+          ],
+          "hosp_base_share_pct": 35.64,
+          "hosp_enrichment_vs_pop": 57.2,
+          "hosp_resurg_wan": 3.45,
+          "hosp_resurg_ui95": [
+            2.14,
+            5.46
+          ],
+          "notif_base_wan": 0.46,
+          "notif_base_share_pct": 50.61
+        },
+        "学龄及青少年（5～17岁）": {
+          "pop_wan": 22725.8,
+          "pop_pct": 15.99,
+          "inf_base_wan": 911.9,
+          "inf_base_ui95": [
+            454.7,
+            1939.0
+          ],
+          "inf_base_share_pct": 22.48,
+          "inf_resurg_wan": 1633.5,
+          "inf_resurg_ui95": [
+            871.7,
+            3215.7
+          ],
+          "sym_base_wan": 133.04,
+          "sym_base_ui95": [
+            125.68,
+            140.49
+          ],
+          "sym_base_share_pct": 69.33,
+          "sym_resurg_wan": 242.43,
+          "hosp_base_wan": 2.04,
+          "hosp_base_ui95": [
+            1.43,
+            2.73
+          ],
+          "hosp_base_share_pct": 38.41,
+          "hosp_enrichment_vs_pop": 2.4,
+          "hosp_resurg_wan": 3.72,
+          "hosp_resurg_ui95": [
+            2.24,
+            5.88
+          ],
+          "notif_base_wan": 0.139,
+          "notif_base_share_pct": 15.33
+        },
+        "成年人合计（≥18岁）": {
+          "pop_wan": 113881.4,
+          "pop_pct": 80.15,
+          "inf_base_wan": 2971.7,
+          "inf_base_ui95": [
+            1776.8,
+            5008.8
+          ],
+          "inf_base_share_pct": 73.26,
+          "inf_resurg_wan": 5350.5,
+          "inf_resurg_ui95": [
+            3346.6,
+            8538.0
+          ],
+          "sym_base_wan": 15.25,
+          "sym_base_ui95": [
+            13.21,
+            17.47
+          ],
+          "sym_base_share_pct": 7.95,
+          "sym_resurg_wan": 27.79,
+          "hosp_base_wan": 0.19,
+          "hosp_base_ui95": [
+            0.04,
+            0.49
+          ],
+          "hosp_base_share_pct": 3.63,
+          "hosp_enrichment_vs_pop": 0.0,
+          "hosp_resurg_wan": 0.35,
+          "hosp_resurg_ui95": [
+            0.07,
+            0.96
+          ],
+          "notif_base_wan": 0.019,
+          "notif_base_share_pct": 2.13
+        },
+        "全国全年龄合计": {
+          "pop_wan": 142090.9,
+          "pop_pct": 100.0,
+          "inf_base_wan": 4056.6,
+          "inf_base_ui95": [
+            2559.2,
+            6735.1
+          ],
+          "inf_base_share_pct": 100.0,
+          "inf_resurg_wan": 7295.2,
+          "inf_resurg_ui95": [
+            4861.9,
+            11350.0
+          ],
+          "sym_base_wan": 191.88,
+          "sym_base_ui95": [
+            183.63,
+            200.23
+          ],
+          "sym_base_share_pct": 100.0,
+          "sym_resurg_wan": 349.65,
+          "hosp_base_wan": 5.31,
+          "hosp_base_ui95": [
+            4.37,
+            6.33
+          ],
+          "hosp_base_share_pct": 100.0,
+          "hosp_enrichment_vs_pop": 1.0,
+          "hosp_resurg_wan": 9.67,
+          "hosp_resurg_ui95": [
+            6.41,
+            14.35
+          ],
+          "notif_base_wan": 0.908,
+          "notif_base_share_pct": 100.0
+        }
+      },
+      "nominal_ecdc_strict_age_matched": {
+        "未满1岁婴儿（0～11月龄）": {
+          "pop_wan": 885.2,
+          "pop_pct": 0.62,
+          "inf_base_wan": 8.1,
+          "inf_base_ui95": [
+            4.5,
+            14.3
+          ],
+          "inf_base_share_pct": 0.86,
+          "inf_resurg_wan": 20.0,
+          "inf_resurg_ui95": [
+            11.8,
+            34.0
+          ],
+          "sym_base_wan": 6.19,
+          "sym_base_ui95": [
+            5.03,
+            7.49
+          ],
+          "sym_base_share_pct": 3.23,
+          "sym_resurg_wan": 15.47,
+          "hosp_base_wan": 1.89,
+          "hosp_base_ui95": [
+            1.38,
+            2.46
+          ],
+          "hosp_base_share_pct": 35.64,
+          "hosp_enrichment_vs_pop": 57.2,
+          "hosp_resurg_wan": 4.73,
+          "hosp_resurg_ui95": [
+            2.83,
+            7.81
+          ],
+          "notif_base_wan": 0.46,
+          "notif_base_share_pct": 50.61
+        },
+        "学龄及青少年（5～17岁）": {
+          "pop_wan": 22725.8,
+          "pop_pct": 15.99,
+          "inf_base_wan": 306.4,
+          "inf_base_ui95": [
+            172.3,
+            551.1
+          ],
+          "inf_base_share_pct": 32.64,
+          "inf_resurg_wan": 757.6,
+          "inf_resurg_ui95": [
+            461.8,
+            1273.7
+          ],
+          "sym_base_wan": 133.04,
+          "sym_base_ui95": [
+            125.68,
+            140.49
+          ],
+          "sym_base_share_pct": 69.33,
+          "sym_resurg_wan": 332.31,
+          "hosp_base_wan": 2.04,
+          "hosp_base_ui95": [
+            1.43,
+            2.73
+          ],
+          "hosp_base_share_pct": 38.41,
+          "hosp_enrichment_vs_pop": 2.4,
+          "hosp_resurg_wan": 5.09,
+          "hosp_resurg_ui95": [
+            3.0,
+            8.55
+          ],
+          "notif_base_wan": 0.139,
+          "notif_base_share_pct": 15.33
+        },
+        "成年人合计（≥18岁）": {
+          "pop_wan": 113881.4,
+          "pop_pct": 80.15,
+          "inf_base_wan": 584.7,
+          "inf_base_ui95": [
+            360.6,
+            936.1
+          ],
+          "inf_base_share_pct": 62.3,
+          "inf_resurg_wan": 1454.3,
+          "inf_resurg_ui95": [
+            840.6,
+            2485.7
+          ],
+          "sym_base_wan": 15.25,
+          "sym_base_ui95": [
+            13.21,
+            17.47
+          ],
+          "sym_base_share_pct": 7.95,
+          "sym_resurg_wan": 38.1,
+          "hosp_base_wan": 0.19,
+          "hosp_base_ui95": [
+            0.04,
+            0.49
+          ],
+          "hosp_base_share_pct": 3.63,
+          "hosp_enrichment_vs_pop": 0.0,
+          "hosp_resurg_wan": 0.48,
+          "hosp_resurg_ui95": [
+            0.09,
+            1.34
+          ],
+          "notif_base_wan": 0.019,
+          "notif_base_share_pct": 2.13
+        },
+        "全国全年龄合计": {
+          "pop_wan": 142090.9,
+          "pop_pct": 100.0,
+          "inf_base_wan": 938.6,
+          "inf_base_ui95": [
+            586.7,
+            1504.6
+          ],
+          "inf_base_share_pct": 100.0,
+          "inf_resurg_wan": 2329.7,
+          "inf_resurg_ui95": [
+            1444.4,
+            3785.8
+          ],
+          "sym_base_wan": 191.88,
+          "sym_base_ui95": [
+            183.63,
+            200.23
+          ],
+          "sym_base_share_pct": 100.0,
+          "sym_resurg_wan": 479.29,
+          "hosp_base_wan": 5.31,
+          "hosp_base_ui95": [
+            4.37,
+            6.33
+          ],
+          "hosp_base_share_pct": 100.0,
+          "hosp_enrichment_vs_pop": 1.0,
+          "hosp_resurg_wan": 13.26,
+          "hosp_resurg_ui95": [
+            8.53,
+            20.97
+          ],
+          "notif_base_wan": 0.908,
+          "notif_base_share_pct": 100.0
+        }
+      },
+      "serion_2008_strict_age_matched": {
+        "未满1岁婴儿（0～11月龄）": {
+          "pop_wan": 885.2,
+          "pop_pct": 0.62,
+          "inf_base_wan": 23.3,
+          "inf_base_ui95": [
+            13.2,
+            41.3
+          ],
+          "inf_base_share_pct": 0.86,
+          "inf_resurg_wan": 57.1,
+          "inf_resurg_ui95": [
+            33.8,
+            95.7
+          ],
+          "sym_base_wan": 6.19,
+          "sym_base_ui95": [
+            5.03,
+            7.49
+          ],
+          "sym_base_share_pct": 3.23,
+          "sym_resurg_wan": 15.47,
+          "hosp_base_wan": 1.89,
+          "hosp_base_ui95": [
+            1.38,
+            2.46
+          ],
+          "hosp_base_share_pct": 35.64,
+          "hosp_enrichment_vs_pop": 57.2,
+          "hosp_resurg_wan": 4.73,
+          "hosp_resurg_ui95": [
+            2.81,
+            7.68
+          ],
+          "notif_base_wan": 0.46,
+          "notif_base_share_pct": 50.61
+        },
+        "学龄及青少年（5～17岁）": {
+          "pop_wan": 22725.8,
+          "pop_pct": 15.99,
+          "inf_base_wan": 883.9,
+          "inf_base_ui95": [
+            505.2,
+            1575.5
+          ],
+          "inf_base_share_pct": 32.48,
+          "inf_resurg_wan": 2144.0,
+          "inf_resurg_ui95": [
+            1313.4,
+            3514.8
+          ],
+          "sym_base_wan": 133.04,
+          "sym_base_ui95": [
+            125.68,
+            140.49
+          ],
+          "sym_base_share_pct": 69.33,
+          "sym_resurg_wan": 332.31,
+          "hosp_base_wan": 2.04,
+          "hosp_base_ui95": [
+            1.43,
+            2.73
+          ],
+          "hosp_base_share_pct": 38.41,
+          "hosp_enrichment_vs_pop": 2.4,
+          "hosp_resurg_wan": 5.09,
+          "hosp_resurg_ui95": [
+            2.97,
+            8.34
+          ],
+          "notif_base_wan": 0.139,
+          "notif_base_share_pct": 15.33
+        },
+        "成年人合计（≥18岁）": {
+          "pop_wan": 113881.4,
+          "pop_pct": 80.15,
+          "inf_base_wan": 1699.6,
+          "inf_base_ui95": [
+            1043.3,
+            2740.5
+          ],
+          "inf_base_share_pct": 62.46,
+          "inf_resurg_wan": 4192.9,
+          "inf_resurg_ui95": [
+            2410.3,
+            7055.9
+          ],
+          "sym_base_wan": 15.25,
+          "sym_base_ui95": [
+            13.21,
+            17.47
+          ],
+          "sym_base_share_pct": 7.95,
+          "sym_resurg_wan": 38.1,
+          "hosp_base_wan": 0.19,
+          "hosp_base_ui95": [
+            0.04,
+            0.49
+          ],
+          "hosp_base_share_pct": 3.63,
+          "hosp_enrichment_vs_pop": 0.0,
+          "hosp_resurg_wan": 0.48,
+          "hosp_resurg_ui95": [
+            0.09,
+            1.3
+          ],
+          "notif_base_wan": 0.019,
+          "notif_base_share_pct": 2.13
+        },
+        "全国全年龄合计": {
+          "pop_wan": 142090.9,
+          "pop_pct": 100.0,
+          "inf_base_wan": 2721.2,
+          "inf_base_ui95": [
+            1699.7,
+            4395.5
+          ],
+          "inf_base_share_pct": 100.0,
+          "inf_resurg_wan": 6674.1,
+          "inf_resurg_ui95": [
+            4120.6,
+            10718.3
+          ],
+          "sym_base_wan": 191.88,
+          "sym_base_ui95": [
+            183.63,
+            200.23
+          ],
+          "sym_base_share_pct": 100.0,
+          "sym_resurg_wan": 479.29,
+          "hosp_base_wan": 5.31,
+          "hosp_base_ui95": [
+            4.37,
+            6.33
+          ],
+          "hosp_base_share_pct": 100.0,
+          "hosp_enrichment_vs_pop": 1.0,
+          "hosp_resurg_wan": 13.26,
+          "hosp_resurg_ui95": [
+            8.41,
+            20.58
+          ],
+          "notif_base_wan": 0.908,
+          "notif_base_share_pct": 100.0
+        }
+      }
+    },
+    "waifw_infant_attribution": {
+      "nominal_ecdc": {
+        "s_cond_pt_pct": [
+          36.6,
+          72.72,
+          75.28,
+          62.4,
+          24.81,
+          1.39,
+          1.35,
+          2.75
+        ],
+        "baseline": {
+          "kappa_0.00": {
+            "sym_total_share_pct": 100.0,
+            "asym_total_share_pct": 0.0,
+            "by_group_pct": {
+              "infants_0_11m": 7.43,
+              "toddlers_1_4y": 41.29,
+              "school_5_9y": 40.76,
+              "adol_10_17y": 7.25,
+              "school_5_17y": 48.02,
+              "young_adult_18_39y": 1.98,
+              "middle_adult_40_64y": 1.02,
+              "elderly_65plus": 0.26,
+              "older_adult_ge40y": 1.28,
+              "all_adults_ge18y": 3.27
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                6.11,
+                8.78
+              ],
+              "toddlers_1_4y": [
+                35.3,
+                43.51
+              ],
+              "school_5_17y": [
+                45.87,
+                52.93
+              ],
+              "school_5_9y": [
+                38.67,
+                44.18
+              ],
+              "adol_10_17y": [
+                6.55,
+                10.67
+              ],
+              "young_adult_18_39y": [
+                1.66,
+                3.0
+              ],
+              "older_adult_ge40y": [
+                1.05,
+                1.94
+              ],
+              "all_adults_ge18y": [
+                2.86,
+                4.88
+              ]
+            }
+          },
+          "kappa_0.10": {
+            "sym_total_share_pct": 77.62,
+            "asym_total_share_pct": 22.38,
+            "by_group_pct": {
+              "infants_0_11m": 6.08,
+              "toddlers_1_4y": 33.1,
+              "school_5_9y": 33.55,
+              "adol_10_17y": 7.34,
+              "school_5_17y": 40.89,
+              "young_adult_18_39y": 12.43,
+              "middle_adult_40_64y": 6.58,
+              "elderly_65plus": 0.92,
+              "older_adult_ge40y": 7.5,
+              "all_adults_ge18y": 19.93
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                4.93,
+                7.11
+              ],
+              "toddlers_1_4y": [
+                26.32,
+                35.93
+              ],
+              "school_5_17y": [
+                37.11,
+                45.61
+              ],
+              "school_5_9y": [
+                29.56,
+                37.15
+              ],
+              "adol_10_17y": [
+                5.7,
+                11.44
+              ],
+              "young_adult_18_39y": [
+                8.94,
+                18.01
+              ],
+              "older_adult_ge40y": [
+                5.42,
+                10.87
+              ],
+              "all_adults_ge18y": [
+                14.36,
+                28.91
+              ]
+            }
+          },
+          "kappa_0.15": {
+            "sym_total_share_pct": 69.81,
+            "asym_total_share_pct": 30.19,
+            "by_group_pct": {
+              "infants_0_11m": 5.61,
+              "toddlers_1_4y": 30.24,
+              "school_5_9y": 31.03,
+              "adol_10_17y": 7.37,
+              "school_5_17y": 38.4,
+              "young_adult_18_39y": 16.08,
+              "middle_adult_40_64y": 8.52,
+              "elderly_65plus": 1.15,
+              "older_adult_ge40y": 9.67,
+              "all_adults_ge18y": 25.75
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                4.43,
+                6.61
+              ],
+              "toddlers_1_4y": [
+                23.29,
+                33.62
+              ],
+              "school_5_17y": [
+                33.8,
+                43.57
+              ],
+              "school_5_9y": [
+                26.3,
+                35.07
+              ],
+              "adol_10_17y": [
+                5.27,
+                12.23
+              ],
+              "young_adult_18_39y": [
+                11.53,
+                22.71
+              ],
+              "older_adult_ge40y": [
+                6.97,
+                13.65
+              ],
+              "all_adults_ge18y": [
+                18.5,
+                36.38
+              ]
+            }
+          },
+          "kappa_0.25": {
+            "sym_total_share_pct": 58.12,
+            "asym_total_share_pct": 41.88,
+            "by_group_pct": {
+              "infants_0_11m": 4.91,
+              "toddlers_1_4y": 25.96,
+              "school_5_9y": 27.26,
+              "adol_10_17y": 7.41,
+              "school_5_17y": 34.67,
+              "young_adult_18_39y": 21.54,
+              "middle_adult_40_64y": 11.43,
+              "elderly_65plus": 1.49,
+              "older_adult_ge40y": 12.92,
+              "all_adults_ge18y": 34.46
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                3.69,
+                5.93
+              ],
+              "toddlers_1_4y": [
+                18.92,
+                30.17
+              ],
+              "school_5_17y": [
+                29.04,
+                41.0
+              ],
+              "school_5_9y": [
+                21.62,
+                32.21
+              ],
+              "adol_10_17y": [
+                4.66,
+                13.47
+              ],
+              "young_adult_18_39y": [
+                15.52,
+                29.22
+              ],
+              "older_adult_ge40y": [
+                9.32,
+                17.57
+              ],
+              "all_adults_ge18y": [
+                24.84,
+                46.8
+              ]
+            }
+          },
+          "kappa_0.35": {
+            "sym_total_share_pct": 49.78,
+            "asym_total_share_pct": 50.22,
+            "by_group_pct": {
+              "infants_0_11m": 4.41,
+              "toddlers_1_4y": 22.91,
+              "school_5_9y": 24.57,
+              "adol_10_17y": 7.44,
+              "school_5_17y": 32.01,
+              "young_adult_18_39y": 25.43,
+              "middle_adult_40_64y": 13.5,
+              "elderly_65plus": 1.74,
+              "older_adult_ge40y": 15.24,
+              "all_adults_ge18y": 40.67
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                3.16,
+                5.51
+              ],
+              "toddlers_1_4y": [
+                15.97,
+                27.69
+              ],
+              "school_5_17y": [
+                25.73,
+                39.29
+              ],
+              "school_5_9y": [
+                18.43,
+                30.3
+              ],
+              "adol_10_17y": [
+                4.23,
+                14.47
+              ],
+              "young_adult_18_39y": [
+                18.34,
+                33.68
+              ],
+              "older_adult_ge40y": [
+                11.01,
+                20.23
+              ],
+              "all_adults_ge18y": [
+                29.34,
+                53.9
+              ]
+            }
+          },
+          "kappa_0.50": {
+            "sym_total_share_pct": 40.96,
+            "asym_total_share_pct": 59.04,
+            "by_group_pct": {
+              "infants_0_11m": 3.88,
+              "toddlers_1_4y": 19.69,
+              "school_5_9y": 21.73,
+              "adol_10_17y": 7.48,
+              "school_5_17y": 29.2,
+              "young_adult_18_39y": 29.55,
+              "middle_adult_40_64y": 15.69,
+              "elderly_65plus": 2.0,
+              "older_adult_ge40y": 17.69,
+              "all_adults_ge18y": 47.23
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                2.62,
+                5.1
+              ],
+              "toddlers_1_4y": [
+                12.95,
+                25.27
+              ],
+              "school_5_17y": [
+                22.17,
+                37.6
+              ],
+              "school_5_9y": [
+                15.16,
+                28.5
+              ],
+              "adol_10_17y": [
+                3.75,
+                15.6
+              ],
+              "young_adult_18_39y": [
+                21.18,
+                38.29
+              ],
+              "older_adult_ge40y": [
+                12.68,
+                22.94
+              ],
+              "all_adults_ge18y": [
+                33.86,
+                61.21
+              ]
+            }
+          }
+        },
+        "resurgence": {
+          "kappa_0.00": {
+            "sym_total_share_pct": 100.0,
+            "asym_total_share_pct": 0.0,
+            "by_group_pct": {
+              "infants_0_11m": 7.44,
+              "toddlers_1_4y": 41.33,
+              "school_5_9y": 40.71,
+              "adol_10_17y": 7.26,
+              "school_5_17y": 47.96,
+              "young_adult_18_39y": 1.98,
+              "middle_adult_40_64y": 1.02,
+              "elderly_65plus": 0.26,
+              "older_adult_ge40y": 1.29,
+              "all_adults_ge18y": 3.27
+            }
+          },
+          "kappa_0.10": {
+            "sym_total_share_pct": 77.61,
+            "asym_total_share_pct": 22.39,
+            "by_group_pct": {
+              "infants_0_11m": 6.09,
+              "toddlers_1_4y": 33.13,
+              "school_5_9y": 33.49,
+              "adol_10_17y": 7.34,
+              "school_5_17y": 40.83,
+              "young_adult_18_39y": 12.43,
+              "middle_adult_40_64y": 6.59,
+              "elderly_65plus": 0.92,
+              "older_adult_ge40y": 7.52,
+              "all_adults_ge18y": 19.95
+            }
+          },
+          "kappa_0.15": {
+            "sym_total_share_pct": 69.8,
+            "asym_total_share_pct": 30.2,
+            "by_group_pct": {
+              "infants_0_11m": 5.62,
+              "toddlers_1_4y": 30.27,
+              "school_5_9y": 30.98,
+              "adol_10_17y": 7.37,
+              "school_5_17y": 38.35,
+              "young_adult_18_39y": 16.08,
+              "middle_adult_40_64y": 8.54,
+              "elderly_65plus": 1.15,
+              "older_adult_ge40y": 9.69,
+              "all_adults_ge18y": 25.77
+            }
+          },
+          "kappa_0.25": {
+            "sym_total_share_pct": 58.1,
+            "asym_total_share_pct": 41.9,
+            "by_group_pct": {
+              "infants_0_11m": 4.91,
+              "toddlers_1_4y": 25.98,
+              "school_5_9y": 27.21,
+              "adol_10_17y": 7.41,
+              "school_5_17y": 34.62,
+              "young_adult_18_39y": 21.54,
+              "middle_adult_40_64y": 11.45,
+              "elderly_65plus": 1.5,
+              "older_adult_ge40y": 12.95,
+              "all_adults_ge18y": 34.48
+            }
+          },
+          "kappa_0.35": {
+            "sym_total_share_pct": 49.76,
+            "asym_total_share_pct": 50.24,
+            "by_group_pct": {
+              "infants_0_11m": 4.41,
+              "toddlers_1_4y": 22.93,
+              "school_5_9y": 24.52,
+              "adol_10_17y": 7.44,
+              "school_5_17y": 31.97,
+              "young_adult_18_39y": 25.43,
+              "middle_adult_40_64y": 13.52,
+              "elderly_65plus": 1.74,
+              "older_adult_ge40y": 15.27,
+              "all_adults_ge18y": 40.7
+            }
+          },
+          "kappa_0.50": {
+            "sym_total_share_pct": 40.94,
+            "asym_total_share_pct": 59.06,
+            "by_group_pct": {
+              "infants_0_11m": 3.88,
+              "toddlers_1_4y": 19.7,
+              "school_5_9y": 21.69,
+              "adol_10_17y": 7.48,
+              "school_5_17y": 29.16,
+              "young_adult_18_39y": 29.54,
+              "middle_adult_40_64y": 15.72,
+              "elderly_65plus": 2.0,
+              "older_adult_ge40y": 17.72,
+              "all_adults_ge18y": 47.26
+            }
+          }
+        }
+      },
+      "serion_2008_scaled": {
+        "s_cond_pt_pct": [
+          12.7,
+          25.13,
+          26.03,
+          21.7,
+          8.59,
+          0.48,
+          0.47,
+          0.94
+        ],
+        "baseline": {
+          "kappa_0.00": {
+            "sym_total_share_pct": 100.0,
+            "asym_total_share_pct": 0.0,
+            "by_group_pct": {
+              "infants_0_11m": 7.43,
+              "toddlers_1_4y": 41.29,
+              "school_5_9y": 40.76,
+              "adol_10_17y": 7.25,
+              "school_5_17y": 48.02,
+              "young_adult_18_39y": 1.98,
+              "middle_adult_40_64y": 1.02,
+              "elderly_65plus": 0.26,
+              "older_adult_ge40y": 1.28,
+              "all_adults_ge18y": 3.27
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                6.05,
+                8.94
+              ],
+              "toddlers_1_4y": [
+                38.94,
+                43.66
+              ],
+              "school_5_17y": [
+                45.73,
+                50.39
+              ],
+              "school_5_9y": [
+                38.54,
+                43.06
+              ],
+              "adol_10_17y": [
+                6.52,
+                8.03
+              ],
+              "young_adult_18_39y": [
+                1.64,
+                2.36
+              ],
+              "older_adult_ge40y": [
+                1.04,
+                1.56
+              ],
+              "all_adults_ge18y": [
+                2.83,
+                3.73
+              ]
+            }
+          },
+          "kappa_0.10": {
+            "sym_total_share_pct": 49.46,
+            "asym_total_share_pct": 50.54,
+            "by_group_pct": {
+              "infants_0_11m": 4.95,
+              "toddlers_1_4y": 26.22,
+              "school_5_9y": 27.44,
+              "adol_10_17y": 7.41,
+              "school_5_17y": 34.84,
+              "young_adult_18_39y": 21.21,
+              "middle_adult_40_64y": 11.3,
+              "elderly_65plus": 1.48,
+              "older_adult_ge40y": 12.78,
+              "all_adults_ge18y": 33.98
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                3.9,
+                6.05
+              ],
+              "toddlers_1_4y": [
+                21.45,
+                30.6
+              ],
+              "school_5_17y": [
+                29.17,
+                40.79
+              ],
+              "school_5_9y": [
+                22.4,
+                32.2
+              ],
+              "adol_10_17y": [
+                4.71,
+                12.78
+              ],
+              "young_adult_18_39y": [
+                15.13,
+                27.67
+              ],
+              "older_adult_ge40y": [
+                9.12,
+                16.75
+              ],
+              "all_adults_ge18y": [
+                24.23,
+                44.41
+              ]
+            }
+          },
+          "kappa_0.15": {
+            "sym_total_share_pct": 39.48,
+            "asym_total_share_pct": 60.52,
+            "by_group_pct": {
+              "infants_0_11m": 4.46,
+              "toddlers_1_4y": 23.25,
+              "school_5_9y": 24.81,
+              "adol_10_17y": 7.44,
+              "school_5_17y": 32.24,
+              "young_adult_18_39y": 25.0,
+              "middle_adult_40_64y": 13.32,
+              "elderly_65plus": 1.72,
+              "older_adult_ge40y": 15.05,
+              "all_adults_ge18y": 40.05
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                3.41,
+                5.6
+              ],
+              "toddlers_1_4y": [
+                18.35,
+                28.19
+              ],
+              "school_5_17y": [
+                26.02,
+                39.27
+              ],
+              "school_5_9y": [
+                19.47,
+                30.39
+              ],
+              "adol_10_17y": [
+                4.28,
+                13.89
+              ],
+              "young_adult_18_39y": [
+                17.88,
+                31.91
+              ],
+              "older_adult_ge40y": [
+                10.76,
+                19.28
+              ],
+              "all_adults_ge18y": [
+                28.65,
+                51.17
+              ]
+            }
+          },
+          "kappa_0.25": {
+            "sym_total_share_pct": 28.13,
+            "asym_total_share_pct": 71.87,
+            "by_group_pct": {
+              "infants_0_11m": 3.9,
+              "toddlers_1_4y": 19.87,
+              "school_5_9y": 21.81,
+              "adol_10_17y": 7.47,
+              "school_5_17y": 29.28,
+              "young_adult_18_39y": 29.32,
+              "middle_adult_40_64y": 15.63,
+              "elderly_65plus": 2.0,
+              "older_adult_ge40y": 17.63,
+              "all_adults_ge18y": 46.94
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                2.82,
+                5.15
+              ],
+              "toddlers_1_4y": [
+                14.79,
+                25.59
+              ],
+              "school_5_17y": [
+                22.34,
+                37.56
+              ],
+              "school_5_9y": [
+                16.04,
+                28.51
+              ],
+              "adol_10_17y": [
+                3.79,
+                15.12
+              ],
+              "young_adult_18_39y": [
+                20.97,
+                36.84
+              ],
+              "older_adult_ge40y": [
+                12.6,
+                22.23
+              ],
+              "all_adults_ge18y": [
+                33.57,
+                59.06
+              ]
+            }
+          },
+          "kappa_0.35": {
+            "sym_total_share_pct": 21.85,
+            "asym_total_share_pct": 78.15,
+            "by_group_pct": {
+              "infants_0_11m": 3.6,
+              "toddlers_1_4y": 17.99,
+              "school_5_9y": 20.16,
+              "adol_10_17y": 7.49,
+              "school_5_17y": 27.65,
+              "young_adult_18_39y": 31.71,
+              "middle_adult_40_64y": 16.91,
+              "elderly_65plus": 2.15,
+              "older_adult_ge40y": 19.06,
+              "all_adults_ge18y": 50.76
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                2.48,
+                4.95
+              ],
+              "toddlers_1_4y": [
+                12.72,
+                24.31
+              ],
+              "school_5_17y": [
+                20.28,
+                36.65
+              ],
+              "school_5_9y": [
+                14.05,
+                27.6
+              ],
+              "adol_10_17y": [
+                3.5,
+                15.81
+              ],
+              "young_adult_18_39y": [
+                22.49,
+                39.63
+              ],
+              "older_adult_ge40y": [
+                13.5,
+                23.88
+              ],
+              "all_adults_ge18y": [
+                36.0,
+                63.5
+              ]
+            }
+          },
+          "kappa_0.50": {
+            "sym_total_share_pct": 16.37,
+            "asym_total_share_pct": 83.63,
+            "by_group_pct": {
+              "infants_0_11m": 3.33,
+              "toddlers_1_4y": 16.36,
+              "school_5_9y": 18.71,
+              "adol_10_17y": 7.51,
+              "school_5_17y": 26.22,
+              "young_adult_18_39y": 33.79,
+              "middle_adult_40_64y": 18.02,
+              "elderly_65plus": 2.28,
+              "older_adult_ge40y": 20.3,
+              "all_adults_ge18y": 54.09
+            },
+            "by_group_ci95_pct": {
+              "infants_0_11m": [
+                2.16,
+                4.79
+              ],
+              "toddlers_1_4y": [
+                10.8,
+                23.26
+              ],
+              "school_5_17y": [
+                18.53,
+                35.92
+              ],
+              "school_5_9y": [
+                12.15,
+                26.77
+              ],
+              "adol_10_17y": [
+                3.25,
+                16.42
+              ],
+              "young_adult_18_39y": [
+                23.84,
+                42.21
+              ],
+              "older_adult_ge40y": [
+                14.3,
+                25.42
+              ],
+              "all_adults_ge18y": [
+                38.16,
+                67.63
+              ]
+            }
+          }
+        },
+        "resurgence": {
+          "kappa_0.00": {
+            "sym_total_share_pct": 100.0,
+            "asym_total_share_pct": 0.0,
+            "by_group_pct": {
+              "infants_0_11m": 7.45,
+              "toddlers_1_4y": 41.41,
+              "school_5_9y": 40.6,
+              "adol_10_17y": 7.26,
+              "school_5_17y": 47.86,
+              "young_adult_18_39y": 1.98,
+              "middle_adult_40_64y": 1.03,
+              "elderly_65plus": 0.26,
+              "older_adult_ge40y": 1.29,
+              "all_adults_ge18y": 3.28
+            }
+          },
+          "kappa_0.10": {
+            "sym_total_share_pct": 49.41,
+            "asym_total_share_pct": 50.59,
+            "by_group_pct": {
+              "infants_0_11m": 4.96,
+              "toddlers_1_4y": 26.28,
+              "school_5_9y": 27.3,
+              "adol_10_17y": 7.41,
+              "school_5_17y": 34.71,
+              "young_adult_18_39y": 21.21,
+              "middle_adult_40_64y": 11.35,
+              "elderly_65plus": 1.5,
+              "older_adult_ge40y": 12.85,
+              "all_adults_ge18y": 34.06
+            }
+          },
+          "kappa_0.15": {
+            "sym_total_share_pct": 39.43,
+            "asym_total_share_pct": 60.57,
+            "by_group_pct": {
+              "infants_0_11m": 4.47,
+              "toddlers_1_4y": 23.29,
+              "school_5_9y": 24.68,
+              "adol_10_17y": 7.44,
+              "school_5_17y": 32.11,
+              "young_adult_18_39y": 25.0,
+              "middle_adult_40_64y": 13.39,
+              "elderly_65plus": 1.74,
+              "older_adult_ge40y": 15.13,
+              "all_adults_ge18y": 40.13
+            }
+          },
+          "kappa_0.25": {
+            "sym_total_share_pct": 28.09,
+            "asym_total_share_pct": 71.91,
+            "by_group_pct": {
+              "infants_0_11m": 3.91,
+              "toddlers_1_4y": 19.9,
+              "school_5_9y": 21.69,
+              "adol_10_17y": 7.47,
+              "school_5_17y": 29.17,
+              "young_adult_18_39y": 29.31,
+              "middle_adult_40_64y": 15.7,
+              "elderly_65plus": 2.02,
+              "older_adult_ge40y": 17.72,
+              "all_adults_ge18y": 47.03
+            }
+          },
+          "kappa_0.35": {
+            "sym_total_share_pct": 21.82,
+            "asym_total_share_pct": 78.18,
+            "by_group_pct": {
+              "infants_0_11m": 3.6,
+              "toddlers_1_4y": 18.02,
+              "school_5_9y": 20.05,
+              "adol_10_17y": 7.49,
+              "school_5_17y": 27.53,
+              "young_adult_18_39y": 31.69,
+              "middle_adult_40_64y": 16.98,
+              "elderly_65plus": 2.17,
+              "older_adult_ge40y": 19.15,
+              "all_adults_ge18y": 50.85
+            }
+          },
+          "kappa_0.50": {
+            "sym_total_share_pct": 16.34,
+            "asym_total_share_pct": 83.66,
+            "by_group_pct": {
+              "infants_0_11m": 3.33,
+              "toddlers_1_4y": 16.38,
+              "school_5_9y": 18.61,
+              "adol_10_17y": 7.5,
+              "school_5_17y": 26.11,
+              "young_adult_18_39y": 33.77,
+              "middle_adult_40_64y": 18.1,
+              "elderly_65plus": 2.3,
+              "older_adult_ge40y": 20.4,
+              "all_adults_ge18y": 54.18
+            }
+          }
+        }
+      }
+    }
+  }
+}

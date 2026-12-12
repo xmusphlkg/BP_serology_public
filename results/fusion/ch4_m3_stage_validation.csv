@@ -1,0 +1,8 @@
+cohort_label_cn,role,age_days_eval,obs_lt5_pct,pred_lt5_pct,abs_err_lt5_pp,pred_lt20_unprotected_pct,obs_ge40_pct,pred_ge40_pct
+顺义孕35周孕妇（n=194）,maternal_anchor,-28.0,70.1,70.1,0.0,94.7,,1.54
+上海孕晚期孕妇（2024，n=556）,maternal_anchor,-21.0,25.0,25.06,0.06,80.27,5.22,5.33
+顺义分娩脐带血（配对，n=194）,cord_calibration,0.0,74.74,62.53,12.21,93.23,,1.88
+顺义1～28日龄新生儿（n=200）,neonatal_calibration,12.0,69.5,71.03,1.53,95.8,1.0,1.03
+黔江1～28日龄新生儿（n=238）,neonatal_calibration,12.0,60.08,71.03,10.94,95.8,2.1,1.03
+湖州0～3月龄婴儿（2023，n=97）,external_validation,42.0,56.7,87.3,30.6,98.97,2.06,0.19
+顺义1～2月龄未接种婴儿（n=440）,external_validation,48.0,83.41,89.59,6.18,99.25,1.14,0.13

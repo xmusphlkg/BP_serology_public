@@ -1,0 +1,3 @@
+figure	width_mm	height_mm	n_text_grobs	n_out_of_bounds	oob_detail
+Fig4_MRBP_Age_Surge_Collapse_2021_2025	180	156	102	0	PASS (0 clipped, 0 overlaps)
+Fig5_Schedule_Switch_ZeroOracle_OSSE	180	164	93	0	PASS (0 clipped, 0 overlaps)

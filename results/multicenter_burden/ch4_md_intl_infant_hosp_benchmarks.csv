@@ -1,0 +1,11 @@
+site_label,region_grp,age_window,hosp_rate_100k,range_lo,range_hi,source
+中国·义乌（主动，0～2m，2021—22）,China,0–2m,343.67,171.56,614.92,Dai 2025
+中国·永城（主动，0～2m，2021—22）,China,0–2m,184.38,59.87,430.28,Dai 2025
+中国·两市合并（主动，<1岁，2021—22）,China,<1y,216.34,157.8,289.49,Dai 2025
+荷兰全国（复燃，0～5m，2024）,Europe,0–5m,304.0,,,van Roon 2026
+荷兰全国（复燃，6～11m，2024）,Europe,6–11m,92.0,,,van Roon 2026
+澳大利亚（全国，<2m，2013—17）,Oceania,<2m,143.2,,,Marshall 2022
+澳大利亚（全国，2～3m，2013—17）,Oceania,2–3m,137.8,,,Marshall 2022
+德国（捕获再捕获，<1岁，2013—15）,Europe,<1y,52.0,,,Schielke 2018
+欧洲6国PERTINENT（主动，<1岁，2015—18）,Europe,<1y,42.9,12.9,87.6,Merdrignac 2021
+美国CDC（复燃，<6m，2024）,Americas,<6m,28.52,,,US CDC 2025

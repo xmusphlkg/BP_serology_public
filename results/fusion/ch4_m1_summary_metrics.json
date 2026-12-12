@@ -1,0 +1,603 @@
+{
+  "lifespan_model": {
+    "ecdc_mu_boost": 5.004078,
+    "ecdc_gmt_boost_iu": 149.02,
+    "ecdc_sigma_boost": 1.168966,
+    "tau_ab_years": 3.44987,
+    "log_titer_vax_component_halving_yr": 2.391267,
+    "log_titer_vax_component_halving_definition": "横断面年龄曲线上疫苗相关对数滴度分量 β_vax*exp(-(a-1.6)+/τ_ab) 的半减时间（τ_ab*ln2），非个体抗体浓度半衰期；经此时间后对数增量减半、对应几何均值乘数由 exp(β_vax) 降至 exp(β_vax/2)",
+    "vax_component_peak_gmt_multiplier": 17.5387,
+    "vax_component_gmt_multiplier_after_one_log_halving": 4.1879,
+    "vax_component_gmt_fold_drop_per_log_halving": 4.1879,
+    "vax_component_50pct_conc_drop_from_peak_yr": 0.9558,
+    "sigma_pool": 1.049226,
+    "N_strata_main": 75,
+    "G_cohorts_main": 11,
+    "df_crve_main": 6,
+    "t_crit_crve_main": 2.446912,
+    "curve_ci_method_primary": "CRVE_t_df_G_minus_p (cov_crve; model-based Wald bands stored in *_model columns)",
+    "tau2_between_main": 0.505957,
+    "tau2_null_main": 0.236398,
+    "r2_between_pct_main": 0.0,
+    "r2_marginal_pct_main": 54.207,
+    "exact9_free_tau_sensitivity": {
+      "N_strata": 55,
+      "G_cohorts": 9,
+      "tau_ab_years": 3.474915,
+      "log_titer_vax_component_halving_yr": 2.408627,
+      "r2_marginal_pct": 58.1689,
+      "gamma_res": 0.743125,
+      "gamma_res_se_crve": 0.187485,
+      "gamma_res_p_crve": 0.016627
+    },
+    "loo_drop_zj2020_diagnostic": {
+      "G_cohorts": 10,
+      "N_strata": 65,
+      "tau_ab_years": 6.0,
+      "tau_ab_at_upper_bound": true,
+      "beta_vax": 1.337791,
+      "gamma_res": -0.314641,
+      "gamma_res_se_crve": 0.224461,
+      "gamma_res_p_crve": 0.219909,
+      "exact8_drop_zj2020_tau_ab": 3.198154,
+      "exact8_drop_zj2020_gamma_res": -0.587888,
+      "exact8_drop_zj2020_p_crve": 0.068566,
+      "interpretation_note": "剔除浙江11市（2020）基线队列并自由重估τ_ab后，复燃期偏移γ_res转为负值且不显著、τ_ab触及6年搜索上界；提示跨研究时期系数高度依赖单项基线调查，不能单独证实全国复燃期广泛自然暴露，应以同地同试剂重复调查为首要依据。"
+    },
+    "js6_vax_excluded_sensitivity": {
+      "tau_ab_years": 3.449289,
+      "gamma_res": 1.034245,
+      "gamma_res_p_crve": 0.013664
+    },
+    "high_titer_ge80_synthesis": {
+      "age_filter": "age_mid >= 5.0 (corrected from old >= 3.5)",
+      "ecdc_boost_component_p_ge80_pct": 70.2685,
+      "omega_boost_weight_ge5y": {
+        "definition": "高滴度ECDC混合分量权重 ω（非人群实际 >=80 IU/mL 比例）",
+        "baseline_phsm_all": {
+          "n_studies": 7,
+          "n_strata": 35,
+          "median_pct": 1.1855,
+          "iqr_pct": [
+            0.4849,
+            1.9136
+          ],
+          "stratum_range_pct": [
+            0.1457,
+            4.8439
+          ],
+          "study_median_range_pct": [
+            0.2952,
+            2.9848
+          ],
+          "wpp2024_ge5y_std_pct": null
+        },
+        "resurgence_all": {
+          "n_studies": 3,
+          "n_strata": 14,
+          "median_pct": 2.8589,
+          "iqr_pct": [
+            1.4537,
+            7.9697
+          ],
+          "stratum_range_pct": [
+            0.4281,
+            17.4021
+          ],
+          "study_median_range_pct": [
+            0.4331,
+            5.749
+          ],
+          "wpp2024_ge5y_std_pct": null
+        },
+        "resurgence_exact_only": {
+          "n_studies": 2,
+          "n_strata": 7,
+          "median_pct": 1.2262,
+          "iqr_pct": [
+            0.5839,
+            2.1545
+          ],
+          "stratum_range_pct": [
+            0.4281,
+            8.7099
+          ],
+          "study_median_range_pct": [
+            0.4331,
+            1.6812
+          ],
+          "wpp2024_ge5y_std_pct": null
+        }
+      },
+      "true_p_ge80_mix_model_ge5y": {
+        "definition": "双分量加权真实人群阈上概率 P_mix(C >= 80) = (1-ω)*P_wane(>=80) + ω*P_boost(>=80)",
+        "baseline_phsm_all": {
+          "n_studies": 7,
+          "n_strata": 35,
+          "median_pct": 2.0617,
+          "iqr_pct": [
+            1.205,
+            2.7845
+          ],
+          "stratum_range_pct": [
+            0.3686,
+            8.9132
+          ],
+          "study_median_range_pct": [
+            0.5075,
+            3.5966
+          ],
+          "wpp2024_ge5y_std_pct": null
+        },
+        "resurgence_all": {
+          "n_studies": 3,
+          "n_strata": 14,
+          "median_pct": 2.7355,
+          "iqr_pct": [
+            2.2149,
+            5.9047
+          ],
+          "stratum_range_pct": [
+            1.1489,
+            12.5967
+          ],
+          "study_median_range_pct": [
+            1.1489,
+            4.9143
+          ],
+          "wpp2024_ge5y_std_pct": null
+        },
+        "resurgence_exact_only": {
+          "n_studies": 2,
+          "n_strata": 7,
+          "median_pct": 2.2311,
+          "iqr_pct": [
+            1.218,
+            2.4744
+          ],
+          "stratum_range_pct": [
+            1.1489,
+            6.2348
+          ],
+          "study_median_range_pct": [
+            1.1489,
+            2.3262
+          ],
+          "wpp2024_ge5y_std_pct": null
+        }
+      },
+      "direct_obs_ge80_ge5y": {
+        "definition": "研究直接实测 >=80 IU/mL 比例（基线：浙江2020 + 郑州2011；复燃：江苏6市2023-2024）",
+        "baseline_zj2020": {
+          "n_studies": 1,
+          "n_strata": 7,
+          "median_pct": 0.2941,
+          "iqr_pct": [
+            0.1404,
+            0.8624
+          ],
+          "stratum_range_pct": [
+            0.0,
+            1.1236
+          ],
+          "study_median_range_pct": [
+            0.2941,
+            0.2941
+          ],
+          "wpp2024_ge5y_std_pct": 0.7238
+        },
+        "baseline_zz2011": {
+          "n_studies": 1,
+          "n_strata": 7,
+          "median_pct": 1.0309,
+          "iqr_pct": [
+            0.4167,
+            1.2226
+          ],
+          "stratum_range_pct": [
+            0.0,
+            3.7736
+          ],
+          "study_median_range_pct": [
+            1.0309,
+            1.0309
+          ],
+          "wpp2024_ge5y_std_pct": 1.5753
+        },
+        "baseline_pooled": {
+          "n_studies": 2,
+          "n_strata": 14,
+          "median_pct": 0.8333,
+          "iqr_pct": [
+            0.0702,
+            1.0642
+          ],
+          "stratum_range_pct": [
+            0.0,
+            3.7736
+          ],
+          "study_median_range_pct": [
+            0.2941,
+            1.0309
+          ],
+          "wpp2024_ge5y_std_pct": null
+        },
+        "resurgence_js6_full_sample": {
+          "n_studies": 1,
+          "n_strata": 7,
+          "median_pct": 4.69,
+          "iqr_pct": [
+            2.77,
+            8.87
+          ],
+          "stratum_range_pct": [
+            1.78,
+            10.49
+          ],
+          "study_median_range_pct": [
+            4.69,
+            4.69
+          ],
+          "wpp2024_ge5y_std_pct": 3.9206
+        },
+        "resurgence_js6_vax_excluded_sens": {
+          "n_studies": 1,
+          "n_strata": 7,
+          "median_pct": 4.72,
+          "iqr_pct": [
+            2.77,
+            8.87
+          ],
+          "stratum_range_pct": [
+            1.76,
+            10.49
+          ],
+          "study_median_range_pct": [
+            4.72,
+            4.72
+          ],
+          "wpp2024_ge5y_std_pct": 3.9108
+        }
+      },
+      "hierarchical_model_wpp2024_ge5y_std": {
+        "Baseline_PreResurg_unimodal_ge80_wpp_std_pct": 0.1096,
+        "Baseline_PreResurg_mixture_ge80_wpp_std_pct": 0.9413,
+        "Resurgence_2023_2025_unimodal_ge80_wpp_std_pct": 1.8304,
+        "Resurgence_2023_2025_mixture_ge80_wpp_std_pct": 3.787
+      }
+    },
+    "stage1_gof_summary": {
+      "ZJ2020": {
+        "study_cn": "浙江11市（2020）",
+        "data_grade": "exact_multicutoff",
+        "n_strata": 10,
+        "sigma_hat": 1.055067,
+        "se_sigma": 0.017337,
+        "g2_deviance": 163.7575,
+        "df_gof": 29,
+        "p_gof": 0.0,
+        "g2_per_df": 5.6468,
+        "max_abs_bin_resid_pp": 18.3683
+      },
+      "HZ2023": {
+        "study_cn": "浙江湖州（2023）",
+        "data_grade": "exact_multicutoff",
+        "n_strata": 9,
+        "sigma_hat": 1.185464,
+        "se_sigma": 0.041083,
+        "g2_deviance": 68.4446,
+        "df_gof": 17,
+        "p_gof": 3.9887650515879614e-08,
+        "g2_per_df": 4.0262,
+        "max_abs_bin_resid_pp": 14.6462
+      },
+      "SX2017": {
+        "study_cn": "陕西30点（2017）",
+        "data_grade": "exact_multicutoff",
+        "n_strata": 4,
+        "sigma_hat": 0.896954,
+        "se_sigma": 0.044442,
+        "g2_deviance": 6.6133,
+        "df_gof": 3,
+        "p_gof": 0.0852979155487863,
+        "g2_per_df": 2.2044,
+        "max_abs_bin_resid_pp": 0.7534
+      },
+      "CQ2015": {
+        "study_cn": "重庆6区县（2015）",
+        "data_grade": "exact_multicutoff",
+        "n_strata": 6,
+        "sigma_hat": 1.607905,
+        "se_sigma": 0.286325,
+        "g2_deviance": 1.8028,
+        "df_gof": 5,
+        "p_gof": 0.8757079639084587,
+        "g2_per_df": 0.3606,
+        "max_abs_bin_resid_pp": 0.975
+      },
+      "GBD2013": {
+        "study_cn": "河北高碑店（2012—2013）",
+        "data_grade": "exact_multicutoff",
+        "n_strata": 3,
+        "sigma_hat": 1.686805,
+        "se_sigma": 0.1977,
+        "g2_deviance": 0.8017,
+        "df_gof": 2,
+        "p_gof": 0.669747048678167,
+        "g2_per_df": 0.4009,
+        "max_abs_bin_resid_pp": 0.9519
+      },
+      "ZZ2011": {
+        "study_cn": "河南郑州（2011）",
+        "data_grade": "exact_multicutoff",
+        "n_strata": 9,
+        "sigma_hat": 1.198681,
+        "se_sigma": 0.152854,
+        "g2_deviance": 16.4368,
+        "df_gof": 8,
+        "p_gof": 0.036538360065582975,
+        "g2_per_df": 2.0546,
+        "max_abs_bin_resid_pp": 2.3716
+      },
+      "GD2010": {
+        "study_cn": "广东全省（2010）",
+        "data_grade": "exact_multicutoff",
+        "n_strata": 9,
+        "sigma_hat": 1.604938,
+        "se_sigma": 0.162002,
+        "g2_deviance": 6.1693,
+        "df_gof": 8,
+        "p_gof": 0.6282725853698996,
+        "g2_per_df": 0.7712,
+        "max_abs_bin_resid_pp": 1.5298
+      },
+      "JSA2020": {
+        "study_cn": "江苏两市成人（2018—2021）",
+        "data_grade": "exact_multicutoff",
+        "n_strata": 4,
+        "sigma_hat": 1.284163,
+        "se_sigma": 0.132935,
+        "g2_deviance": 1.0676,
+        "df_gof": 3,
+        "p_gof": 0.7849002619502626,
+        "g2_per_df": 0.3559,
+        "max_abs_bin_resid_pp": 0.989
+      },
+      "SHP2024": {
+        "study_cn": "上海孕晚期（2024）",
+        "data_grade": "exact_multicutoff",
+        "n_strata": 1,
+        "sigma_hat": 0.909655,
+        "se_sigma": 0.037331,
+        "g2_deviance": 0.178,
+        "df_gof": 1,
+        "p_gof": 0.6730672880331499,
+        "g2_per_df": 0.178,
+        "max_abs_bin_resid_pp": 0.218
+      },
+      "JS6_2024": {
+        "study_cn": "江苏6市（2023—2024*）",
+        "data_grade": "summary_multicutoff_rate",
+        "n_strata": 10,
+        "sigma_hat": 1.768025,
+        "se_sigma": 0.043293,
+        "g2_deviance": 67.5914,
+        "df_gof": 19,
+        "p_gof": 2.301505741542087e-07,
+        "g2_per_df": 3.5574,
+        "max_abs_bin_resid_pp": 10.8668
+      },
+      "BJ8_2025": {
+        "study_cn": "北京8区（2024—2025*）",
+        "data_grade": "summary_anchored_rate",
+        "n_strata": 10,
+        "sigma_hat": 1.222549,
+        "se_sigma": 0.027699,
+        "overall_4bin_g2_deviance": 6.0749,
+        "overall_4bin_df_gof": 1,
+        "overall_4bin_p_gof": 0.013711354052250213,
+        "overall_4bin_gmt_pred_iu": 8.9251,
+        "published_overall_gmc_iu": 9.24,
+        "stratum_level_df_gof": 0,
+        "precision_note": "10个年龄层均仅由单个<5 IU/mL比例与全样本共享σ反推，且分母按总样本1884/10均分（DEFF=1.5无法恢复真实分层精度）",
+        "max_abs_overall_bin_resid_pp": 1.2333
+      }
+    },
+    "serial_surveys_primary_evidence": {
+      "source_table": "data/tables/ch1_denovo_serial.csv",
+      "n_paired_contrasts": 6,
+      "shandong_ge3y_ge100_2018_19_to_2020_21_to_2022_23_pct": [
+        3.38,
+        1.37,
+        2.48
+      ],
+      "shandong_ge3y_2018_19_to_2020_21_diff_pp": -2.01,
+      "shandong_ge3y_2018_19_to_2020_21_fisher_p": 5.772155764532682e-06,
+      "shandong_ge3y_2020_21_to_2022_23_diff_pp": 1.11,
+      "shandong_ge3y_2020_21_to_2022_23_fisher_p": 0.00982392872404432,
+      "jiangsu_ge15y_ge100_2018_19_to_2020_21_pct": [
+        0.89,
+        5.45
+      ],
+      "jiangsu_ge15y_2018_19_to_2020_21_diff_pp": 4.56,
+      "jiangsu_ge15y_2018_19_to_2020_21_fisher_p": 2.7378556658180435e-05,
+      "beijing_haidian_20_39y_ge100_2019_to_2020_pct": [
+        0.14,
+        0.13
+      ],
+      "regional_divergence_note": "同地同试剂重复调查在疫情初期方向已显著分化：2018—2019→2020—2021年山东≥3岁由3.38%降至1.37%（-2.01百分点，标化-2.06，Fisher P<0.001），随后2022—2023年回升至2.48%（+1.11百分点，Fisher P=0.0098）；同期江苏盐城/淮安≥15岁反由0.89%升至5.45%（+4.56百分点，Fisher P<0.001）；北京海淀20—39岁2019→2020年维持0.14%→0.13%。"
+    },
+    "hangzhou_postdose_reference": {
+      "n_groups": 4,
+      "n_total_in_4groups": 870,
+      "n_longest_two_groups": 24,
+      "slope_logiu_per_yr": -0.161399,
+      "slope_se": 0.09272,
+      "slope_ci95_wald": [
+        -0.343127,
+        0.020329
+      ],
+      "slope_ci95_t_df2": [
+        -0.560342,
+        0.237544
+      ],
+      "p_wald": 0.081734,
+      "interpretation_note": "4个末剂间隔组共870人（最长两组仅24人），方向与衰减相容但95%区间跨零，仅作有限外部参照而非独立校验"
+    },
+    "s3_model_curve_shape_comparison": {
+      "pearson_r_ages_1_14": 0.987131,
+      "interpretation_note": "两条预设随年龄衰减模型曲线（第4章潜变量<5 IU/mL曲线与第5章S3出生队列保护缺口曲线）在1～14岁14个年龄点上的形态对照，不作独立外部临床保护校验，亦不将14个模型点相关P值作为独立统计检验"
+    }
+  },
+  "elasticity_calibration": {
+    "n_multicutoff_countries_total": 20,
+    "country_list_20": [
+      "Austria",
+      "Belgium",
+      "China",
+      "Denmark",
+      "Finland",
+      "France",
+      "Greece",
+      "Hungary",
+      "Ireland",
+      "Latvia",
+      "Lithuania",
+      "Morocco",
+      "Netherlands",
+      "Norway",
+      "Portugal",
+      "Romania",
+      "Slovak Republic",
+      "Slovenia",
+      "Sweden",
+      "United Kingdom"
+    ],
+    "contains_australia": false,
+    "n_multicutoff_cohorts_total": 30,
+    "n_subjects_multicutoff_total": 21780,
+    "n_eu18_cohorts": 18,
+    "n_eu18_subjects": 10302,
+    "n_chinese_adult_cohorts": 11,
+    "n_chinese_adult_subjects": 11387,
+    "n_morocco_cohorts": 1,
+    "n_morocco_subjects": 91,
+    "dedup_note": "合并同一医院2019年20～39岁体检样本（n=735，PMC8779665 [<5: 485, >=40: 15] 与 PMID:35746480/PMC9227865 [>=40: 15, >=100: 1]）为单个5/40/100 IU/mL采样批次，删除重复项CN_SY2018_AD；共20国（欧洲18国+中国+摩洛哥，不含澳大利亚）30批21,780人",
+    "eu18_mu_pooled": 2.425629,
+    "eu18_se_mu": 0.074768,
+    "eu18_tau_mu": 0.176843,
+    "eu18_sigma_pooled": 1.34608,
+    "eu18_pred_ge100_pct": 5.2705,
+    "eu18_pred_ge50_pct": 13.4745,
+    "eu18_pred_ge40_pct": 17.4002,
+    "eu18_pred_ge20_pct": 33.5955,
+    "eu18_uniform_spans": {
+      "100_to_50": {
+        "endpoint_status": "direct_observed_50_and_100 (n=18 cohorts, >=50/>=100)",
+        "cohort_median_fitted": 2.48,
+        "cohort_iqr_fitted": [
+          2.3555,
+          2.6572
+        ],
+        "cohort_median_direct_obs": 2.4797,
+        "cohort_iqr_direct_obs": [
+          2.3553,
+          2.6576
+        ],
+        "pooled_curve_ratio": 2.5566
+      },
+      "100_to_40": {
+        "endpoint_status": "model_interpolated_40_from_50_100 (n=0 direct at 40)",
+        "cohort_median_fitted": 3.1871,
+        "cohort_iqr_fitted": [
+          2.9603,
+          3.4524
+        ],
+        "pooled_curve_ratio": 3.3015
+      },
+      "100_to_20": {
+        "endpoint_status": "model_extrapolated_20",
+        "cohort_median_fitted": 6.1527,
+        "cohort_iqr_fitted": [
+          5.2357,
+          6.7167
+        ],
+        "pooled_curve_ratio": 6.3743
+      }
+    },
+    "cn_adult_mu_pooled": 1.727111,
+    "cn_adult_se_mu": 0.168944,
+    "cn_adult_tau_mu": 0.478483,
+    "cn_adult_sigma_pooled": 1.168884,
+    "cn_pred_ge100_pct": 0.6904,
+    "cn_pred_ge50_pct": 3.0796,
+    "cn_pred_ge40_pct": 4.6642,
+    "cn_pred_ge20_pct": 13.8889,
+    "cn_uniform_spans": {
+      "100_to_50": {
+        "endpoint_status": "model_interpolated_50 (n=0 direct at 50; 11 Chinese batches)",
+        "cohort_median_fitted": 3.6963,
+        "cohort_iqr_fitted": [
+          3.1954,
+          6.4419
+        ],
+        "pooled_curve_ratio": 4.4606
+      },
+      "100_to_40": {
+        "endpoint_status": "8/11 direct observed at 40 & 100 (note CQ2015 >100, SHP2024 >40/>100); 3/11 interpolated",
+        "cohort_median_fitted": 5.3309,
+        "cohort_iqr_fitted": [
+          4.4629,
+          10.5478
+        ],
+        "cohort_median_direct_obs_n8": 6.7217,
+        "cohort_iqr_direct_obs_n8": [
+          4.2828,
+          10.5
+        ],
+        "pooled_curve_ratio": 6.7559
+      },
+      "100_to_20": {
+        "endpoint_status": "1/11 direct at 20 (ZJ2020); 10/11 extrapolated",
+        "cohort_median_fitted": 14.1125,
+        "cohort_iqr_fitted": [
+          11.0825,
+          35.682
+        ],
+        "pooled_curve_ratio": 20.1175
+      }
+    },
+    "eu_vs_cn_comparability_caveat": "即使统一降阈跨度（100→50与100→40 IU/mL），欧洲18国为40～59岁统一多重检测，中国11批含青少年、体检成人及孕妇且跨多种ELISA平台，且部分队列存在>与≥端点差异，不能据此归因为纯粹地域效应",
+    "shaanxi_sensitivity_contrast": {
+      "obs_ge100_n": 53,
+      "obs_N": 4307,
+      "obs_ge100_pct": 1.2306,
+      "mu_nominal": 2.588501,
+      "sigma_nominal": 0.89735,
+      "pred_ge100_nominal_pct": 1.2308,
+      "mu_serion2008_sensitivity": 1.469614,
+      "sigma_serion2008_sensitivity": 1.782167,
+      "pred_ge100_serion2008_sensitivity_pct": 3.9254,
+      "interpretation_boundary": "陕西原始观测始终为53/4307（1.23%）；3.93%系套用德国2008年Serion参考血清历史回归（Riffelmann 2010: y=0.30x+28.4）所得敏感性情景换算值，缺乏2017年陕西试剂批次实测桥接，不宣称已消除跨平台偏倚"
+    },
+    "pt_igg_age_cutoff_regression": {
+      "filter_criteria": "target_raw == 'PT-IgG' AND group_raw == 'Age' AND IU/mL AND N >= 30 AND 0 < rate < 1",
+      "n_rows": 486,
+      "n_studies": 41,
+      "n_multicutoff_studies": 22,
+      "n_multicutoff_rows": 334,
+      "overall_probit_slope_lnc": 0.550324,
+      "overall_probit_slope_se_crve": 0.074105,
+      "overall_probit_slope_p_crve": 5.608653763644611e-09,
+      "within_study_slope_lnc_all41": 0.548987,
+      "within_study_slope_se_crve_all41": 0.074131,
+      "within_study_slope_p_crve_all41": 6.997376456041593e-09,
+      "between_study_slope_lnc_all41": 0.851346,
+      "within_study_slope_lnc_multi22": 0.548716,
+      "within_study_slope_se_crve_multi22": 0.074902,
+      "within_study_slope_p_crve_multi22": 4.4186634107212797e-07,
+      "within_study_implied_sigma_multi22": 1.8224,
+      "superseded_by_module_4c_note": "原739行回归混杂靶标缺失/All/复合IgA与全龄重复行，已弃用“界值单因子解释23.9%方差”宣称；多因素异质性方差分解已由Module 4C 60项中国分龄血清三水平REML/ML与Shapley分解正式取代，此处仅保留明确PT-IgG分龄子集（486行、41项研究）及22项多界值研究内斜率作方向性印证"
+    }
+  }
+}

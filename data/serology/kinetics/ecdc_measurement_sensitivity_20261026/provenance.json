@@ -1,0 +1,42 @@
+{
+  "source_id": "S101",
+  "external_run": "external_kinetics_cache/ch4_ecdc_measurement_sensitivity_20261026",
+  "metadata_sha256": "66c3ca33c12f5aeb899f54110e7ace1cb0bbb00f026095672de3f072e5dc25ac",
+  "independent_verification": {
+    "review": "independent_full_profile_replay_from_exported_probabilities",
+    "scenario": "historical_Serion_2008",
+    "n": 4307,
+    "replicates": 2000,
+    "deviance": 4.719505013304115,
+    "exceedances": 637,
+    "p_plus_one": 0.3188405797101449,
+    "mc_tail_ci": [
+      0.29811005976376953,
+      0.3394233506199312
+    ],
+    "grid_file_sha256": "4a17521e8ccf441b74906431b577f894e21f28db53d0936b3a210203a39b522e",
+    "code_and_inputs_hashes_verified": true,
+    "historical_figure_axes_verified": "reference concentration x; measured concentration y; not a 2017 batch correction"
+  },
+  "tables": [
+    [
+      "TAB-0155",
+      "表4-69",
+      "ch4_ecdc_measurement_compatibility.csv",
+      "compatibility.csv"
+    ],
+    [
+      "TAB-0156",
+      "表4-70",
+      "ch4_ecdc_measurement_category_checks.csv",
+      "fitted_category_checks.csv"
+    ],
+    [
+      "TAB-0157",
+      "表4-71",
+      "ch4_ecdc_measurement_thresholds.csv",
+      "measurement_thresholds.csv"
+    ]
+  ],
+  "interpretation": "Fixed measurement-structure sensitivity; does not identify a 2017 assay calibration or China infection rate."
+}

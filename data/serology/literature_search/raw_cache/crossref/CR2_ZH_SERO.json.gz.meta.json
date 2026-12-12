@@ -1,0 +1,6 @@
+{
+  "url": "https://api.crossref.org/works?rows=100&query.bibliographic=%E7%99%BE%E6%97%A5%E5%92%B3+%E8%A1%80%E6%B8%85%E6%B5%81%E8%A1%8C%E7%97%85%E5%AD%A6+%E6%8A%97%E4%BD%93",
+  "status": 200,
+  "retrieved_utc": "2026-12-11T01:26:19+00:00",
+  "sha256": "83fa4cdfdd17349e2bccac73feed60408890a825c2209033f27a006201bc7928"
+}

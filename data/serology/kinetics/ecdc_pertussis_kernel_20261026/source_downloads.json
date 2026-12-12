@@ -1,0 +1,12 @@
+{
+  "source_package_url": "https://www.ecdc.europa.eu/sites/default/files/documents/seroincidence_2.0.0-all-platforms.tar_.zip",
+  "download_date": "2026-10-26",
+  "external_cache": "external_kinetics_cache/kinetics_open_model_20261026",
+  "sha256": {
+    "ecdc_seroincidence_2.0.0.zip": "e5a8da63bd035b13b2fdb6a5c7b5b9f20b5c4d50dff934535f1ca88e5b5c53a7",
+    "source/seroincidence/data/responseParams.RData": "c0d983fbbb5a6828b1fca21ee86ae97d81e0e56ab13a215729e9f8aa792523d0",
+    "export_oracle.R": "57ee436458609848b2ede51f3286b00778524bea85eda567f918aa1ad0b56d98",
+    "ecdc_pertussis_model4_joint.csv": "2b7f6edb06ee20c52401b3d8f0e872b0ec08e8f38170243952c7d2cc33f2e0f6",
+    "official_model4_cdf_oracle.csv": "f23ddb95761f639e36ed0e679b7dd38af55c4f9fe11ecaf45993a85b5b7b95a3"
+  }
+}

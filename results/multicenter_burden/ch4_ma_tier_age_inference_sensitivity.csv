@@ -1,0 +1,21 @@
+model,test,stat_name,stat,p_ols,p_cr1,rr_ratio,note
+Primary_21series_105cells,Full_Tier_x_Age_12df,"F(12,68)",7.670791425214162,9.266223281419935e-09,,,Includes 10 repeated annual curves of CN National Baseline
+Primary_21series_105cells,Hosp_vs_AllNonHosp_x_Age_4df,"F(4,76)",2.5826317213623864,0.043726176669701106,,,Omnibus curve-shape difference pooling Baseline + Resurgence + Active
+Primary_21series_105cells,Contrast_5_9y_Hosp_vs_ResurgNotif,t,-3.3619057515874022,0.0012737910028339085,0.003884630979982352,0.11806968900006555,Pre-specified directional contrast at 5-9y (CR1 G=8 systems)
+Primary_21series_105cells,Contrast_10_19y_Hosp_vs_ResurgNotif,t,-1.6862978894474423,0.09632177840673359,0.338520568614367,0.34244751943153007,Pre-specified directional contrast at 10-19y (CR1 G=8 systems)
+Primary_21series_105cells,Contrast_5_9y_Hosp_vs_AllNonHosp,t,-1.2111011641680476,0.22960920342209928,0.36020200770729593,0.4056789547124547,Pooled non-hosp diluted by 10 China 2010-2019 baseline years
+Primary_21series_105cells,Slope_lt1_to_19y_Hosp_vs_ResurgNotif,t,-2.7162332597334014,0.008649937477828622,0.10778380990298853,-0.6176336134765563,Linear log1p(age) slope difference (negative = Hosp declines faster)
+Primary_21series_105cells,Slope_lt1_to_19y_Hosp_vs_ActiveSym,t,-3.7982670192807078,0.00034672107857171974,1.9173282126863884e-05,-1.4959255527923194,Linear log1p(age) slope difference vs Yiwu active surveillance
+Collapsed_8systems_40cells,Full_Tier_x_Age_12df,"F(12,16)",1.0251227565427639,0.4716510762761733,,,1 mean curve per unique surveillance system (eliminates repeated-year weighting)
+Collapsed_8systems_40cells,Hosp_vs_AllNonHosp_x_Age_4df,"F(4,24)",0.7649202837567922,0.5584655883394485,,,Collapsed 8-system omnibus Hosp vs Non-Hosp test
+Collapsed_8systems_40cells,Contrast_5_9y_Hosp_vs_ResurgNotif,t,-1.6888742739592848,0.11063331300243869,0.0249597542738201,0.13657567066720294,Collapsed 8-system 5-9y contrast (3 Hosp systems vs 3 Resurg systems)
+Collapsed_8systems_40cells,Contrast_10_19y_Hosp_vs_ResurgNotif,t,-0.9063447827391724,0.3782007564555666,0.4651054600090746,0.34355223460547685,Collapsed 8-system 10-19y contrast
+Collapsed_8systems_40cells,Contrast_5_9y_Hosp_vs_AllNonHosp,t,-1.642656474532255,0.1134934838051488,0.07916558253354046,0.1701187810774982,Collapsed 8-system 5-9y Hosp vs All Non-Hosp (weight 1 each)
+Collapsed_8systems_40cells,Slope_lt1_to_19y_Hosp_vs_ResurgNotif,t,-1.9773697221868252,0.06194721319057424,0.1537903756393691,-0.5985411272327528,Collapsed 8-system childhood-adolescent log1p(age) slope difference
+Collapsed_8systems_40cells,Slope_lt1_to_19y_Hosp_vs_ActiveSym,t,-3.449930074258521,0.0025320268082190778,0.00015442914364048938,-1.4768330665485192,Collapsed 8-system childhood-adolescent slope vs Yiwu active
+Primary_21series_105cells_CR1_5sources,Contrast_5_9y_Hosp_vs_ResurgNotif,t_cr1,-3.8425521362383623,0.0012737910028339085,0.018419334418298742,0.11806968900006555,"21 series clustered by 5 common sources (CN_Nat, CN_Hainan, US_CDC, Yiwu, Yongcheng)"
+Primary_21series_105cells_CR1_5sources,Slope_lt1_to_19y_Hosp_vs_ResurgNotif,t_cr1,-1.6405345867753471,0.008649937477828622,0.17623785015097782,-0.6176336134765563,21 series childhood-adolescent slope diff clustered by 5 common sources
+Primary_21series_105cells_CR1_5sources,Slope_lt1_to_19y_Hosp_vs_ActiveSym,t_cr1,-9.72197516510079,0.00034672107857171974,0.0006267655551947381,-1.4959255527923194,21 series childhood-adolescent slope diff vs Yiwu active clustered by 5 common sources
+Collapsed_8curves_40cells_CR1_5sources,Contrast_5_9y_Hosp_vs_ResurgNotif,t_cr1,-2.6154950064070923,0.11063331300243869,0.05907803394720531,0.13657567066720294,Collapsed 8 curves (40 cells) clustered by 5 common sources
+Collapsed_8curves_40cells_CR1_5sources,Slope_lt1_to_19y_Hosp_vs_ResurgNotif,t_cr1,-1.444125970106261,0.06194721319057424,0.22220066207286507,-0.5985411272327528,Collapsed 8 curves childhood-adolescent slope diff clustered by 5 common sources
+Collapsed_8curves_40cells_CR1_5sources,Slope_lt1_to_19y_Hosp_vs_ActiveSym,t_cr1,-7.038776411204721,0.0025320268082190778,0.0021471984858172414,-1.4768330665485192,Collapsed 8 curves childhood-adolescent slope diff vs Yiwu active clustered by 5 common sources

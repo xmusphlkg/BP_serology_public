@@ -1,0 +1,816 @@
+regime_id,regime_label_cn,is_primary_plot_curve,lambda_adult_per_yr,inf_adult_per100k,cross_source_inf_to_nndrs_ratio,delta_loglik_unweighted,delta_loglik_quasi,delta_loglik,empirical_phi_pearson,in_95_ci_unweighted,in_95_ci_quasi,in_95_profile_ci,profiled_bg_pct,delta_clip,short_reg
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,2e-4,20,738.1,0,0,0,1.003,TRUE,TRUE,TRUE,1.4306,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,2.084e-4,20.84,769.2,0,0,0,1.003,TRUE,TRUE,TRUE,1.4291,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,2.172e-4,21.72,801.5,0,0,0,1.003,TRUE,TRUE,TRUE,1.4275,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,2.263e-4,22.63,835.2,0,0,0,1.003,TRUE,TRUE,TRUE,1.4259,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,2.358e-4,23.58,870.4,0,0,0,1.003,TRUE,TRUE,TRUE,1.4242,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,2.458e-4,24.57,907,0,0,0,1.003,TRUE,TRUE,TRUE,1.4224,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,2.561e-4,25.61,945.1,0,0,0,1.003,TRUE,TRUE,TRUE,1.4205,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,2.669e-4,26.68,984.9,0,0,0,1.003,TRUE,TRUE,TRUE,1.4186,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,2.781e-4,27.8,1026.3,0,0,0,1.003,TRUE,TRUE,TRUE,1.4166,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,2.898e-4,28.97,1069.4,0,0,0,1.003,TRUE,TRUE,TRUE,1.4145,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,3.02e-4,30.19,1114.4,0,0,0,1.003,TRUE,TRUE,TRUE,1.4123000000000001,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,3.147e-4,31.46,1161.3,0,0,0,1.003,TRUE,TRUE,TRUE,1.41,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,3.279e-4,32.79,1210.1,0,0,0,1.003,TRUE,TRUE,TRUE,1.4076,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,3.417e-4,34.16,1261,0,0,0,1.003,TRUE,TRUE,TRUE,1.4051,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,3.561e-4,35.6,1314.1,0,0,0,1.003,TRUE,TRUE,TRUE,1.4025,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,3.711e-4,37.1,1369.3,0,0,0,1.003,TRUE,TRUE,TRUE,1.3999,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,3.867e-4,38.66,1426.9,-0,-0,-0,1.003,TRUE,TRUE,TRUE,1.397,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,4.029e-4,40.28,1486.9,0,0,0,1.003,TRUE,TRUE,TRUE,1.3941,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,4.199e-4,41.98,1549.4,0,0,0,1.003,TRUE,TRUE,TRUE,1.3911,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,4.375e-4,43.74,1614.6,-0,-0,-0,1.003,TRUE,TRUE,TRUE,1.3879,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,4.559e-4,45.58,1682.5,0,0,0,1.003,TRUE,TRUE,TRUE,1.3846,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,4.751e-4,47.5,1753.2,0,0,0,1.003,TRUE,TRUE,TRUE,1.3811,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,4.951e-4,49.5,1827,0,0,0,1.003,TRUE,TRUE,TRUE,1.3775,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,5.159e-4,51.58,1903.8,0,0,0,1.003,TRUE,TRUE,TRUE,1.3738,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,5.376e-4,53.75,1983.9,0,0,0,1.003,TRUE,TRUE,TRUE,1.3699,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,5.602e-4,56.01,2067.3,0,0,0,1.003,TRUE,TRUE,TRUE,1.3658,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,5.838e-4,58.36,2154.2,0,0,0,1.003,TRUE,TRUE,TRUE,1.3616,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,6.084e-4,60.82,2244.8,0,0,0,1.003,TRUE,TRUE,TRUE,1.3572,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,6.339e-4,63.37,2339.2,0,0,0,1.003,TRUE,TRUE,TRUE,1.3526,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,6.606e-4,66.04,2437.5,0,0,0,1.003,TRUE,TRUE,TRUE,1.3478,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,6.884e-4,68.82,2540,0,0,0,1.003,TRUE,TRUE,TRUE,1.3428,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,7.174e-4,71.71,2646.8,0,0,0,1.003,TRUE,TRUE,TRUE,1.3375,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,7.475e-4,74.73,2758.1,0,0,0,1.003,TRUE,TRUE,TRUE,1.3321,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,7.79e-4,77.87,2874.1,0,0,0,1.003,TRUE,TRUE,TRUE,1.3265,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,8.117e-4,81.14,2994.9,0,0,0,1.003,TRUE,TRUE,TRUE,1.3206,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,8.459e-4,84.55,3120.9,0,0,0,1.003,TRUE,TRUE,TRUE,1.3144,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,8.815e-4,88.11,3252.1,0,0,0,1.003,TRUE,TRUE,TRUE,1.308,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,9.185e-4,91.81,3388.8,0,0,0,1.003,TRUE,TRUE,TRUE,1.3013,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,9.572e-4,95.67,3531.3,0,0,0,1.003,TRUE,TRUE,TRUE,1.2944,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,9.974e-4,99.69,3679.7,0,0,0,1.003,TRUE,TRUE,TRUE,1.2871,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0010394,103.88,3834.4,0,0,0,1.003,TRUE,TRUE,TRUE,1.2796,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0010831,108.25,3995.6,-0,-0,-0,1.003,TRUE,TRUE,TRUE,1.2717,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0011287,112.8,4163.6,0,0,0,1.003,TRUE,TRUE,TRUE,1.2635,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0011761,117.54,4338.6,0,0,0,1.003,TRUE,TRUE,TRUE,1.2549,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0012256,122.49,4521,0,0,0,1.003,TRUE,TRUE,TRUE,1.246,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0012772,127.63,4711,0,0,0,1.003,TRUE,TRUE,TRUE,1.2367,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0013309,133,4909.1,0,0,0,1.003,TRUE,TRUE,TRUE,1.2271,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0013869,138.59,5115.4,0,0,0,1.003,TRUE,TRUE,TRUE,1.217,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0014452,144.42,5330.4,0,0,0,1.003,TRUE,TRUE,TRUE,1.2065,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.001506,150.49,5554.5,0,0,0,1.003,TRUE,TRUE,TRUE,1.1955,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0015693,156.81,5787.9,0,0,0,1.003,TRUE,TRUE,TRUE,1.1841,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0016353,163.4,6031.2,0,0,0,1.003,TRUE,TRUE,TRUE,1.1722,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0017041,170.27,6284.6,0,0,0,1.003,TRUE,TRUE,TRUE,1.1598,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0017758,177.42,6548.7,0,0,0,1.003,TRUE,TRUE,TRUE,1.1469,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0018505,184.88,6823.9,0,0,0,1.003,TRUE,TRUE,TRUE,1.1334,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0019283,192.65,7110.7,-0,-0,-0,1.003,TRUE,TRUE,TRUE,1.1193,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0020094,200.74,7409.5,0,0,0,1.003,TRUE,TRUE,TRUE,1.1047,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.002094,209.18,7720.8,0,0,0,1.003,TRUE,TRUE,TRUE,1.0895,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.002182,217.97,8045.2,-0,-0,-0,1.003,TRUE,TRUE,TRUE,1.0736,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0022738,227.12,8383.2,0,0,0,1.003,TRUE,TRUE,TRUE,1.057,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0023695,236.67,8735.4,0,0,0,1.003,TRUE,TRUE,TRUE,1.0397,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0024691,246.61,9102.4,-0,-0,-0,1.003,TRUE,TRUE,TRUE,1.0217,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.002573,256.97,9484.8,0,0,0,1.003,TRUE,TRUE,TRUE,1.003,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0026812,267.76,9883.2,0,0,0,1.003,TRUE,TRUE,TRUE,0.9834,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.002794,279.01,10298.4,0,0,0,1.003,TRUE,TRUE,TRUE,0.9631,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0029115,290.73,10730.9,-0,-0,-0,1.003,TRUE,TRUE,TRUE,0.9418,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.003034,302.94,11181.6,0,0,0,1.003,TRUE,TRUE,TRUE,0.9197,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0031616,315.66,11651.2,0,0,0,1.003,TRUE,TRUE,TRUE,0.8966,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0032946,328.92,12140.4,-0,-0,-0,1.003,TRUE,TRUE,TRUE,0.8726,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0034332,342.73,12650.2,-0,-0,-0,1.003,TRUE,TRUE,TRUE,0.8475,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0035776,357.12,13181.4,-0,-0,-0,1.003,TRUE,TRUE,TRUE,0.8214,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0037281,372.11,13734.8,-0,-0,-0,1.003,TRUE,TRUE,TRUE,0.7942,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0038849,387.73,14311.4,0,0,0,1.003,TRUE,TRUE,TRUE,0.7658,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0040483,404.01,14912.1,0,0,0,1.003,TRUE,TRUE,TRUE,0.7362,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0042186,420.97,15538,0,0,0,1.003,TRUE,TRUE,TRUE,0.7054,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.004396,438.63,16190.2,0,0,0,1.003,TRUE,TRUE,TRUE,0.6732,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0045809,457.04,16869.6,0,0,0,1.003,TRUE,TRUE,TRUE,0.6397,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0047736,476.22,17577.5,0,0,0,1.003,TRUE,TRUE,TRUE,0.6048,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0049744,496.2,18315,-0,-0,-0,1.003,TRUE,TRUE,TRUE,0.5683,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0051836,517.02,19083.4,0,0,0,1.003,TRUE,TRUE,TRUE,0.5304,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0054016,538.71,19883.9,0,0,0,1.003,TRUE,TRUE,TRUE,0.4908,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0056288,561.3,20717.9,0,0,0,1.003,TRUE,TRUE,TRUE,0.4496,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0058656,584.84,21586.8,0,0,0,1.003,TRUE,TRUE,TRUE,0.4066,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0061123,609.37,22492,0,0,0,1.003,TRUE,TRUE,TRUE,0.3617,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0063694,634.92,23435.1,0,0,0,1.003,TRUE,TRUE,TRUE,0.315,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0066373,661.54,24417.5,0,0,0,1.003,TRUE,TRUE,TRUE,0.2662,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0069165,689.27,25441,0,0,0,1.003,TRUE,TRUE,TRUE,0.2154,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0072075,718.15,26507.3,-0,-0,-0,1.003,TRUE,TRUE,TRUE,0.1625,-0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0075106,748.25,27618.1,0,0,0,1.003,TRUE,TRUE,TRUE,0.1072,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0078265,779.6,28775.2,0,0,0,1.003,TRUE,TRUE,TRUE,0.0496,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0080987,806.6,29771.9,0,0,0,1.003,TRUE,TRUE,TRUE,0,0,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0081557,812.26,29980.6,-0.00106,-0.001057,-0.001057,1.003,TRUE,TRUE,TRUE,0,-0.001057,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0084988,846.28,31236.3,-0.050794,-0.050659,-0.050659,1.003,TRUE,TRUE,TRUE,0,-0.050659,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0088563,881.72,32544.4,-0.177139,-0.176669,-0.176669,1.003,TRUE,TRUE,TRUE,0,-0.176669,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0092288,918.63,33907,-0.383317,-0.3823,-0.3823,1.003,TRUE,TRUE,TRUE,0,-0.3823,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.009617,957.09,35326.3,-0.672687,-0.670902,-0.670902,1.003,TRUE,TRUE,TRUE,0,-0.670902,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0100215,997.14,36804.8,-1.048747,-1.045964,-1.045964,1.003,TRUE,TRUE,TRUE,0,-1.045964,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.010443,1038.87,38344.9,-1.515144,-1.511123,-1.511123,1.003,TRUE,TRUE,TRUE,0,-1.511123,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0108823,1082.33,39949,-2.075678,-2.070169,-2.070169,1.003,FALSE,FALSE,FALSE,0,-2.070169,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.01134,1127.59,41619.8,-2.734307,-2.727051,-2.727051,1.003,FALSE,FALSE,FALSE,0,-2.727051,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.011817,1174.74,43360.1,-3.495157,-3.485882,-3.485882,1.003,FALSE,FALSE,FALSE,0,-3.485882,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.012314,1223.85,45172.7,-4.362529,-4.350952,-4.350952,1.003,FALSE,FALSE,FALSE,0,-4.350952,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0124296,1235.26,45594,-4.574424,-4.562285,-4.562285,1.003,FALSE,FALSE,FALSE,0,-4.562285,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.012832,1275,47060.6,-5.340902,-5.326729,-5.326729,1.003,FALSE,FALSE,FALSE,0,-5.326729,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0133717,1328.27,49026.9,-6.434946,-6.417869,-6.417869,1.003,FALSE,FALSE,FALSE,0,-6.417869,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0139342,1383.75,51074.8,-7.649524,-7.629224,-7.629224,1.003,FALSE,FALSE,FALSE,0,-7.629224,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0145203,1441.54,53207.5,-8.989707,-8.965851,-8.965851,1.003,FALSE,FALSE,FALSE,0,-8.965851,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.015131,1501.71,55428.7,-10.460778,-10.433018,-10.433018,1.003,FALSE,FALSE,FALSE,0,-10.433018,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0157675,1564.38,57741.8,-12.068242,-12.036216,-12.036216,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0164307,1629.64,60150.7,-13.817835,-13.781166,-13.781166,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0171218,1697.61,62659.2,-15.715535,-15.67383,-15.67383,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.017842,1768.38,65271.3,-17.767572,-17.720421,-17.720421,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0185925,1842.07,67991.3,-19.980436,-19.927413,-19.927413,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0193745,1918.8,70823.6,-22.360892,-22.301552,-22.301552,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0201894,1998.7,73772.6,-24.915989,-24.849868,-24.849868,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0210387,2081.89,76843.2,-27.653072,-27.579688,-27.579688,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0219236,2168.5,80040.1,-30.579794,-30.498643,-30.498643,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0228457,2258.68,83368.4,-33.704132,-33.61469,-33.61469,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0238067,2352.55,86833.5,-37.034397,-36.936117,-36.936117,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0248081,2450.29,90440.8,-40.57925,-40.471563,-40.471563,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0258515,2552.02,94196,-44.347716,-44.230028,-44.230028,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.026938900000000002,2657.93,98105,-48.349199,-48.220892,-48.220892,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.028072,2768.17,102173.9,-52.5935,-52.45393,-52.45393,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0292528,2882.91,106409,-57.09083,-56.939325,-56.939325,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0304832,3002.33,110817,-61.851832,-61.687693,-61.687693,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0317654,3126.62,115404.6,-66.887594000000007,-66.710091,-66.710091,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0331016,3255.97,120178.9,-72.209673,-72.018046,-72.018046,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0344939,3390.58,125147.2,-77.830108,-77.623566,-77.623566,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0359448,3530.65,130317.2,-83.761448,-83.539166,-83.539166,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0363285,3567.65,131683.1,-85.341862,-85.115386,-85.115386,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0374567,3676.39,135696.7,-90.016769,-89.777886,-89.777886,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0390322,3828.03,141293.7,-96.609694,-96.353316,-96.353316,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.040674,3985.79,147116.9,-103.554423,-103.279615,-103.279615,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0423849,4149.92,153174.8,-110.86575,-110.571539,-110.571539,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0441677,4320.65,159476.5,-118.559092,-118.244465,-118.244465,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0460255,4498.24,166031.3,-126.650514,-126.314415,-126.314415,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0479614,4682.94,172848.9,-135.156758,-134.798085,-134.798085,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0499788,4875.04,179939.2,-144.095267,-143.712874,-143.712874,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.052081,5074.8,187312.5,-153.48422,-153.076911,-153.076911,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0542716,5282.52,194979.5,-163.342559,-162.909089,-162.909089,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0565544,5498.5,202951.2,-173.690023,-173.229093,-173.229093,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0589332,5723.03,211238.8,-184.54718,-184.057438,-184.057438,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0614121,5956.44,219854.1,-195.935464,-195.415499,-195.415499,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0639953,6199.05,228809.1,-207.877208,-207.325553,-207.325553,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.066687,6451.21,238116.1,-220.395686,-219.81081,-219.81081,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0694921,6713.25,247788,-233.515149,-232.895458,-232.895458,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0724151,6985.52,257837.9,-247.260869,-246.6047,-246.6047,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.075461,7268.41,268279.3,-261.659178,-260.9648,-260.9648,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0786351,7562.28,279126.1,-276.737517,-276.003124,-276.003124,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0819426,7867.52,290392.6,-292.52448,-291.748192,-291.748192,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0853893,8184.53,302093.4,-309.04986,-308.229719,-308.229719,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.088981,8513.71,314243.5,-326.344708,-325.47867,-325.47867,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0927238,8855.48,326858.4,-344.441374,-343.527312,-343.527312,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.0966239,9210.26,339953.7,-363.373572,-362.409268,-362.409268,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.1006882,9578.5,353545.6,-383.17643,-382.159574,-382.159574,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.1049233,9960.65,367650.6,-403.886554,-402.814739,-402.814739,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.1093367,10357.14,382285.4,-425.542088,-424.412804,-424.412804,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.1139356,10768.46,397467.2,-448.182778,-446.993412,-446.993412,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.118728,11195.07,413213.6,-471.850042,-470.597869,-470.597869,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.123722,11637.45,429542.1,-496.587036,-495.269217,-495.269217,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.128926,12096.1,446470.9,-522.438731,-521.052308,-521.052308,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.134349,12571.51,464018.3,-549.451987,-547.993878,-547.993878,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S1_SingleCutoff_FreeBg_Nominal,情景I：单截断成人血清 + 未知背景自由浮动（名义ECDC核，不可识别脊）,TRUE,0.14,13064.18,482202.8,-577.675633,-576.142624,-576.142624,1.003,FALSE,FALSE,FALSE,0,-10.5,S1：单阈值血清学+自由b0（不可识别平台）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,2e-4,20,738.1,-251.613959,-48.328038,-48.328038,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,2.084e-4,20.84,769.2,-250.739867,-48.160149,-48.160149,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,2.172e-4,21.72,801.5,-249.834912,-47.986332,-47.986332,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,2.263e-4,22.63,835.2,-248.898213,-47.806418,-47.806418,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,2.358e-4,23.58,870.4,-247.928878,-47.620236,-47.620236,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,2.458e-4,24.57,907,-246.926005,-47.427612,-47.427612,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,2.561e-4,25.61,945.1,-245.888681,-47.228371,-47.228371,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,2.669e-4,26.68,984.9,-244.815984,-47.022336,-47.022336,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,2.781e-4,27.8,1026.3,-243.706987,-46.809328,-46.809328,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,2.898e-4,28.97,1069.4,-242.560751,-46.589168,-46.589168,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,3.02e-4,30.19,1114.4,-241.376336,-46.361675,-46.361675,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,3.147e-4,31.46,1161.3,-240.152794,-46.126667,-46.126667,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,3.279e-4,32.79,1210.1,-238.889172,-45.88396,-45.88396,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,3.417e-4,34.16,1261,-237.584518,-45.633373,-45.633373,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,3.561e-4,35.6,1314.1,-236.237875,-45.37472,-45.37472,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,3.711e-4,37.1,1369.3,-234.848287,-45.107819,-45.107819,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,3.867e-4,38.66,1426.9,-233.4148,-44.832486,-44.832486,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,4.029e-4,40.28,1486.9,-231.936459,-44.548538,-44.548538,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,4.199e-4,41.98,1549.4,-230.412317,-44.255792,-44.255792,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,4.375e-4,43.74,1614.6,-228.841429,-43.954069,-43.954069,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,4.559e-4,45.58,1682.5,-227.222859,-43.643186,-43.643186,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,4.751e-4,47.5,1753.2,-225.555678,-43.322967,-43.322967,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,4.951e-4,49.5,1827,-223.838968,-42.993235,-42.993235,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,5.159e-4,51.58,1903.8,-222.071823,-42.653816,-42.653816,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,5.376e-4,53.75,1983.9,-220.253353,-42.304538,-42.304538,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,5.602e-4,56.01,2067.3,-218.382682,-41.945234,-41.945234,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,5.838e-4,58.36,2154.2,-216.458955,-41.57574,-41.57574,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,6.084e-4,60.82,2244.8,-214.481336,-41.195894,-41.195894,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,6.339e-4,63.37,2339.2,-212.449016,-40.805542,-40.805542,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,6.606e-4,66.04,2437.5,-210.361212,-40.404533,-40.404533,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,6.884e-4,68.82,2540,-208.217171,-39.992723,-39.992723,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,7.174e-4,71.71,2646.8,-206.016174,-39.569972,-39.569972,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,7.475e-4,74.73,2758.1,-203.757541,-39.136152,-39.136152,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,7.79e-4,77.87,2874.1,-201.440635,-38.691139,-38.691139,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,8.117e-4,81.14,2994.9,-199.064863,-38.234819,-38.234819,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,8.459e-4,84.55,3120.9,-196.629688,-37.76709,-37.76709,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,8.815e-4,88.11,3252.1,-194.134629,-37.287858,-37.287858,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,9.185e-4,91.81,3388.8,-191.579269,-36.797045,-36.797045,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,9.572e-4,95.67,3531.3,-188.963265,-36.294583,-36.294583,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,9.974e-4,99.69,3679.7,-186.28635,-35.780422,-35.780422,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0010394,103.88,3834.4,-183.548344,-35.254528,-35.254528,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0010831,108.25,3995.6,-180.749164,-34.716883,-34.716883,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0011287,112.8,4163.6,-177.888829,-34.167492,-34.167492,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0011761,117.54,4338.6,-174.967475,-33.606382,-33.606382,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0012256,122.49,4521,-171.985363,-33.033601,-33.033601,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0012772,127.63,4711,-168.94289,-32.449227,-32.449227,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0013309,133,4909.1,-165.840599,-31.853363,-31.853363,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0013869,138.59,5115.4,-162.679192,-31.246145,-31.246145,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0014452,144.42,5330.4,-159.459542,-30.627739,-30.627739,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.001506,150.49,5554.5,-156.1827,-29.998349,-29.998349,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0015693,156.81,5787.9,-152.849911,-29.358213,-29.358213,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0016353,163.4,6031.2,-149.462617,-28.707608,-28.707608,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0017041,170.27,6284.6,-146.02247,-28.046852,-28.046852,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0017758,177.42,6548.7,-142.531335,-27.376302,-27.376302,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0018505,184.88,6823.9,-138.991295,-26.696359,-26.696359,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0019283,192.65,7110.7,-135.404655,-26.007465,-26.007465,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0020094,200.74,7409.5,-131.773942,-25.310106,-25.310106,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.002094,209.18,7720.8,-128.101899,-24.604809,-24.604809,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.002182,217.97,8045.2,-124.391488,-23.892142,-23.892142,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0022738,227.12,8383.2,-120.645877,-23.172715,-23.172715,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0023695,236.67,8735.4,-116.868442,-22.447175,-22.447175,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0024691,246.61,9102.4,-113.062748,-21.716207,-21.716207,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.002573,256.97,9484.8,-109.232551,-20.980532,-20.980532,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0026812,267.76,9883.2,-105.381785,-20.240907,-20.240907,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.002794,279.01,10298.4,-101.514553,-19.49812,-19.49812,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0029115,290.73,10730.9,-97.635127,-18.75299,-18.75299,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.003034,302.94,11181.6,-93.747932,-18.006368,-18.006368,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0031616,315.66,11651.2,-89.857552,-17.259134,-17.259134,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0032946,328.92,12140.4,-85.96872,-16.512198,-16.512198,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0034332,342.73,12650.2,-82.086322,-15.766497,-15.766497,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0035776,357.12,13181.4,-78.21539,-15.022999,-15.022999,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0037281,372.11,13734.8,-74.361111,-14.2827,-14.2827,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0038849,387.73,14311.4,-70.528824,-13.546624,-13.546624,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0040483,404.01,14912.1,-66.724028,-12.815828,-12.815828,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0042186,420.97,15538,-62.95238,-12.0914,-12.0914,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.004396,438.63,16190.2,-59.219707,-11.374457,-11.374457,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0045809,457.04,16869.6,-55.532011,-10.666153,-10.666153,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0047736,476.22,17577.5,-51.89547,-9.967675,-9.967675,5.206,FALSE,FALSE,FALSE,0.25,-9.967675,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0049744,496.2,18315,-48.316455,-9.280246,-9.280246,5.206,FALSE,FALSE,FALSE,0.25,-9.280246,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0051836,517.02,19083.4,-44.801528,-8.605126,-8.605126,5.206,FALSE,FALSE,FALSE,0.25,-8.605126,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0054016,538.71,19883.9,-41.357456,-7.943616,-7.943616,5.206,FALSE,FALSE,FALSE,0.25,-7.943616,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0056288,561.3,20717.9,-37.991221,-7.297056,-7.297056,5.206,FALSE,FALSE,FALSE,0.25,-7.297056,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0058656,584.84,21586.8,-34.710023,-6.666829,-6.666829,5.206,FALSE,FALSE,FALSE,0.25,-6.666829,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0061123,609.37,22492,-31.521295,-6.054363,-6.054363,5.206,FALSE,FALSE,FALSE,0.25,-6.054363,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0063694,634.92,23435.1,-28.432711,-5.461132,-5.461132,5.206,FALSE,FALSE,FALSE,0.25,-5.461132,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0066373,661.54,24417.5,-25.452196,-4.888658,-4.888658,5.206,FALSE,FALSE,FALSE,0.25,-4.888658,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0069165,689.27,25441,-22.587936,-4.338514,-4.338514,5.206,FALSE,FALSE,FALSE,0.25,-4.338514,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0072075,718.15,26507.3,-19.848392,-3.812324,-3.812324,5.206,FALSE,FALSE,FALSE,0.25,-3.812324,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0075106,748.25,27618.1,-17.242309,-3.311768,-3.311768,5.206,FALSE,FALSE,FALSE,0.25,-3.311768,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0078265,779.6,28775.2,-14.778726,-2.838582,-2.838582,5.206,FALSE,FALSE,FALSE,0.25,-2.838582,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0080987,806.6,29771.9,-12.849376,-2.468008,-2.468008,5.206,FALSE,FALSE,FALSE,0.25,-2.468008,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0081557,812.26,29980.6,-12.466995,-2.394563,-2.394563,5.206,FALSE,FALSE,FALSE,0.25,-2.394563,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0084988,846.28,31236.3,-10.316787,-1.981568,-1.981568,5.206,FALSE,FALSE,FALSE,0.25,-1.981568,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0088563,881.72,32544.4,-8.33811,-1.601519,-1.601519,5.206,FALSE,TRUE,TRUE,0.25,-1.601519,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0092288,918.63,33907,-6.541323,-1.256406,-1.256406,5.206,FALSE,TRUE,TRUE,0.25,-1.256406,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.009617,957.09,35326.3,-4.937145,-0.948288,-0.948288,5.206,FALSE,TRUE,TRUE,0.25,-0.948288,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0100215,997.14,36804.8,-3.53668,-0.679298,-0.679298,5.206,FALSE,TRUE,TRUE,0.25,-0.679298,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.010443,1038.87,38344.9,-2.351424,-0.451643,-0.451643,5.206,FALSE,TRUE,TRUE,0.25,-0.451643,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0108823,1082.33,39949,-1.393286,-0.267611,-0.267611,5.206,TRUE,TRUE,TRUE,0.25,-0.267611,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.01134,1127.59,41619.8,-0.674605,-0.129573,-0.129573,5.206,TRUE,TRUE,TRUE,0.25,-0.129573,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.011817,1174.74,43360.1,-0.208168,-0.039983,-0.039983,5.206,TRUE,TRUE,TRUE,0.25,-0.039983,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.012314,1223.85,45172.7,-0.007229,-0.001388,-0.001388,5.206,TRUE,TRUE,TRUE,0.25,-0.001388,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0124296,1235.26,45594,0,0,0,5.206,TRUE,TRUE,TRUE,0.25,0,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.012832,1275,47060.6,-0.085525,-0.016427,-0.016427,5.206,TRUE,TRUE,TRUE,0.25,-0.016427,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0133717,1328.27,49026.9,-0.457305,-0.087836,-0.087836,5.206,TRUE,TRUE,TRUE,0.25,-0.087836,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0139342,1383.75,51074.8,-1.137343,-0.218452,-0.218452,5.206,TRUE,TRUE,TRUE,0.25,-0.218452,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0145203,1441.54,53207.5,-2.140963,-0.411219,-0.411219,5.206,FALSE,TRUE,TRUE,0.25,-0.411219,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.015131,1501.71,55428.7,-3.484065,-0.669192,-0.669192,5.206,FALSE,TRUE,TRUE,0.25,-0.669192,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0157675,1564.38,57741.8,-5.183146,-0.995538,-0.995538,5.206,FALSE,TRUE,TRUE,0.25,-0.995538,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0164307,1629.64,60150.7,-7.255326,-1.393546,-1.393546,5.206,FALSE,TRUE,TRUE,0.25,-1.393546,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0171218,1697.61,62659.2,-9.718376,-1.86663,-1.86663,5.206,FALSE,TRUE,TRUE,0.25,-1.86663,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.017842,1768.38,65271.3,-12.590743,-2.418331,-2.418331,5.206,FALSE,FALSE,FALSE,0.25,-2.418331,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0185925,1842.07,67991.3,-15.891579,-3.05233,-3.05233,5.206,FALSE,FALSE,FALSE,0.25,-3.05233,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0193745,1918.8,70823.6,-19.640774,-3.772446,-3.772446,5.206,FALSE,FALSE,FALSE,0.25,-3.772446,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0201894,1998.7,73772.6,-23.85898,-4.582646,-4.582646,5.206,FALSE,FALSE,FALSE,0.25,-4.582646,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0210387,2081.89,76843.2,-28.567652,-5.487051,-5.487051,5.206,FALSE,FALSE,FALSE,0.25,-5.487051,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0219236,2168.5,80040.1,-33.789075,-6.489941,-6.489941,5.206,FALSE,FALSE,FALSE,0.25,-6.489941,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0228457,2258.68,83368.4,-39.546398,-7.595762,-7.595762,5.206,FALSE,FALSE,FALSE,0.25,-7.595762,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0238067,2352.55,86833.5,-45.863678,-8.809136,-8.809136,5.206,FALSE,FALSE,FALSE,0.25,-8.809136,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0248081,2450.29,90440.8,-52.765909,-10.134862,-10.134862,5.206,FALSE,FALSE,FALSE,0.25,-10.134862,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0258515,2552.02,94196,-60.279065,-11.57793,-11.57793,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.026938900000000002,2657.93,98105,-68.430141,-13.143525,-13.143525,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.028072,2768.17,102173.9,-77.247193,-14.837036,-14.837036,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0292528,2882.91,106409,-86.759386,-16.664063,-16.664063,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0304832,3002.33,110817,-96.997033,-18.63043,-18.63043,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0317654,3126.62,115404.6,-107.991647,-20.742189,-20.742189,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0331016,3255.97,120178.9,-119.775991,-23.005634,-23.005634,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0344939,3390.58,125147.2,-132.384124,-25.427305,-25.427305,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0359448,3530.65,130317.2,-145.851457,-28.014005,-28.014005,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0363285,3567.65,131683.1,-149.46555,-28.708172,-28.708172,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0374567,3676.39,135696.7,-160.214808,-30.772805,-30.772805,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0390322,3828.03,141293.7,-175.512455,-33.711057,-33.711057,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.040674,3985.79,147116.9,-191.784202,-36.836407,-36.836407,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0423849,4149.92,153174.8,-209.071431,-40.156802,-40.156802,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0441677,4320.65,159476.5,-227.417171,-43.680508,-43.680508,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0460255,4498.24,166031.3,-246.866163,-47.416118,-47.416118,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0479614,4682.94,172848.9,-267.464925,-51.372567,-51.372567,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0499788,4875.04,179939.2,-289.261823,-55.559144,-55.559144,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.052081,5074.8,187312.5,-312.307146,-59.985509,-59.985509,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0542716,5282.52,194979.5,-336.653176,-64.661704,-64.661704,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0565544,5498.5,202951.2,-362.354271,-69.598169,-69.598169,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0589332,5723.03,211238.8,-389.46694,-74.805758,-74.805758,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0614121,5956.44,219854.1,-418.049929,-80.295755,-80.295755,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0639953,6199.05,228809.1,-448.164308,-86.079889,-86.079889,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.066687,6451.21,238116.1,-479.873553,-92.170352,-92.170352,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0694921,6713.25,247788,-513.243643,-98.579817,-98.579817,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0724151,6985.52,257837.9,-548.343152,-105.321456,-105.321456,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.075461,7268.41,268279.3,-585.243344,-112.408956,-112.408956,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0786351,7562.28,279126.1,-624.018277,-119.85654100000001,-119.85654100000001,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0819426,7867.52,290392.6,-664.744901,-127.678992,-127.678992,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0853893,8184.53,302093.4,-707.503166,-135.891664,-135.891664,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.088981,8513.71,314243.5,-752.37613,-144.510512,-144.510512,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0927238,8855.48,326858.4,-799.450072,-153.552106,-153.552106,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.0966239,9210.26,339953.7,-848.814605,-163.033658,-163.033658,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.1006882,9578.5,353545.6,-900.562793,-172.973045,-172.973045,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.1049233,9960.65,367650.6,-954.791275,-183.388827,-183.388827,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.1093367,10357.14,382285.4,-1011.600385,-194.300275,-194.300275,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.1139356,10768.46,397467.2,-1071.094278,-205.727396,-205.727396,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.118728,11195.07,413213.6,-1133.381063,-217.690954,-217.690954,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.123722,11637.45,429542.1,-1198.572929,-230.212497,-230.212497,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.128926,12096.1,446470.9,-1266.786286,-243.314384,-243.314384,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.134349,12571.51,464018.3,-1338.141895,-257.01981,-257.01981,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S2_MultiSero_Nominal_FixedBg,情景II：多省混合血清 + 接触矩阵（名义ECDC核，固定b0=0.25%）,TRUE,0.14,13064.18,482202.8,-1412.842949,-271.367803,-271.367803,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S2：32条血清学·ECDC名义曲线（固定b0=0.25%）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,2e-4,20,738.1,-253.421659,-48.675247,-48.675247,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,2.084e-4,20.84,769.2,-252.298568,-48.459532,-48.459532,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,2.172e-4,21.72,801.5,-251.160252,-48.240893,-48.240893,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,2.263e-4,22.63,835.2,-250.00649,-48.019288,-48.019288,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,2.358e-4,23.58,870.4,-248.837075,-47.794675,-47.794675,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,2.458e-4,24.57,907,-247.651817,-47.56702,-47.56702,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,2.561e-4,25.61,945.1,-246.450549,-47.33629,-47.33629,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,2.669e-4,26.68,984.9,-245.233126,-47.102457,-47.102457,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,2.781e-4,27.8,1026.3,-243.999426,-46.865498,-46.865498,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,2.898e-4,28.97,1069.4,-242.749355,-46.625394,-46.625394,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,3.02e-4,30.19,1114.4,-241.482848,-46.382133,-46.382133,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,3.147e-4,31.46,1161.3,-240.199872,-46.135709,-46.135709,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,3.279e-4,32.79,1210.1,-238.900429,-45.886122,-45.886122,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,3.417e-4,34.16,1261,-237.584518,-45.633373,-45.633373,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,3.561e-4,35.6,1314.1,-236.237875,-45.37472,-45.37472,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,3.711e-4,37.1,1369.3,-234.848287,-45.107819,-45.107819,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,3.867e-4,38.66,1426.9,-233.4148,-44.832486,-44.832486,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,4.029e-4,40.28,1486.9,-231.936459,-44.548538,-44.548538,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,4.199e-4,41.98,1549.4,-230.412317,-44.255792,-44.255792,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,4.375e-4,43.74,1614.6,-228.841429,-43.954069,-43.954069,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,4.559e-4,45.58,1682.5,-227.222859,-43.643186,-43.643186,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,4.751e-4,47.5,1753.2,-225.555678,-43.322967,-43.322967,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,4.951e-4,49.5,1827,-223.838968,-42.993235,-42.993235,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,5.159e-4,51.58,1903.8,-222.071823,-42.653816,-42.653816,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,5.376e-4,53.75,1983.9,-220.253353,-42.304538,-42.304538,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,5.602e-4,56.01,2067.3,-218.382682,-41.945234,-41.945234,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,5.838e-4,58.36,2154.2,-216.458955,-41.57574,-41.57574,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,6.084e-4,60.82,2244.8,-214.481336,-41.195894,-41.195894,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,6.339e-4,63.37,2339.2,-212.449016,-40.805542,-40.805542,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,6.606e-4,66.04,2437.5,-210.361212,-40.404533,-40.404533,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,6.884e-4,68.82,2540,-208.217171,-39.992723,-39.992723,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,7.174e-4,71.71,2646.8,-206.016174,-39.569972,-39.569972,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,7.475e-4,74.73,2758.1,-203.757541,-39.136152,-39.136152,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,7.79e-4,77.87,2874.1,-201.440635,-38.691139,-38.691139,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,8.117e-4,81.14,2994.9,-199.064863,-38.234819,-38.234819,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,8.459e-4,84.55,3120.9,-196.629688,-37.76709,-37.76709,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,8.815e-4,88.11,3252.1,-194.134629,-37.287858,-37.287858,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,9.185e-4,91.81,3388.8,-191.579269,-36.797045,-36.797045,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,9.572e-4,95.67,3531.3,-188.963265,-36.294583,-36.294583,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,9.974e-4,99.69,3679.7,-186.28635,-35.780422,-35.780422,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0010394,103.88,3834.4,-183.548344,-35.254528,-35.254528,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0010831,108.25,3995.6,-180.749164,-34.716883,-34.716883,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0011287,112.8,4163.6,-177.888829,-34.167492,-34.167492,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0011761,117.54,4338.6,-174.967475,-33.606382,-33.606382,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0012256,122.49,4521,-171.985363,-33.033601,-33.033601,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0012772,127.63,4711,-168.94289,-32.449227,-32.449227,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0013309,133,4909.1,-165.840599,-31.853363,-31.853363,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0013869,138.59,5115.4,-162.679192,-31.246145,-31.246145,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0014452,144.42,5330.4,-159.459542,-30.627739,-30.627739,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.001506,150.49,5554.5,-156.1827,-29.998349,-29.998349,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0015693,156.81,5787.9,-152.849911,-29.358213,-29.358213,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0016353,163.4,6031.2,-149.462617,-28.707608,-28.707608,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0017041,170.27,6284.6,-146.02247,-28.046852,-28.046852,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0017758,177.42,6548.7,-142.531335,-27.376302,-27.376302,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0018505,184.88,6823.9,-138.991295,-26.696359,-26.696359,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0019283,192.65,7110.7,-135.404655,-26.007465,-26.007465,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0020094,200.74,7409.5,-131.773942,-25.310106,-25.310106,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.002094,209.18,7720.8,-128.101899,-24.604809,-24.604809,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.002182,217.97,8045.2,-124.391488,-23.892142,-23.892142,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0022738,227.12,8383.2,-120.645877,-23.172715,-23.172715,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0023695,236.67,8735.4,-116.868442,-22.447175,-22.447175,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0024691,246.61,9102.4,-113.062748,-21.716207,-21.716207,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.002573,256.97,9484.8,-109.232551,-20.980532,-20.980532,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0026812,267.76,9883.2,-105.381785,-20.240907,-20.240907,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.002794,279.01,10298.4,-101.514553,-19.49812,-19.49812,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0029115,290.73,10730.9,-97.635127,-18.75299,-18.75299,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.003034,302.94,11181.6,-93.747932,-18.006368,-18.006368,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0031616,315.66,11651.2,-89.857552,-17.259134,-17.259134,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0032946,328.92,12140.4,-85.96872,-16.512198,-16.512198,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0034332,342.73,12650.2,-82.086322,-15.766497,-15.766497,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0035776,357.12,13181.4,-78.21539,-15.022999,-15.022999,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0037281,372.11,13734.8,-74.361111,-14.2827,-14.2827,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0038849,387.73,14311.4,-70.528824,-13.546624,-13.546624,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0040483,404.01,14912.1,-66.724028,-12.815828,-12.815828,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0042186,420.97,15538,-62.95238,-12.0914,-12.0914,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.004396,438.63,16190.2,-59.219707,-11.374457,-11.374457,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0045809,457.04,16869.6,-55.532011,-10.666153,-10.666153,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0047736,476.22,17577.5,-51.89547,-9.967675,-9.967675,5.206,FALSE,FALSE,FALSE,0.25,-9.967675,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0049744,496.2,18315,-48.316455,-9.280246,-9.280246,5.206,FALSE,FALSE,FALSE,0.25,-9.280246,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0051836,517.02,19083.4,-44.801528,-8.605126,-8.605126,5.206,FALSE,FALSE,FALSE,0.25,-8.605126,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0054016,538.71,19883.9,-41.357456,-7.943616,-7.943616,5.206,FALSE,FALSE,FALSE,0.25,-7.943616,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0056288,561.3,20717.9,-37.991221,-7.297056,-7.297056,5.206,FALSE,FALSE,FALSE,0.25,-7.297056,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0058656,584.84,21586.8,-34.710023,-6.666829,-6.666829,5.206,FALSE,FALSE,FALSE,0.25,-6.666829,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0061123,609.37,22492,-31.521295,-6.054363,-6.054363,5.206,FALSE,FALSE,FALSE,0.25,-6.054363,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0063694,634.92,23435.1,-28.432711,-5.461132,-5.461132,5.206,FALSE,FALSE,FALSE,0.25,-5.461132,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0066373,661.54,24417.5,-25.452196,-4.888658,-4.888658,5.206,FALSE,FALSE,FALSE,0.25,-4.888658,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0069165,689.27,25441,-22.587936,-4.338514,-4.338514,5.206,FALSE,FALSE,FALSE,0.25,-4.338514,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0072075,718.15,26507.3,-19.848392,-3.812324,-3.812324,5.206,FALSE,FALSE,FALSE,0.25,-3.812324,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0075106,748.25,27618.1,-17.242309,-3.311768,-3.311768,5.206,FALSE,FALSE,FALSE,0.25,-3.311768,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0078265,779.6,28775.2,-14.778726,-2.838582,-2.838582,5.206,FALSE,FALSE,FALSE,0.25,-2.838582,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0080987,806.6,29771.9,-12.849376,-2.468008,-2.468008,5.206,FALSE,FALSE,FALSE,0.25,-2.468008,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0081557,812.26,29980.6,-12.466995,-2.394563,-2.394563,5.206,FALSE,FALSE,FALSE,0.25,-2.394563,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0084988,846.28,31236.3,-10.316787,-1.981568,-1.981568,5.206,FALSE,FALSE,FALSE,0.25,-1.981568,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0088563,881.72,32544.4,-8.33811,-1.601519,-1.601519,5.206,FALSE,TRUE,TRUE,0.25,-1.601519,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0092288,918.63,33907,-6.541323,-1.256406,-1.256406,5.206,FALSE,TRUE,TRUE,0.25,-1.256406,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.009617,957.09,35326.3,-4.937145,-0.948288,-0.948288,5.206,FALSE,TRUE,TRUE,0.25,-0.948288,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0100215,997.14,36804.8,-3.53668,-0.679298,-0.679298,5.206,FALSE,TRUE,TRUE,0.25,-0.679298,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.010443,1038.87,38344.9,-2.351424,-0.451643,-0.451643,5.206,FALSE,TRUE,TRUE,0.25,-0.451643,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0108823,1082.33,39949,-1.393286,-0.267611,-0.267611,5.206,TRUE,TRUE,TRUE,0.25,-0.267611,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.01134,1127.59,41619.8,-0.674605,-0.129573,-0.129573,5.206,TRUE,TRUE,TRUE,0.25,-0.129573,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.011817,1174.74,43360.1,-0.208168,-0.039983,-0.039983,5.206,TRUE,TRUE,TRUE,0.25,-0.039983,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.012314,1223.85,45172.7,-0.007229,-0.001388,-0.001388,5.206,TRUE,TRUE,TRUE,0.25,-0.001388,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0124296,1235.26,45594,0,0,0,5.206,TRUE,TRUE,TRUE,0.25,0,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.012832,1275,47060.6,-0.085525,-0.016427,-0.016427,5.206,TRUE,TRUE,TRUE,0.25,-0.016427,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0133717,1328.27,49026.9,-0.457305,-0.087836,-0.087836,5.206,TRUE,TRUE,TRUE,0.25,-0.087836,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0139342,1383.75,51074.8,-1.137343,-0.218452,-0.218452,5.206,TRUE,TRUE,TRUE,0.25,-0.218452,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0145203,1441.54,53207.5,-2.140963,-0.411219,-0.411219,5.206,FALSE,TRUE,TRUE,0.25,-0.411219,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.015131,1501.71,55428.7,-3.484065,-0.669192,-0.669192,5.206,FALSE,TRUE,TRUE,0.25,-0.669192,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0157675,1564.38,57741.8,-5.183146,-0.995538,-0.995538,5.206,FALSE,TRUE,TRUE,0.25,-0.995538,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0164307,1629.64,60150.7,-7.255326,-1.393546,-1.393546,5.206,FALSE,TRUE,TRUE,0.25,-1.393546,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0171218,1697.61,62659.2,-9.718376,-1.86663,-1.86663,5.206,FALSE,TRUE,TRUE,0.25,-1.86663,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.017842,1768.38,65271.3,-12.590743,-2.418331,-2.418331,5.206,FALSE,FALSE,FALSE,0.25,-2.418331,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0185925,1842.07,67991.3,-15.891579,-3.05233,-3.05233,5.206,FALSE,FALSE,FALSE,0.25,-3.05233,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0193745,1918.8,70823.6,-19.640774,-3.772446,-3.772446,5.206,FALSE,FALSE,FALSE,0.25,-3.772446,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0201894,1998.7,73772.6,-23.85898,-4.582646,-4.582646,5.206,FALSE,FALSE,FALSE,0.25,-4.582646,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0210387,2081.89,76843.2,-28.567652,-5.487051,-5.487051,5.206,FALSE,FALSE,FALSE,0.25,-5.487051,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0219236,2168.5,80040.1,-33.789075,-6.489941,-6.489941,5.206,FALSE,FALSE,FALSE,0.25,-6.489941,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0228457,2258.68,83368.4,-39.546398,-7.595762,-7.595762,5.206,FALSE,FALSE,FALSE,0.25,-7.595762,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0238067,2352.55,86833.5,-45.863678,-8.809136,-8.809136,5.206,FALSE,FALSE,FALSE,0.25,-8.809136,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0248081,2450.29,90440.8,-52.765909,-10.134862,-10.134862,5.206,FALSE,FALSE,FALSE,0.25,-10.134862,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0258515,2552.02,94196,-60.279065,-11.57793,-11.57793,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.026938900000000002,2657.93,98105,-68.430141,-13.143525,-13.143525,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.028072,2768.17,102173.9,-77.247193,-14.837036,-14.837036,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0292528,2882.91,106409,-86.759386,-16.664063,-16.664063,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0304832,3002.33,110817,-96.997033,-18.63043,-18.63043,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0317654,3126.62,115404.6,-107.991647,-20.742189,-20.742189,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0331016,3255.97,120178.9,-119.775991,-23.005634,-23.005634,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0344939,3390.58,125147.2,-132.384124,-25.427305,-25.427305,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0359448,3530.65,130317.2,-145.851457,-28.014005,-28.014005,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0363285,3567.65,131683.1,-149.46555,-28.708172,-28.708172,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0374567,3676.39,135696.7,-160.214808,-30.772805,-30.772805,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0390322,3828.03,141293.7,-175.512455,-33.711057,-33.711057,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.040674,3985.79,147116.9,-191.784202,-36.836407,-36.836407,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0423849,4149.92,153174.8,-209.071431,-40.156802,-40.156802,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0441677,4320.65,159476.5,-227.417171,-43.680508,-43.680508,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0460255,4498.24,166031.3,-246.866163,-47.416118,-47.416118,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0479614,4682.94,172848.9,-267.464925,-51.372567,-51.372567,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0499788,4875.04,179939.2,-289.261823,-55.559144,-55.559144,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.052081,5074.8,187312.5,-312.307146,-59.985509,-59.985509,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0542716,5282.52,194979.5,-336.653176,-64.661704,-64.661704,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0565544,5498.5,202951.2,-362.354271,-69.598169,-69.598169,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0589332,5723.03,211238.8,-389.46694,-74.805758,-74.805758,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0614121,5956.44,219854.1,-418.049929,-80.295755,-80.295755,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0639953,6199.05,228809.1,-448.164308,-86.079889,-86.079889,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.066687,6451.21,238116.1,-479.873553,-92.170352,-92.170352,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0694921,6713.25,247788,-513.243643,-98.579817,-98.579817,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0724151,6985.52,257837.9,-548.343152,-105.321456,-105.321456,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.075461,7268.41,268279.3,-585.243344,-112.408956,-112.408956,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0786351,7562.28,279126.1,-624.018277,-119.85654100000001,-119.85654100000001,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0819426,7867.52,290392.6,-664.744901,-127.678992,-127.678992,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0853893,8184.53,302093.4,-707.503166,-135.891664,-135.891664,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.088981,8513.71,314243.5,-752.37613,-144.510512,-144.510512,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0927238,8855.48,326858.4,-799.450072,-153.552106,-153.552106,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.0966239,9210.26,339953.7,-848.814605,-163.033658,-163.033658,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.1006882,9578.5,353545.6,-900.562793,-172.973045,-172.973045,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.1049233,9960.65,367650.6,-954.791275,-183.388827,-183.388827,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.1093367,10357.14,382285.4,-1011.600385,-194.300275,-194.300275,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.1139356,10768.46,397467.2,-1071.094278,-205.727396,-205.727396,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.118728,11195.07,413213.6,-1133.381063,-217.690954,-217.690954,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.123722,11637.45,429542.1,-1198.572929,-230.212497,-230.212497,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.128926,12096.1,446470.9,-1266.786286,-243.314384,-243.314384,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.134349,12571.51,464018.3,-1338.141895,-257.01981,-257.01981,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S3a_PlusYiwu_FlatS_Nominal,情景IIIa：情景II + 义乌主动监测（无先验重优全部s_a）,FALSE,0.14,13064.18,482202.8,-1412.842949,-271.367803,-271.367803,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S3a：S2+义乌主动监测重估s_a（与S2重合）
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,2e-4,20,738.1,-21.678178,-4.163775,-4.163775,5.206,FALSE,FALSE,FALSE,2.2229,-4.163775,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,2.084e-4,20.84,769.2,-21.164506,-4.065112,-4.065112,5.206,FALSE,FALSE,FALSE,2.2189,-4.065112,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,2.172e-4,21.72,801.5,-20.638431,-3.964068,-3.964068,5.206,FALSE,FALSE,FALSE,2.2148,-3.964068,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,2.263e-4,22.63,835.2,-20.100173,-3.860684,-3.860684,5.206,FALSE,FALSE,FALSE,2.2105,-3.860684,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,2.358e-4,23.58,870.4,-19.55002,-3.755015,-3.755015,5.206,FALSE,FALSE,FALSE,2.2062,-3.755015,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,2.458e-4,24.57,907,-18.988337,-3.647131,-3.647131,5.206,FALSE,FALSE,FALSE,2.2016,-3.647131,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,2.561e-4,25.61,945.1,-18.415576,-3.53712,-3.53712,5.206,FALSE,FALSE,FALSE,2.1969,-3.53712,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,2.669e-4,26.68,984.9,-17.832283,-3.425085,-3.425085,5.206,FALSE,FALSE,FALSE,2.1921,-3.425085,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,2.781e-4,27.8,1026.3,-17.23911,-3.311153,-3.311153,5.206,FALSE,FALSE,FALSE,2.1871,-3.311153,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,2.898e-4,28.97,1069.4,-16.636828,-3.195472,-3.195472,5.206,FALSE,FALSE,FALSE,2.1819,-3.195472,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,3.02e-4,30.19,1114.4,-16.026337,-3.078213,-3.078213,5.206,FALSE,FALSE,FALSE,2.1766,-3.078213,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,3.147e-4,31.46,1161.3,-15.408684,-2.959579,-2.959579,5.206,FALSE,FALSE,FALSE,2.1711,-2.959579,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,3.279e-4,32.79,1210.1,-14.785073,-2.839801,-2.839801,5.206,FALSE,FALSE,FALSE,2.1654,-2.839801,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,3.417e-4,34.16,1261,-14.15689,-2.719145,-2.719145,5.206,FALSE,FALSE,FALSE,2.1595,-2.719145,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,3.561e-4,35.6,1314.1,-13.525717,-2.597914,-2.597914,5.206,FALSE,FALSE,FALSE,2.1534,-2.597914,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,3.711e-4,37.1,1369.3,-12.893352,-2.476454,-2.476454,5.206,FALSE,FALSE,FALSE,2.1472,-2.476454,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,3.867e-4,38.66,1426.9,-12.261837,-2.355158,-2.355158,5.206,FALSE,FALSE,FALSE,2.1407,-2.355158,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,4.029e-4,40.28,1486.9,-11.633482,-2.234468,-2.234468,5.206,FALSE,FALSE,FALSE,2.1339,-2.234468,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,4.199e-4,41.98,1549.4,-11.010891,-2.114886,-2.114886,5.206,FALSE,FALSE,FALSE,2.127,-2.114886,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,4.375e-4,43.74,1614.6,-10.396999,-1.996974,-1.996974,5.206,FALSE,FALSE,FALSE,2.1198,-1.996974,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,4.559e-4,45.58,1682.5,-9.795101,-1.881366,-1.881366,5.206,FALSE,TRUE,TRUE,2.1124,-1.881366,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,4.751e-4,47.5,1753.2,-9.208894,-1.768772,-1.768772,5.206,FALSE,TRUE,TRUE,2.1047,-1.768772,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,4.951e-4,49.5,1827,-8.642518,-1.659987,-1.659987,5.206,FALSE,TRUE,TRUE,2.0967,-1.659987,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,5.159e-4,51.58,1903.8,-8.100603,-1.5559,-1.5559,5.206,FALSE,TRUE,TRUE,2.0885,-1.5559,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,5.376e-4,53.75,1983.9,-7.588319,-1.457505,-1.457505,5.206,FALSE,TRUE,TRUE,2.0799,-1.457505,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,5.602e-4,56.01,2067.3,-7.111432,-1.365908,-1.365908,5.206,FALSE,TRUE,TRUE,2.0711,-1.365908,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,5.838e-4,58.36,2154.2,-6.676363,-1.282344,-1.282344,5.206,FALSE,TRUE,TRUE,2.0619,-1.282344,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,6.084e-4,60.82,2244.8,-6.290257,-1.208183,-1.208183,5.206,FALSE,TRUE,TRUE,2.0523,-1.208183,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,6.339e-4,63.37,2339.2,-5.961046,-1.144951,-1.144951,5.206,FALSE,TRUE,TRUE,2.0424,-1.144951,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,6.606e-4,66.04,2437.5,-5.697532,-1.094337,-1.094337,5.206,FALSE,TRUE,TRUE,2.0322,-1.094337,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,6.884e-4,68.82,2540,-5.50946,-1.058214,-1.058214,5.206,FALSE,TRUE,TRUE,2.0215,-1.058214,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,7.174e-4,71.71,2646.8,-5.407606,-1.038651,-1.038651,5.206,FALSE,TRUE,TRUE,2.0104,-1.038651,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,7.475e-4,74.73,2758.1,-5.363452,-1.03017,-1.03017,5.206,FALSE,TRUE,TRUE,2.0044,-1.03017,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,7.79e-4,77.87,2874.1,-5.318519,-1.021539,-1.021539,5.206,FALSE,TRUE,TRUE,1.999,-1.021539,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,8.117e-4,81.14,2994.9,-5.27202,-1.012608,-1.012608,5.206,FALSE,TRUE,TRUE,1.9933,-1.012608,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,8.459e-4,84.55,3120.9,-5.223919,-1.003369,-1.003369,5.206,FALSE,TRUE,TRUE,1.9874,-1.003369,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,8.815e-4,88.11,3252.1,-5.174181,-0.993816,-0.993816,5.206,FALSE,TRUE,TRUE,1.9812,-0.993816,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,9.185e-4,91.81,3388.8,-5.12277,-0.983941,-0.983941,5.206,FALSE,TRUE,TRUE,1.9748000000000001,-0.983941,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,9.572e-4,95.67,3531.3,-5.069653,-0.973739,-0.973739,5.206,FALSE,TRUE,TRUE,1.9681,-0.973739,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,9.974e-4,99.69,3679.7,-5.014798,-0.963203,-0.963203,5.206,FALSE,TRUE,TRUE,1.9612,-0.963203,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0010394,103.88,3834.4,-4.958175,-0.952327,-0.952327,5.206,FALSE,TRUE,TRUE,1.9539,-0.952327,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0010831,108.25,3995.6,-4.899755,-0.941107,-0.941107,5.206,FALSE,TRUE,TRUE,1.9464,-0.941107,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0011287,112.8,4163.6,-4.839511,-0.929535,-0.929535,5.206,FALSE,TRUE,TRUE,1.9386,-0.929535,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0011761,117.54,4338.6,-4.777421,-0.91761,-0.91761,5.206,FALSE,TRUE,TRUE,1.9304,-0.91761,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0012256,122.49,4521,-4.713462,-0.905325,-0.905325,5.206,FALSE,TRUE,TRUE,1.9219,-0.905325,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0012772,127.63,4711,-4.647615,-0.892678,-0.892678,5.206,FALSE,TRUE,TRUE,1.9131,-0.892678,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0013309,133,4909.1,-4.579866,-0.879665,-0.879665,5.206,FALSE,TRUE,TRUE,1.9039,-0.879665,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0013869,138.59,5115.4,-4.510203,-0.866284,-0.866284,5.206,FALSE,TRUE,TRUE,1.8944,-0.866284,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0014452,144.42,5330.4,-4.438615,-0.852534,-0.852534,5.206,FALSE,TRUE,TRUE,1.8844,-0.852534,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.001506,150.49,5554.5,-4.365099,-0.838414,-0.838414,5.206,FALSE,TRUE,TRUE,1.8741,-0.838414,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0015693,156.81,5787.9,-4.289653,-0.823923,-0.823923,5.206,FALSE,TRUE,TRUE,1.8634,-0.823923,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0016353,163.4,6031.2,-4.21228,-0.809062,-0.809062,5.206,FALSE,TRUE,TRUE,1.8522,-0.809062,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0017041,170.27,6284.6,-4.132986,-0.793832,-0.793832,5.206,FALSE,TRUE,TRUE,1.8406,-0.793832,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0017758,177.42,6548.7,-4.051784,-0.778235,-0.778235,5.206,FALSE,TRUE,TRUE,1.8286,-0.778235,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0018505,184.88,6823.9,-3.968688,-0.762274,-0.762274,5.206,FALSE,TRUE,TRUE,1.8161,-0.762274,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0019283,192.65,7110.7,-3.883719,-0.745954,-0.745954,5.206,FALSE,TRUE,TRUE,1.8031,-0.745954,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0020094,200.74,7409.5,-3.796901,-0.729279,-0.729279,5.206,FALSE,TRUE,TRUE,1.7896,-0.729279,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.002094,209.18,7720.8,-3.708264,-0.712254,-0.712254,5.206,FALSE,TRUE,TRUE,1.7756,-0.712254,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.002182,217.97,8045.2,-3.617842,-0.694887,-0.694887,5.206,FALSE,TRUE,TRUE,1.7611,-0.694887,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0022738,227.12,8383.2,-3.525672,-0.677184,-0.677184,5.206,FALSE,TRUE,TRUE,1.746,-0.677184,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0023695,236.67,8735.4,-3.4318,-0.659153,-0.659153,5.206,FALSE,TRUE,TRUE,1.7303,-0.659153,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0024691,246.61,9102.4,-3.336272,-0.640805,-0.640805,5.206,FALSE,TRUE,TRUE,1.7141,-0.640805,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.002573,256.97,9484.8,-3.239143,-0.622149,-0.622149,5.206,FALSE,TRUE,TRUE,1.6972,-0.622149,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0026812,267.76,9883.2,-3.14047,-0.603197,-0.603197,5.206,FALSE,TRUE,TRUE,1.6797,-0.603197,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.002794,279.01,10298.4,-3.040317,-0.58396,-0.58396,5.206,FALSE,TRUE,TRUE,1.6616,-0.58396,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0029115,290.73,10730.9,-2.938752,-0.564453,-0.564453,5.206,FALSE,TRUE,TRUE,1.6427,-0.564453,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.003034,302.94,11181.6,-2.835851,-0.544688,-0.544688,5.206,FALSE,TRUE,TRUE,1.6232,-0.544688,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0031616,315.66,11651.2,-2.731692,-0.524682,-0.524682,5.206,FALSE,TRUE,TRUE,1.603,-0.524682,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0032946,328.92,12140.4,-2.626364,-0.504451,-0.504451,5.206,FALSE,TRUE,TRUE,1.582,-0.504451,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0034332,342.73,12650.2,-2.519959,-0.484014,-0.484014,5.206,FALSE,TRUE,TRUE,1.5602,-0.484014,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0035776,357.12,13181.4,-2.412579,-0.463389,-0.463389,5.206,FALSE,TRUE,TRUE,1.5376,-0.463389,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0037281,372.11,13734.8,-2.304334,-0.442598,-0.442598,5.206,FALSE,TRUE,TRUE,1.5142,-0.442598,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0038849,387.73,14311.4,-2.195342,-0.421664,-0.421664,5.206,FALSE,TRUE,TRUE,1.4899,-0.421664,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0040483,404.01,14912.1,-2.085732,-0.400611,-0.400611,5.206,FALSE,TRUE,TRUE,1.4647,-0.400611,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0042186,420.97,15538,-1.975645,-0.379466,-0.379466,5.206,FALSE,TRUE,TRUE,1.4386,-0.379466,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.004396,438.63,16190.2,-1.865234,-0.358259,-0.358259,5.206,TRUE,TRUE,TRUE,1.4115,-0.358259,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0045809,457.04,16869.6,-1.754666,-0.337023,-0.337023,5.206,TRUE,TRUE,TRUE,1.3834,-0.337023,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0047736,476.22,17577.5,-1.644128,-0.315791,-0.315791,5.206,TRUE,TRUE,TRUE,1.3543,-0.315791,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0049744,496.2,18315,-1.53382,-0.294604,-0.294604,5.206,TRUE,TRUE,TRUE,1.3241,-0.294604,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0051836,517.02,19083.4,-1.423967,-0.273504,-0.273504,5.206,TRUE,TRUE,TRUE,1.2928,-0.273504,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0054016,538.71,19883.9,-1.314816,-0.25254,-0.25254,5.206,TRUE,TRUE,TRUE,1.2602,-0.25254,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0056288,561.3,20717.9,-1.206641,-0.231762,-0.231762,5.206,TRUE,TRUE,TRUE,1.2265,-0.231762,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0058656,584.84,21586.8,-1.099745,-0.21123,-0.21123,5.206,TRUE,TRUE,TRUE,1.1916,-0.21123,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0061123,609.37,22492,-0.994464,-0.191009,-0.191009,5.206,TRUE,TRUE,TRUE,1.1553,-0.191009,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0063694,634.92,23435.1,-0.891172,-0.171169,-0.171169,5.206,TRUE,TRUE,TRUE,1.1176,-0.171169,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0066373,661.54,24417.5,-0.790285,-0.151792,-0.151792,5.206,TRUE,TRUE,TRUE,1.0786,-0.151792,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0069165,689.27,25441,-0.692266,-0.132965,-0.132965,5.206,TRUE,TRUE,TRUE,1.038,-0.132965,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0072075,718.15,26507.3,-0.597628,-0.114788,-0.114788,5.206,TRUE,TRUE,TRUE,0.996,-0.114788,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0075106,748.25,27618.1,-0.506944,-0.09737,-0.09737,5.206,TRUE,TRUE,TRUE,0.9523,-0.09737,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0078265,779.6,28775.2,-0.420852,-0.080834,-0.080834,5.206,TRUE,TRUE,TRUE,0.907,-0.080834,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0080987,806.6,29771.9,-0.353404,-0.067879,-0.067879,5.206,TRUE,TRUE,TRUE,0.8681,-0.067879,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0081557,812.26,29980.6,-0.340058,-0.065316,-0.065316,5.206,TRUE,TRUE,TRUE,0.86,-0.065316,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0084988,846.28,31236.3,-0.265351,-0.050967,-0.050967,5.206,TRUE,TRUE,TRUE,0.8112,-0.050967,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0088563,881.72,32544.4,-0.197607,-0.037955,-0.037955,5.206,TRUE,TRUE,TRUE,0.7605,-0.037955,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0092288,918.63,33907,-0.137798,-0.026467,-0.026467,5.206,TRUE,TRUE,TRUE,0.7079,-0.026467,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.009617,957.09,35326.3,-0.087004,-0.016711,-0.016711,5.206,TRUE,TRUE,TRUE,0.6533,-0.016711,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0100215,997.14,36804.8,-0.046424,-0.008917,-0.008917,5.206,TRUE,TRUE,TRUE,0.5966,-0.008917,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.010443,1038.87,38344.9,-0.017388,-0.00334,-0.00334,5.206,TRUE,TRUE,TRUE,0.5377,-0.00334,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0108823,1082.33,39949,-0.001369,-2.63e-4,-2.63e-4,5.206,TRUE,TRUE,TRUE,0.4766,-2.63e-4,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.01134,1127.59,41619.8,0,0,0,5.206,TRUE,TRUE,TRUE,0.4131,0,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.011817,1174.74,43360.1,-0.015088,-0.002898,-0.002898,5.206,TRUE,TRUE,TRUE,0.3473,-0.002898,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.012314,1223.85,45172.7,-0.048631,-0.009341,-0.009341,5.206,TRUE,TRUE,TRUE,0.2788,-0.009341,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0124296,1235.26,45594,-0.059025,-0.011337,-0.011337,5.206,TRUE,TRUE,TRUE,0.263,-0.011337,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.012832,1275,47060.6,-0.102841,-0.019753,-0.019753,5.206,TRUE,TRUE,TRUE,0.2078,-0.019753,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0133717,1328.27,49026.9,-0.180159,-0.034604,-0.034604,5.206,TRUE,TRUE,TRUE,0.134,-0.034604,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0139342,1383.75,51074.8,-0.283283,-0.054411,-0.054411,5.206,TRUE,TRUE,TRUE,0.0575,-0.054411,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0145203,1441.54,53207.5,-0.427763,-0.082161,-0.082161,5.206,TRUE,TRUE,TRUE,0,-0.082161,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.015131,1501.71,55428.7,-0.854177,-0.164064,-0.164064,5.206,TRUE,TRUE,TRUE,0,-0.164064,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0157675,1564.38,57741.8,-1.665821,-0.319958,-0.319958,5.206,TRUE,TRUE,TRUE,0,-0.319958,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0164307,1629.64,60150.7,-2.879525,-0.553077,-0.553077,5.206,FALSE,TRUE,TRUE,0,-0.553077,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0171218,1697.61,62659.2,-4.512754,-0.866774,-0.866774,5.206,FALSE,TRUE,TRUE,0,-0.866774,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.017842,1768.38,65271.3,-6.583636,-1.264533,-1.264533,5.206,FALSE,TRUE,TRUE,0,-1.264533,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0185925,1842.07,67991.3,-9.110995,-1.749968,-1.749968,5.206,FALSE,TRUE,TRUE,0,-1.749968,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0193745,1918.8,70823.6,-12.114383,-2.326836,-2.326836,5.206,FALSE,FALSE,FALSE,0,-2.326836,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0201894,1998.7,73772.6,-15.614114,-2.999037,-2.999037,5.206,FALSE,FALSE,FALSE,0,-2.999037,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0210387,2081.89,76843.2,-19.631293,-3.770625,-3.770625,5.206,FALSE,FALSE,FALSE,0,-3.770625,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0219236,2168.5,80040.1,-24.187859,-4.645814,-4.645814,5.206,FALSE,FALSE,FALSE,0,-4.645814,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0228457,2258.68,83368.4,-29.306615,-5.628985,-5.628985,5.206,FALSE,FALSE,FALSE,0,-5.628985,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0238067,2352.55,86833.5,-35.011271,-6.724691,-6.724691,5.206,FALSE,FALSE,FALSE,0,-6.724691,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0248081,2450.29,90440.8,-41.32648,-7.937666,-7.937666,5.206,FALSE,FALSE,FALSE,0,-7.937666,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0258515,2552.02,94196,-48.277878,-9.2728370000000009,-9.2728370000000009,5.206,FALSE,FALSE,FALSE,0,-9.2728370000000009,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.026938900000000002,2657.93,98105,-55.89213,-10.735322,-10.735322,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.028072,2768.17,102173.9,-64.19697,-12.330451,-12.330451,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0292528,2882.91,106409,-73.221247,-14.063763,-14.063763,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0304832,3002.33,110817,-82.994972,-15.941024,-15.941024,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0317654,3126.62,115404.6,-93.549367,-17.968229,-17.968229,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0331016,3255.97,120178.9,-104.916913,-20.151619,-20.151619,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0344939,3390.58,125147.2,-117.131403,-22.497682,-22.497682,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0359448,3530.65,130317.2,-130.227998,-25.013173,-25.013173,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0363285,3567.65,131683.1,-133.750238,-25.689698,-25.689698,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0374567,3676.39,135696.7,-144.243278,-27.705119,-27.705119,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0390322,3828.03,141293.7,-159.215304,-30.580828,-30.580828,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.040674,3985.79,147116.9,-175.183675,-33.647908,-33.647908,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0423849,4149.92,153174.8,-192.189588,-36.91427,-36.91427,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0441677,4320.65,159476.5,-210.27591,-40.388149,-40.388149,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0460255,4498.24,166031.3,-229.487232,-44.078109,-44.078109,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0479614,4682.94,172848.9,-249.869949,-47.993062,-47.993062,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0499788,4875.04,179939.2,-271.472322,-52.142276,-52.142276,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.052081,5074.8,187312.5,-294.344558,-56.535396,-56.535396,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0542716,5282.52,194979.5,-318.538879,-61.182452,-61.182452,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0565544,5498.5,202951.2,-344.109607,-66.093877,-66.093877,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0589332,5723.03,211238.8,-371.113239,-71.280523,-71.280523,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0614121,5956.44,219854.1,-399.608534,-76.753676,-76.753676,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0639953,6199.05,228809.1,-429.656598,-82.525073,-82.525073,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.066687,6451.21,238116.1,-461.320973,-88.606918,-88.606918,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0694921,6713.25,247788,-494.667727,-95.011901,-95.011901,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0724151,6985.52,257837.9,-529.765552,-101.753216,-101.753216,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.075461,7268.41,268279.3,-566.685858,-108.844579,-108.844579,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0786351,7562.28,279126.1,-605.502877,-116.300248,-116.300248,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0819426,7867.52,290392.6,-646.29376,-124.135041,-124.135041,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0853893,8184.53,302093.4,-689.138691,-132.36436,-132.36436,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.088981,8513.71,314243.5,-734.12099,-141.004207,-141.004207,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0927238,8855.48,326858.4,-781.327227,-150.071212,-150.071212,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.0966239,9210.26,339953.7,-830.847337,-159.582646,-159.582646,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.1006882,9578.5,353545.6,-882.774738,-169.556455,-169.556455,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.1049233,9960.65,367650.6,-937.206453,-180.011272,-180.011272,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.1093367,10357.14,382285.4,-994.243228,-190.966449,-190.966449,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.1139356,10768.46,397467.2,-1053.989666,-202.442076,-202.442076,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.118728,11195.07,413213.6,-1116.554348,-214.45901,-214.45901,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.123722,11637.45,429542.1,-1182.049971,-227.038896,-227.038896,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.128926,12096.1,446470.9,-1250.593477,-240.204196,-240.204196,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.134349,12571.51,464018.3,-1322.306189,-253.978212,-253.978212,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4a_MultiSero_FreeBg_Nominal,情景IVa：多省混合血清 + 放开未知背景b0自由重优（名义ECDC核）,TRUE,0.14,13064.18,482202.8,-1397.313951,-268.385115,-268.385115,5.206,FALSE,FALSE,FALSE,0,-10.5,"S4a：32条血清学·ECDC名义曲线+自由b0∈[0,5%]"
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,2e-4,20,738.1,-266.068244,-51.104307,-51.104307,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,2.084e-4,20.84,769.2,-265.735072,-51.040314,-51.040314,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,2.172e-4,21.72,801.5,-265.388749,-50.973795,-50.973795,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,2.263e-4,22.63,835.2,-265.028791,-50.904657,-50.904657,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,2.358e-4,23.58,870.4,-264.654701,-50.832805,-50.832805,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,2.458e-4,24.57,907,-264.265963,-50.758139,-50.758139,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,2.561e-4,25.61,945.1,-263.862051,-50.680558,-50.680558,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,2.669e-4,26.68,984.9,-263.442417,-50.599959,-50.599959,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,2.781e-4,27.8,1026.3,-263.006504,-50.516232,-50.516232,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,2.898e-4,28.97,1069.4,-262.553733,-50.429267,-50.429267,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,3.02e-4,30.19,1114.4,-262.083514,-50.338951,-50.338951,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,3.147e-4,31.46,1161.3,-261.595236,-50.245166,-50.245166,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,3.279e-4,32.79,1210.1,-261.088276,-50.147794,-50.147794,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,3.417e-4,34.16,1261,-260.561992,-50.046709,-50.046709,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,3.561e-4,35.6,1314.1,-260.015726,-49.941787,-49.941787,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,3.711e-4,37.1,1369.3,-259.448805,-49.832897,-49.832897,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,3.867e-4,38.66,1426.9,-258.860538,-49.719907,-49.719907,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,4.029e-4,40.28,1486.9,-258.250219,-49.602682,-49.602682,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,4.199e-4,41.98,1549.4,-257.617125,-49.481082,-49.481082,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,4.375e-4,43.74,1614.6,-256.960517,-49.354966,-49.354966,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,4.559e-4,45.58,1682.5,-256.279641,-49.224189,-49.224189,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,4.751e-4,47.5,1753.2,-255.573726,-49.088602,-49.088602,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,4.951e-4,49.5,1827,-254.841987,-48.948055,-48.948055,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,5.159e-4,51.58,1903.8,-254.083624,-48.802395,-48.802395,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,5.376e-4,53.75,1983.9,-253.297822,-48.651464,-48.651464,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,5.602e-4,56.01,2067.3,-252.483751,-48.495104,-48.495104,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,5.838e-4,58.36,2154.2,-251.640569,-48.333152,-48.333152,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,6.084e-4,60.82,2244.8,-250.767419,-48.165444,-48.165444,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,6.339e-4,63.37,2339.2,-249.863434,-47.991814,-47.991814,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,6.606e-4,66.04,2437.5,-248.927732,-47.812091,-47.812091,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,6.884e-4,68.82,2540,-247.959422,-47.626106,-47.626106,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,7.174e-4,71.71,2646.8,-246.957602,-47.433684,-47.433684,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,7.475e-4,74.73,2758.1,-245.921359,-47.234651,-47.234651,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,7.79e-4,77.87,2874.1,-244.849773,-47.028829,-47.028829,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,8.117e-4,81.14,2994.9,-243.741915,-46.81604,-46.81604,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,8.459e-4,84.55,3120.9,-242.596848,-46.596105,-46.596105,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,8.815e-4,88.11,3252.1,-241.41363,-46.368842,-46.368842,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,9.185e-4,91.81,3388.8,-240.191315,-46.134069,-46.134069,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,9.572e-4,95.67,3531.3,-238.92895,-45.891604,-45.891604,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,9.974e-4,99.69,3679.7,-237.625582,-45.641263,-45.641263,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0010394,103.88,3834.4,-236.280255,-45.382863,-45.382863,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0010831,108.25,3995.6,-234.892013,-45.11622,-45.11622,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0011287,112.8,4163.6,-233.4599,-44.841151,-44.841151,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0011761,117.54,4338.6,-231.982964,-44.557473,-44.557473,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0012256,122.49,4521,-230.460256,-44.265003,-44.265003,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0012772,127.63,4711,-228.890831,-43.96356,-43.96356,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0013309,133,4909.1,-227.273753,-43.652964,-43.652964,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0013869,138.59,5115.4,-225.608092,-43.333037,-43.333037,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0014452,144.42,5330.4,-223.892931,-43.003603,-43.003603,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.001506,150.49,5554.5,-222.127363,-42.664486,-42.664486,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0015693,156.81,5787.9,-220.310497,-42.315517,-42.315517,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0016353,163.4,6031.2,-218.441457,-41.956526,-41.956526,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0017041,170.27,6284.6,-216.519387,-41.58735,-41.58735,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0017758,177.42,6548.7,-214.543451,-41.207828,-41.207828,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0018505,184.88,6823.9,-212.512839,-40.817804,-40.817804,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0019283,192.65,7110.7,-210.426766,-40.417127,-40.417127,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0020094,200.74,7409.5,-208.284478,-40.005653,-40.005653,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.002094,209.18,7720.8,-206.085257,-39.583244,-39.583244,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.002182,217.97,8045.2,-203.828421,-39.149769,-39.149769,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0022738,227.12,8383.2,-201.513329,-38.705104,-38.705104,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0023695,236.67,8735.4,-199.139391,-38.249136,-38.249136,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0024691,246.61,9102.4,-196.706064,-37.781762,-37.781762,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.002573,256.97,9484.8,-194.212868,-37.302888,-37.302888,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0026812,267.76,9883.2,-191.659383,-36.812435,-36.812435,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.002794,279.01,10298.4,-189.045263,-36.310335,-36.310335,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0029115,290.73,10730.9,-186.370239,-35.796538,-35.796538,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.003034,302.94,11181.6,-183.634129,-35.271007,-35.271007,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0031616,315.66,11651.2,-180.836844,-34.733726,-34.733726,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0032946,328.92,12140.4,-177.978404,-34.184699,-34.184699,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0034332,342.73,12650.2,-175.058938,-33.623951,-33.623951,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0035776,357.12,13181.4,-172.078705,-33.051531,-33.051531,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0037281,372.11,13734.8,-169.038095,-32.467515,-32.467515,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0038849,387.73,14311.4,-165.937648,-31.872005,-31.872005,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0040483,404.01,14912.1,-162.778061,-31.265137,-31.265137,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0042186,420.97,15538,-159.560201,-30.647075,-30.647075,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.004396,438.63,16190.2,-156.285115,-30.018022,-30.018022,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0045809,457.04,16869.6,-152.954039,-29.378215,-29.378215,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0047736,476.22,17577.5,-149.568411,-28.72793,-28.72793,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0049744,496.2,18315,-146.129875,-28.067483,-28.067483,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0051836,517.02,19083.4,-142.64029,-27.397231,-27.397231,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0054016,538.71,19883.9,-139.101733,-26.717573,-26.717573,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0056288,561.3,20717.9,-135.516501,-26.028949,-26.028949,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0058656,584.84,21586.8,-131.887113,-25.331845,-25.331845,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0061123,609.37,22492,-128.216308,-24.626785,-24.626785,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0063694,634.92,23435.1,-124.507039,-23.914338,-23.914338,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0066373,661.54,24417.5,-120.762471,-23.195111,-23.195111,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0069165,689.27,25441,-116.985969,-22.46975,-22.46975,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0072075,718.15,26507.3,-113.181095,-21.738939,-21.738939,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0075106,748.25,27618.1,-109.3516,-21.0034,-21.0034,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0078265,779.6,28775.2,-105.50141,-20.263886,-20.263886,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0080987,806.6,29771.9,-102.293847,-19.647802,-19.647802,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0081557,812.26,29980.6,-101.634626,-19.521184,-19.521184,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0084988,846.28,31236.3,-97.755511,-18.776114,-18.776114,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0088563,881.72,32544.4,-93.86849,-18.029525,-18.029525,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0092288,918.63,33907,-89.978138,-17.282297,-17.282297,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.009617,957.09,35326.3,-86.089186,-16.535337,-16.535337,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0100215,997.14,36804.8,-82.206513,-15.789584,-15.789584,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.010443,1038.87,38344.9,-78.335149,-15.046003,-15.046003,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0108823,1082.33,39949,-74.480274,-14.305588,-14.305588,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.01134,1127.59,41619.8,-70.647224,-13.569366,-13.569366,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.011817,1174.74,43360.1,-66.841491,-12.838391,-12.838391,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.012314,1223.85,45172.7,-63.068729,-12.113748,-12.113748,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0124296,1235.26,45594,-62.218659,-11.950473,-11.950473,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.012832,1275,47060.6,-59.334759,-11.396556,-11.396556,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0133717,1328.27,49026.9,-55.645577,-10.687967,-10.687967,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0139342,1383.75,51074.8,-52.007356,-9.989166,-9.989166,5.206,FALSE,FALSE,FALSE,0.25,-9.989166,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0145203,1441.54,53207.5,-48.42646,-9.301376,-9.301376,5.206,FALSE,FALSE,FALSE,0.25,-9.301376,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.015131,1501.71,55428.7,-44.909446,-8.625855,-8.625855,5.206,FALSE,FALSE,FALSE,0.25,-8.625855,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0157675,1564.38,57741.8,-41.463075,-7.963903,-7.963903,5.206,FALSE,FALSE,FALSE,0.25,-7.963903,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0164307,1629.64,60150.7,-38.09432,-7.316859,-7.316859,5.206,FALSE,FALSE,FALSE,0.25,-7.316859,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0171218,1697.61,62659.2,-34.810376,-6.686105,-6.686105,5.206,FALSE,FALSE,FALSE,0.25,-6.686105,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.017842,1768.38,65271.3,-31.618668,-6.073066,-6.073066,5.206,FALSE,FALSE,FALSE,0.25,-6.073066,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0185925,1842.07,67991.3,-28.526862,-5.479216,-5.479216,5.206,FALSE,FALSE,FALSE,0.25,-5.479216,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0193745,1918.8,70823.6,-25.542876,-4.906076,-4.906076,5.206,FALSE,FALSE,FALSE,0.25,-4.906076,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0201894,1998.7,73772.6,-22.674887,-4.355215,-4.355215,5.206,FALSE,FALSE,FALSE,0.25,-4.355215,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0210387,2081.89,76843.2,-19.931348,-3.828257,-3.828257,5.206,FALSE,FALSE,FALSE,0.25,-3.828257,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0219236,2168.5,80040.1,-17.320993,-3.326881,-3.326881,5.206,FALSE,FALSE,FALSE,0.25,-3.326881,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0228457,2258.68,83368.4,-14.852855,-2.85282,-2.85282,5.206,FALSE,FALSE,FALSE,0.25,-2.85282,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0238067,2352.55,86833.5,-12.536273,-2.407869,-2.407869,5.206,FALSE,FALSE,FALSE,0.25,-2.407869,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0248081,2450.29,90440.8,-10.38091,-1.993884,-1.993884,5.206,FALSE,FALSE,FALSE,0.25,-1.993884,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0258515,2552.02,94196,-8.396763,-1.612785,-1.612785,5.206,FALSE,TRUE,TRUE,0.25,-1.612785,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.026938900000000002,2657.93,98105,-6.594179,-1.266558,-1.266558,5.206,FALSE,TRUE,TRUE,0.25,-1.266558,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.028072,2768.17,102173.9,-4.983867,-0.957262,-0.957262,5.206,FALSE,TRUE,TRUE,0.25,-0.957262,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0292528,2882.91,106409,-3.576917,-0.687026,-0.687026,5.206,FALSE,TRUE,TRUE,0.25,-0.687026,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0304832,3002.33,110817,-2.384813,-0.458056,-0.458056,5.206,FALSE,TRUE,TRUE,0.25,-0.458056,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0317654,3126.62,115404.6,-1.419453,-0.272637,-0.272637,5.206,TRUE,TRUE,TRUE,0.25,-0.272637,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0331016,3255.97,120178.9,-0.69316,-0.133137,-0.133137,5.206,TRUE,TRUE,TRUE,0.25,-0.133137,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0344939,3390.58,125147.2,-0.218708,-0.042008,-0.042008,5.206,TRUE,TRUE,TRUE,0.25,-0.042008,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0359448,3530.65,130317.2,-0.009336,-0.001793,-0.001793,5.206,TRUE,TRUE,TRUE,0.25,-0.001793,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0363285,3567.65,131683.1,0,0,0,5.206,TRUE,TRUE,TRUE,0.25,0,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0374567,3676.39,135696.7,-0.078766,-0.015129,-0.015129,5.206,TRUE,TRUE,TRUE,0.25,-0.015129,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0390322,3828.03,141293.7,-0.44123,-0.084748,-0.084748,5.206,TRUE,TRUE,TRUE,0.25,-0.084748,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.040674,3985.79,147116.9,-1.111486,-0.213485,-0.213485,5.206,TRUE,TRUE,TRUE,0.25,-0.213485,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0423849,4149.92,153174.8,-2.104841,-0.404281,-0.404281,5.206,FALSE,TRUE,TRUE,0.25,-0.404281,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0441677,4320.65,159476.5,-3.437176,-0.660186,-0.660186,5.206,FALSE,TRUE,TRUE,0.25,-0.660186,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0460255,4498.24,166031.3,-5.124969,-0.984364,-0.984364,5.206,FALSE,TRUE,TRUE,0.25,-0.984364,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0479614,4682.94,172848.9,-7.185322,-1.3801,-1.3801,5.206,FALSE,TRUE,TRUE,0.25,-1.3801,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0499788,4875.04,179939.2,-9.635983,-1.850804,-1.850804,5.206,FALSE,TRUE,TRUE,0.25,-1.850804,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.052081,5074.8,187312.5,-12.495379,-2.400015,-2.400015,5.206,FALSE,FALSE,FALSE,0.25,-2.400015,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0542716,5282.52,194979.5,-15.78264,-3.031406,-3.031406,5.206,FALSE,FALSE,FALSE,0.25,-3.031406,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0565544,5498.5,202951.2,-19.517631,-3.748794,-3.748794,5.206,FALSE,FALSE,FALSE,0.25,-3.748794,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0589332,5723.03,211238.8,-23.720982,-4.556141,-4.556141,5.206,FALSE,FALSE,FALSE,0.25,-4.556141,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0614121,5956.44,219854.1,-28.414122,-5.457562,-5.457562,5.206,FALSE,FALSE,FALSE,0.25,-5.457562,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0639953,6199.05,228809.1,-33.619308,-6.457334,-6.457334,5.206,FALSE,FALSE,FALSE,0.25,-6.457334,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.066687,6451.21,238116.1,-39.359664,-7.559896,-7.559896,5.206,FALSE,FALSE,FALSE,0.25,-7.559896,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0694921,6713.25,247788,-45.659218,-8.769865,-8.769865,5.206,FALSE,FALSE,FALSE,0.25,-8.769865,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0724151,6985.52,257837.9,-52.542933,-10.092035,-10.092035,5.206,FALSE,FALSE,FALSE,0.25,-10.092035,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.075461,7268.41,268279.3,-60.036753,-11.53139,-11.53139,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0786351,7562.28,279126.1,-68.16764,-13.093107,-13.093107,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0819426,7867.52,290392.6,-76.963618,-14.78257,-14.78257,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0853893,8184.53,302093.4,-86.453815,-16.605373,-16.605373,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.088981,8513.71,314243.5,-96.668509,-18.567331,-18.567331,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0927238,8855.48,326858.4,-107.639176,-20.674491,-20.674491,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.0966239,9210.26,339953.7,-119.398537,-22.933137,-22.933137,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.1006882,9578.5,353545.6,-131.980611,-25.349803,-25.349803,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.1049233,9960.65,367650.6,-145.420768,-27.931283,-27.931283,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.1093367,10357.14,382285.4,-159.755778,-30.68464,-30.68464,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.1139356,10768.46,397467.2,-175.023877,-33.617217,-33.617217,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.118728,11195.07,413213.6,-191.264818,-36.73665,-36.73665,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.123722,11637.45,429542.1,-208.519934,-40.050878,-40.050878,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.128926,12096.1,446470.9,-226.832202,-43.568155,-43.568155,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.134349,12571.51,464018.3,-246.246309,-47.297065,-47.297065,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）
+S4b_MultiSero_Serion2008_FixedBg,情景IVb：多省混合血清 + Serion 2008历史换算敏感性核（固定b0=0.25%）,TRUE,0.14,13064.18,482202.8,-266.808716,-51.246531,-51.246531,5.206,FALSE,FALSE,FALSE,0.25,-10.5,S4b：32条血清学·Serion 2008曲线（固定b0）

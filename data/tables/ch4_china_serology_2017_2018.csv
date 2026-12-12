@@ -1,0 +1,9 @@
+study_scope,sample_window,geography,age_group,sample_n,measure,estimate,lower_95ci,upper_95ci,unit,threshold_or_definition,total_sample_n,notes
+five_province_serology,2017-02 to 2018-02,Beijing; Tianjin; Shanghai; Chongqing; Guangdong,0-6 years,1821,anti-PT IgG geometric mean concentration,6.4,6.1,6.8,IU/mL,ELISA GMC,6060,论文表1；0-6岁分层
+five_province_serology,2017-02 to 2018-02,Beijing; Tianjin; Shanghai; Chongqing; Guangdong,0-6 years,1821,anti-PT IgA geometric mean concentration,2.8,2.7,2.8,IU/mL,ELISA GMC,6060,论文表1；0-6岁分层
+five_province_serology,2017-02 to 2018-02,Beijing; Tianjin; Shanghai; Chongqing; Guangdong,0-6 years,1821,anti-FHA IgG geometric mean concentration,13.3,12.4,14.2,IU/mL,ELISA GMC,6060,论文表1；0-6岁分层
+five_province_serology,2017-02 to 2018-02,Beijing; Tianjin; Shanghai; Chongqing; Guangdong,>6 years,4239,anti-PT IgG geometric mean concentration,7.4,7.1,7.6,IU/mL,ELISA GMC,6060,论文表1；>6岁分层
+five_province_serology,2017-02 to 2018-02,Beijing; Tianjin; Shanghai; Chongqing; Guangdong,>6 years,4239,anti-PT IgG seropositivity,9.0,8.1,9.9,%,anti-PT IgG >=40 IU/mL,6060,原文定义不含近期接种；>15 years免疫记录不清，不能视为已逐人核实排除。
+five_province_serology,2017-02 to 2018-02,Beijing; Tianjin; Shanghai; Chongqing; Guangdong,>6 years,4239,anti-PT IgA geometric mean concentration,3.2,3.1,3.3,IU/mL,ELISA GMC,6060,论文表1；>6岁分层
+five_province_serology,2017-02 to 2018-02,Beijing; Tianjin; Shanghai; Chongqing; Guangdong,>6 years,4239,anti-FHA IgG geometric mean concentration,23.4,22.5,24.3,IU/mL,ELISA GMC,6060,论文表1；>6岁分层
+five_province_serology,2017-02 to 2018-02,Beijing; Tianjin; Shanghai; Chongqing; Guangdong,>6 years,4239,sero-estimated recent infection,3.3,2.7,3.8,%,"anti-PT IgG >=100 IU/mL without recent vaccination, or anti-PT IgG 40-100 IU/mL and anti-PT IgA >=12 IU/mL",6060,原文Methods未明确近期接种条件是否同样适用于second branch；>15 years免疫记录不清；血清学近期感染构念，不等同于确诊或当期病例率。

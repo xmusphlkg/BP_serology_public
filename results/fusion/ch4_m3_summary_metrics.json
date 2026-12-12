@@ -1,0 +1,16 @@
+{
+  "mu_mat_pooled": 1.40221,
+  "gmt_mat_pooled_iu": 4.064,
+  "sigma_mat_pooled": 1.144736,
+  "mu_cord_day0": 1.232026,
+  "se_mu_cord_day0": 0.221638,
+  "gmt_cord_day0_iu": 3.428,
+  "sigma_cord_day0": 1.181354,
+  "transfer_ratio_paired_shunyi": 0.8906,
+  "transfer_ratio_pooled": 1.0425,
+  "halflife_days": 30.0,
+  "halflife_ci95_days": [
+    24.8,
+    37.8
+  ]
+}

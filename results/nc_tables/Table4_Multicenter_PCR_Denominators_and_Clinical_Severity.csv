@@ -1,0 +1,9 @@
+evidence_stream,cohort_or_stratum,denominator_n,events_or_positives,rate_pct_95ci,key_epidemiological_gradient
+Hospital PCR/T-NGS denominator,"Beijing Children's Hospital (2018–2024Q1, PCR)",7732,1531,19.80 (18.93–20.70),6–16y share among positives rose 20.8-fold from 1.96% (2018) to 40.82% (2024Q1)
+Hospital PCR/T-NGS denominator,"Jinan Children's Hospital (2022–2024, T-NGS)",20059,1972,9.83 (9.43–10.25),"Positivity surged 9.89-fold from 3.26% (450/13,797 in 2023) to 32.24% (1,113/3,452 in 2024; chi2=2698.3)"
+Hospital PCR/T-NGS denominator,"Zhejiang 3 hospitals ARTI patients (2023.01–2024.05, PCR)",8560,2019,23.59 (22.70–24.50),"5–10y peak positivity 33.06% (1,270/3,841) vs 0–4y 13.24% (PR=2.50); adults >=19y 14.7%–16.3%"
+Hospital PCR/T-NGS denominator,"Hubei 3 hospitals suspected children (2023.10–2025.02, PCR)",20727,2523,12.17 (11.73–12.62),"5–9y peak positivity 18.98% (1,468/7,735) vs 1–4y 5.33% (PR=3.56; P<0.001)"
+Hospital PCR/T-NGS denominator,"Chengdu Children's Hospital (2024.05–2025.04, PCR)",19084,3905,20.46 (19.90–21.04),"School-age peak positivity 33.39% (2,215/6,633) vs toddlers 9.79% (PR=3.41)"
+Community symptom-platform PCR,"4-city digital symptom surveillance (2024.05–2025.08, IS481 PCR)",67238,3356,4.99 (4.83–5.16),6–17y comprised 52.41% and >=18y adults 26.64% of community PCR-positives
+"5-center clinical severity (N=14,874)",Unvaccinated young infants (0–2 months),426,227,53.29 (48.54–57.97) hospitalized,"2.86% of confirmed cases, yet 27.4% of hospitalizations, 68.1% of ICU (32/47), and 88.9% of pulmonary hypertension (8/9)"
+"5-center clinical severity (N=14,874)",School-age children (6–10 years),7782,144,1.85 (1.57–2.17) hospitalized,"52.32% of confirmed cases (modal peak), yet 28.8-fold lower hospitalization risk than 0–2m and 0 ICU admissions (0/7,782)"

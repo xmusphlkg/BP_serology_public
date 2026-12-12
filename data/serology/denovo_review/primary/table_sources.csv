@@ -1,0 +1,4 @@
+pmid,pmcid,xml_url,xml_sha256,table
+41136990,PMC12551178,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12551178/fullTextXML,215a26e3b724e68b5eb6ed69608d39a8df593f184b23f553af84efd2ac33fd9e,Table 4
+36530663,PMC9754053,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9754053/fullTextXML,d42880208ce60fd84dc03e579fc5c15daf04693103e04f21d67978ff750cfcbc,Table 1
+35746480,PMC9227865,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9227865/fullTextXML,2f3a0f704c9d9c2d71bb34826263bd6f6582aa6dc69695716ac6ae70adc2fac1,Table 1

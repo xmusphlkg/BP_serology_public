@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.nbc
+*.nbi
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+*.swp
+.vscode/

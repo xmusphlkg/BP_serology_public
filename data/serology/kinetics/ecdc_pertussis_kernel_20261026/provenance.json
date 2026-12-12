@@ -1,0 +1,27 @@
+{
+  "schema_version": "ecdc-pertussis-model4-kernel-v1",
+  "source_model": "ECDC seroincidence 2.0.0 pertussisIgGPTParams4",
+  "input_sha256": {
+    "joint_parameters": "2b7f6edb06ee20c52401b3d8f0e872b0ec08e8f38170243952c7d2cc33f2e0f6",
+    "official_oracle": "f23ddb95761f639e36ed0e679b7dd38af55c4f9fe11ecaf45993a85b5b7b95a3",
+    "adapter_code": "23754fb0707baa9f6951e34965305f62b750dc75b8d78af87bfaa513c817ad21"
+  },
+  "joint_rows_preserved": true,
+  "source_draws": 3000,
+  "time_unit": "days",
+  "threshold_operator": ">",
+  "day_conversion": 365.25,
+  "interpretation": "Source-model predictive response distribution, not China assay validation or incidence",
+  "origin_status": "must retain source-model origin; not automatically infection acquisition date",
+  "uncertainty": "Do not treat Monte Carlo rows as patients or binomial samples; no clinical CI inferred",
+  "formal_model_input": false,
+  "missing_for_empirical_fusion": [
+    "assay transport validation",
+    "vaccination/background response",
+    "compatible population and notification window"
+  ],
+  "outputs": {
+    "official_r_cdf_comparison.csv": "0d77515bdfb0ee12cd9c09dba6b9f1cd225b3756f25335bf6d82c15dcccfc517",
+    "fixed_time_response_categories.csv": "ed61124d7d64c013e135ecdeccf34aacdc1b9e950ee7674fd88adabc55ade735"
+  }
+}

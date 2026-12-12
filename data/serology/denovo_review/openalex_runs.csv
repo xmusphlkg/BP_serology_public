@@ -1,0 +1,2 @@
+query,url,utc,hits,page,returned,snapshot
+"title.search:pertussis,title.search:seroprevalence|seroepidemiology|serosurvey|seroepidemiological,indexed_in:!pubmed",https://api.openalex.org/works?filter=title.search%3Apertussis%2Ctitle.search%3Aseroprevalence%7Cseroepidemiology%7Cserosurvey%7Cseroepidemiological%2Cindexed_in%3A%21pubmed&per_page=100&cursor=%2A&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cids%2Cabstract_inverted_index%2Cprimary_location%2Ctype,2026-11-25T01:45:30.412836+00:00,41,1,41,openalex_1.json.gz

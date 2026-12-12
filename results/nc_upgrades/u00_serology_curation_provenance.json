@@ -1,0 +1,444 @@
+{
+  "module": "u00_curate_fulltext_serology",
+  "description": "Full-text exact-integer Chinese WHO NIBSC 06/140 anti-PT IgG serosurvey curation (2015-2025), replacing abstract/DEFF fractional approximations.",
+  "totals": {
+    "n_studies": 22,
+    "n_provinces": 12,
+    "n_natural_exposure_strata": 150,
+    "total_vaccine_screened_subjects": 54407,
+    "total_positive_subjects": 1794,
+    "shandong_serial_2017_2024_ge3y_cells": 40,
+    "shandong_serial_2017_2024_ge3y_subjects": 9282,
+    "vaccine_confounding_audit_rows": 25
+  },
+  "upgrades_over_legacy_32row_table": [
+    "Replaced fractional DEFF=1.5 equal-split Jiangsu 2023-2024 rows (324.74, 162.37) with 9 exact integer >=3y past-1y-unvaccinated strata (130 / 2,192) from Xu et al. 2026 Section 2.6.",
+    "Replaced vaccine-confounded all-age Shandong Nov-Dec 2024 row (55.33 / 1254.67) with 5 exact integer >=3y strata (66 / 1,580) from Zhang et al. 2026 Table 1, separating <3y (17 / 302).",
+    "Unpacked pooled Shandong 2018-2021 single row (113 / 4,699) into 35 exact integer annual x >=3y age-group cells across 2017-2023 (183 / 7,702) from Zhang et al. BMC Infect Dis 2025 Table 2 & Table 4, forming a 40-cell 2017-2024 same-lab Euroimmun cohort.",
+    "Replaced vaccine-confounded all-age Beijing 2024-2025 row (23.36 / 1256.0) with 8 exact integer >=5y age strata (23 / 1,608) from Li et al. 2025 Table 1, separating 0y (5/108) and 1-4y (7/168), and linked Beijing's 3.68x lower 2024 epidemic intensity (9.24 vs 34.03/100k).",
+    "Replaced DEFF-scaled Henan 2024 single row (410 / 5,184) with 4 exact integer >=3y past-1y-unvaccinated age strata (615 / 7,776) from Liu et al. 2026 Section 4.2.",
+    "Added 3 full-text exact-integer studies from primary archives: Guangxi 14 cities 2018 (Liang et al. 2024, 204 / 7,924 >=4y), Zhejiang 11 cities 2020 NPI year (He et al. 2022, 11 / 2,912 >=5y), and Beijing 2018-2020 serial adults (Chen et al. 2022, 4 / 2,021)."
+  ],
+  "explicit_exclusions": [
+    {
+      "archive_pdf": "161_zhuo2026hangzhou_serology.pdf",
+      "citation": "Zhuo et al. Front Public Health 2026;14:1780333 (Hangzhou 2021-2024, N=1,352)",
+      "reason": "Assayed with Virion/Serion mixed-antigen pertussis IgG kit (batch EM0253) reported in arbitrary U/mL (cutoff >50 U/mL; overall GMC 51.54 U/mL, positivity 37.50%), as explicitly noted in authors' Limitations p.6 ('mixed antigen kit, which has relatively low specificity'), incompatible with pure WHO 06/140 anti-PT IgG IU/mL."
+    },
+    {
+      "archive_pdf": "182_zhang2024fiveprovince_serology.pdf",
+      "citation": "Zhang et al. Hum Vaccin Immunother 2024;20:2417532 (5 provinces 2017-2018, N=6,060)",
+      "reason": "Table 1 reports composite recent-infection endpoint combining 'PT-IgG >=100 IU/mL OR (PT-IgG 40-100 IU/mL AND PT-IgA >=12 IU/mL)' without separate pure PT-IgG >=100 counts; retained as qualitative multi-province reference rather than pure PT-IgG count input."
+    },
+    {
+      "archive_pdf": "manual_pdfs/2026 - 姜晓飞 - 2024年北京市丰台区健康人群百白破抗体水平监测分析.pdf",
+      "citation": "Jiang et al. Prev Med Trib 2026 (Beijing Fengtai District, N=242, SINOMED:2026295856)",
+      "reason": "Duplicate subcohort of Beijing 8-district municipal survey Li2025_BJ8 (SINOMED:2026214959, N=1,884): shares identical Beijing CDC IRB BJCDC2024022 and matches Table 2 Fengtai row identically (n=242, 24/242 >=40 IU/mL, GMC 8.13 IU/mL)."
+    },
+    {
+      "archive_pdf": "manual_pdfs/2025 - 王乐雨 - 河北省2023年健康人群百日咳抗体水平调查.pdf",
+      "citation": "Wang et al. China Trop Med 2025 (Hebei 7 cities, N=344, SINOMED:2025608271)",
+      "reason": "Excluded under exact-integer QA audit due to unresolved internal publication discrepancy: Table 1 age-stratum counts sum to 30/344 (8.72%) whereas Abstract and prose state 21/344 (6.10%)."
+    },
+    {
+      "archive_pdf": "manual_pdfs/2026 - 周秀琴 - 0~14岁儿童百日咳毒素免疫球蛋白G浓度及其影响因素分析.pdf",
+      "citation": "Zhou et al. Chin J Contemp Pediatr 2026;28(11):1384-1389 (Luzhou, Sichuan, N=1,247, PMID:43059339)",
+      "reason": "Hospital immunization-clinic convenience sample spanning China's Jan 2025 6-year DTaP booster rollout without screening recent DTaP receipt, exhibiting extreme ~10-fold titer inflation (62.5% >=40 IU/mL, 28.5% >=100 IU/mL, GMC 45.29 IU/mL in >7-14y despite excluding clinical pertussis)."
+    },
+    {
+      "archive_pdf": "manual_pdfs/2022 - 龙秀娟 - 贵州省0－7岁儿童百日咳抗体水平及影响因素研究.pdf",
+      "citation": "Long et al. Mod Prev Med 2022 (Guizhou 0-7y, N=24,483) & Li et al. Appl Prev Med 2025 (Guiyang <18y, N=5,822)",
+      "reason": "Full-text methods revealed Zhengzhou Yite anti-FHA IgG (>=20 IU/mL) rather than pure anti-PT IgG."
+    },
+    {
+      "archive_pdf": "fulltexts/2025_PMID_40006747_Incidence_of_Pertussis_in_Ol/main.pdf",
+      "citation": "Tang et al. Vaccines 2025;13:200 (Qiandongnan, Guizhou, Nov 2005, N=368, PMID:40006747)",
+      "reason": "Historical whole-cell DTwP-era sample collected in November 2005 (>62.5 IU/mL), predating the 2010-2025 aP calibration window."
+    }
+  ],
+  "studies_summary": [
+    {
+      "study_id": "Chen2022_BJ_Serial",
+      "province": "Beijing",
+      "era": "covid_npi_trough",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 2,
+      "k_sum": 1,
+      "n_sum": 783,
+      "mid_year_min": 2020.75,
+      "mid_year_max": 2020.75,
+      "pooled_pos_pct": 0.13
+    },
+    {
+      "study_id": "Chen2022_BJ_Serial",
+      "province": "Beijing",
+      "era": "pre_covid_baseline",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 4,
+      "k_sum": 3,
+      "n_sum": 1238,
+      "mid_year_min": 2018.54,
+      "mid_year_max": 2019.5,
+      "pooled_pos_pct": 0.24
+    },
+    {
+      "study_id": "Chen2022_JSA",
+      "province": "Jiangsu",
+      "era": "pre_covid_baseline",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 3,
+      "k_sum": 29,
+      "n_sum": 1000,
+      "mid_year_min": 2019.8,
+      "mid_year_max": 2019.8,
+      "pooled_pos_pct": 2.9
+    },
+    {
+      "study_id": "Duan2026_GD_SZ",
+      "province": "Guangdong",
+      "era": "early_rebound_2022_2023",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 8,
+      "k_sum": 44,
+      "n_sum": 2211,
+      "mid_year_min": 2023.5,
+      "mid_year_max": 2023.5,
+      "pooled_pos_pct": 1.99
+    },
+    {
+      "study_id": "Fu2026_Jilin",
+      "province": "Jilin",
+      "era": "resurgence_2024",
+      "assay_family": "Euroimmun",
+      "cutoff_iu_ml": 40,
+      "n_strata": 3,
+      "k_sum": 182,
+      "n_sum": 1983,
+      "mid_year_min": 2024.55,
+      "mid_year_max": 2024.55,
+      "pooled_pos_pct": 9.18
+    },
+    {
+      "study_id": "He2022_ZJ_COVID",
+      "province": "Zhejiang",
+      "era": "covid_npi_trough",
+      "assay_family": "Domestic_WHO_IU",
+      "cutoff_iu_ml": 100,
+      "n_strata": 7,
+      "k_sum": 11,
+      "n_sum": 2912,
+      "mid_year_min": 2020.55,
+      "mid_year_max": 2020.55,
+      "pooled_pos_pct": 0.38
+    },
+    {
+      "study_id": "Kong2026_GD_ZQ",
+      "province": "Guangdong",
+      "era": "covid_npi_trough",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 6,
+      "k_sum": 1,
+      "n_sum": 351,
+      "mid_year_min": 2021.8,
+      "mid_year_max": 2021.8,
+      "pooled_pos_pct": 0.28
+    },
+    {
+      "study_id": "Lan2025_XJ6",
+      "province": "Xinjiang",
+      "era": "pre_covid_baseline",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 40,
+      "n_strata": 2,
+      "k_sum": 83,
+      "n_sum": 383,
+      "mid_year_min": 2018.5,
+      "mid_year_max": 2018.5,
+      "pooled_pos_pct": 21.67
+    },
+    {
+      "study_id": "Li2025_BJ8",
+      "province": "Beijing",
+      "era": "resurgence_2024",
+      "assay_family": "Euroimmun",
+      "cutoff_iu_ml": 100,
+      "n_strata": 8,
+      "k_sum": 23,
+      "n_sum": 1608,
+      "mid_year_min": 2024.92,
+      "mid_year_max": 2024.92,
+      "pooled_pos_pct": 1.43
+    },
+    {
+      "study_id": "Liang2024_GX",
+      "province": "Guangxi",
+      "era": "pre_covid_baseline",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 9,
+      "k_sum": 204,
+      "n_sum": 7924,
+      "mid_year_min": 2018.75,
+      "mid_year_max": 2018.75,
+      "pooled_pos_pct": 2.57
+    },
+    {
+      "study_id": "Liu2024_HZ",
+      "province": "Zhejiang",
+      "era": "early_rebound_2022_2023",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 5,
+      "k_sum": 9,
+      "n_sum": 630,
+      "mid_year_min": 2023.5,
+      "mid_year_max": 2023.5,
+      "pooled_pos_pct": 1.43
+    },
+    {
+      "study_id": "Liu2026_HN",
+      "province": "Henan",
+      "era": "resurgence_2024",
+      "assay_family": "Domestic_WHO_IU",
+      "cutoff_iu_ml": 40,
+      "n_strata": 4,
+      "k_sum": 615,
+      "n_sum": 7776,
+      "mid_year_min": 2024.55,
+      "mid_year_max": 2024.55,
+      "pooled_pos_pct": 7.91
+    },
+    {
+      "study_id": "Liu2026_Hunan",
+      "province": "Hunan",
+      "era": "early_rebound_2022_2023",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 9,
+      "k_sum": 21,
+      "n_sum": 3009,
+      "mid_year_min": 2023.2,
+      "mid_year_max": 2023.2,
+      "pooled_pos_pct": 0.7
+    },
+    {
+      "study_id": "Sun2024_JS",
+      "province": "Jiangsu",
+      "era": "covid_npi_trough",
+      "assay_family": "Domestic_WHO_IU",
+      "cutoff_iu_ml": 80,
+      "n_strata": 3,
+      "k_sum": 67,
+      "n_sum": 1234,
+      "mid_year_min": 2021.25,
+      "mid_year_max": 2021.25,
+      "pooled_pos_pct": 5.43
+    },
+    {
+      "study_id": "Wang2025_GD_GZ",
+      "province": "Guangdong",
+      "era": "covid_npi_trough",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 5,
+      "k_sum": 4,
+      "n_sum": 167,
+      "mid_year_min": 2021.5,
+      "mid_year_max": 2021.5,
+      "pooled_pos_pct": 2.4
+    },
+    {
+      "study_id": "Wang2025_XJ_KLMY",
+      "province": "Xinjiang",
+      "era": "early_rebound_2022_2023",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 80,
+      "n_strata": 8,
+      "k_sum": 31,
+      "n_sum": 3024,
+      "mid_year_min": 2023.1,
+      "mid_year_max": 2023.1,
+      "pooled_pos_pct": 1.03
+    },
+    {
+      "study_id": "Xu2026_JS6",
+      "province": "Jiangsu",
+      "era": "resurgence_2024",
+      "assay_family": "Domestic_WHO_IU",
+      "cutoff_iu_ml": 80,
+      "n_strata": 9,
+      "k_sum": 130,
+      "n_sum": 2192,
+      "mid_year_min": 2024.35,
+      "mid_year_max": 2024.35,
+      "pooled_pos_pct": 5.93
+    },
+    {
+      "study_id": "Yao2017_CQ",
+      "province": "Chongqing",
+      "era": "pre_covid_baseline",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 4,
+      "k_sum": 10,
+      "n_sum": 719,
+      "mid_year_min": 2015.5,
+      "mid_year_max": 2015.5,
+      "pooled_pos_pct": 1.39
+    },
+    {
+      "study_id": "Yuan2026_WJ",
+      "province": "Jiangsu",
+      "era": "resurgence_2024",
+      "assay_family": "Domestic_WHO_IU",
+      "cutoff_iu_ml": 80,
+      "n_strata": 5,
+      "k_sum": 10,
+      "n_sum": 360,
+      "mid_year_min": 2024.55,
+      "mid_year_max": 2024.55,
+      "pooled_pos_pct": 2.78
+    },
+    {
+      "study_id": "Zhang2022_SX",
+      "province": "Shaanxi",
+      "era": "pre_covid_baseline",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 4,
+      "k_sum": 53,
+      "n_sum": 4307,
+      "mid_year_min": 2017.88,
+      "mid_year_max": 2017.88,
+      "pooled_pos_pct": 1.23
+    },
+    {
+      "study_id": "Zhang2025_SD_Serial",
+      "province": "Shandong",
+      "era": "covid_npi_trough",
+      "assay_family": "Euroimmun",
+      "cutoff_iu_ml": 100,
+      "n_strata": 10,
+      "k_sum": 31,
+      "n_sum": 2271,
+      "mid_year_min": 2020.5,
+      "mid_year_max": 2021.5,
+      "pooled_pos_pct": 1.37
+    },
+    {
+      "study_id": "Zhang2025_SD_Serial",
+      "province": "Shandong",
+      "era": "early_rebound_2022_2023",
+      "assay_family": "Euroimmun",
+      "cutoff_iu_ml": 100,
+      "n_strata": 10,
+      "k_sum": 51,
+      "n_sum": 2057,
+      "mid_year_min": 2022.5,
+      "mid_year_max": 2023.5,
+      "pooled_pos_pct": 2.48
+    },
+    {
+      "study_id": "Zhang2025_SD_Serial",
+      "province": "Shandong",
+      "era": "pre_covid_baseline",
+      "assay_family": "Euroimmun",
+      "cutoff_iu_ml": 100,
+      "n_strata": 15,
+      "k_sum": 101,
+      "n_sum": 3374,
+      "mid_year_min": 2017.5,
+      "mid_year_max": 2019.5,
+      "pooled_pos_pct": 2.99
+    },
+    {
+      "study_id": "Zhang2025_SX_Ped",
+      "province": "Shaanxi",
+      "era": "pre_covid_baseline",
+      "assay_family": "Virion_Serion",
+      "cutoff_iu_ml": 100,
+      "n_strata": 2,
+      "k_sum": 14,
+      "n_sum": 1314,
+      "mid_year_min": 2017.88,
+      "mid_year_max": 2017.88,
+      "pooled_pos_pct": 1.07
+    },
+    {
+      "study_id": "Zhang2026_SD6",
+      "province": "Shandong",
+      "era": "resurgence_2024",
+      "assay_family": "Euroimmun",
+      "cutoff_iu_ml": 100,
+      "n_strata": 5,
+      "k_sum": 66,
+      "n_sum": 1580,
+      "mid_year_min": 2024.9,
+      "mid_year_max": 2024.9,
+      "pooled_pos_pct": 4.18
+    }
+  ],
+  "shandong_2017_2024_annual_ge3y_trajectory": [
+    {
+      "survey_year": 2017,
+      "k_ge100": 19,
+      "n_ge3": 946,
+      "reported_all_age_per_100k": 3.75,
+      "pos_ge100_pct": 2.01
+    },
+    {
+      "survey_year": 2018,
+      "k_ge100": 29,
+      "n_ge3": 1077,
+      "reported_all_age_per_100k": 5.68,
+      "pos_ge100_pct": 2.69
+    },
+    {
+      "survey_year": 2019,
+      "k_ge100": 53,
+      "n_ge3": 1351,
+      "reported_all_age_per_100k": 5.04,
+      "pos_ge100_pct": 3.92
+    },
+    {
+      "survey_year": 2020,
+      "k_ge100": 9,
+      "n_ge3": 1067,
+      "reported_all_age_per_100k": 0.51,
+      "pos_ge100_pct": 0.84
+    },
+    {
+      "survey_year": 2021,
+      "k_ge100": 22,
+      "n_ge3": 1204,
+      "reported_all_age_per_100k": 0.55,
+      "pos_ge100_pct": 1.83
+    },
+    {
+      "survey_year": 2022,
+      "k_ge100": 30,
+      "n_ge3": 1046,
+      "reported_all_age_per_100k": 5.18,
+      "pos_ge100_pct": 2.87
+    },
+    {
+      "survey_year": 2023,
+      "k_ge100": 21,
+      "n_ge3": 1011,
+      "reported_all_age_per_100k": 2.99,
+      "pos_ge100_pct": 2.08
+    },
+    {
+      "survey_year": 2024,
+      "k_ge100": 66,
+      "n_ge3": 1580,
+      "reported_all_age_per_100k": 19.14,
+      "pos_ge100_pct": 4.18
+    }
+  ]
+}

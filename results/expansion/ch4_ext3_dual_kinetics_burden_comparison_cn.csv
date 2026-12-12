@@ -1,0 +1,5 @@
+scenario_id,scenario_cn,inf_base_total_wan,inf_base_ui95_lo_wan,inf_base_ui95_hi_wan,inf_resurg_total_wan,inf_resurg_ui95_lo_wan,inf_resurg_ui95_hi_wan,adult_ge18_inf_share_pct,school_5_17_inf_share_pct,infant_lt1_inf_share_pct,sym_base_total_wan,hosp_base_total_wan,infant_lt1_hosp_share_pct,infant_lt1_hosp_enrichment,infant_0_2m_hosp_share_pct,infant_0_2m_hosp_enrichment
+nominal_ecdc_all_mixture,名义ECDC核（全量26层混合，主情景）,1402.7,889.1,2343.4,2544.5,1691.4,4039.6,73.19,22.55,0.72,191.88,5.31,35.64,57.2,11.28,72.4
+serion_2008_all_mixture,Serion 2008历史换算核（全量26层，敏感性）,4056.6,2559.2,6735.1,7295.2,4861.9,11350.0,73.26,22.48,0.72,191.88,5.31,35.64,57.2,11.28,72.4
+nominal_ecdc_strict_age,名义ECDC核（严格分龄13层，敏感性）,938.6,586.7,1504.6,2329.7,1444.4,3785.8,62.3,32.64,0.86,191.88,5.31,35.64,57.2,11.28,72.4
+serion_2008_strict_age,Serion 2008核（严格分龄13层，敏感性）,2721.2,1699.7,4395.5,6674.1,4120.6,10718.3,62.46,32.48,0.86,191.88,5.31,35.64,57.2,11.28,72.4

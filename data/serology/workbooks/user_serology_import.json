@@ -1,0 +1,44 @@
+{
+  "schema_version": "user-serology-observations-v1",
+  "source_id": "S61",
+  "files": {
+    "data.xlsx": {
+      "path": "external_legacy_workspace/data.xlsx",
+      "sha256": "b0971c994372ff98b9ee4e5570a2971a4def242bb2ea328d1ba8b23b65c1bcde"
+    },
+    "search.xlsx": {
+      "path": "external_legacy_workspace/search.xlsx",
+      "sha256": "4e73168c902141632c32888d13ec9a8563a7836a64a3480287001a74ae41dedf"
+    }
+  },
+  "code": {
+    "import_user_serology_observations.py": "8202c0f6991530a1a4c0e716c120e7526efae206b9688500a65bc5fe5ff66dbb",
+    "ch4_serology_fulltext_queue.py": "67be6b7840fa8346a851280b390706012f940f0d90f1afc5fd5fa09f02288a03"
+  },
+  "rows": 898,
+  "study_ids": 65,
+  "search_matched_rows": 876,
+  "descriptive_status_counts": {
+    "needs_review": 289,
+    "structurally_complete_unverified": 609
+  },
+  "issue_counts": {
+    "missing_target": 146,
+    "duplicate_stratum_conflicting_values": 14,
+    "duplicate_stratum_identical_values": 2,
+    "date_format_or_value_requires_review": 75,
+    "rate_outside_0_1": 2,
+    "denominator_formula_requires_verification": 14,
+    "age_bounds_invalid": 1,
+    "denominator_missing_or_invalid": 10,
+    "rate_missing_or_nonnumeric": 11,
+    "group_unknown": 4,
+    "search_id_unmatched": 22,
+    "age_bound_missing_or_nonnumeric": 1
+  },
+  "shared_catalog_doi_candidates": {},
+  "policy": "Author-extracted aggregates; preserve raw values, source coordinates and overlapping strata. No rate rescaling, integer-count reconstruction, pooling, or model promotion. Structural completeness is not source verification.",
+  "overlap_policy": "cohort_key and stratum_key mark within-study overlap only; cross-database aliases and shared samples still require source verification.",
+  "output": "external_legacy_workspace/sources/user/user_serology_workbooks_20261025/aggregate/ch4_user_serology_observations.csv",
+  "issues": "external_legacy_workspace/notes/user_serology_row_issues.csv"
+}

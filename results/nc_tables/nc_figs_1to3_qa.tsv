@@ -1,0 +1,4 @@
+figure	width_mm	height_mm	n_text_grobs	n_out_of_bounds	oob_detail
+Fig1_Global_China_Sero_Architecture	180	156	89	0	PASS (0 clipped, 0 overlaps)
+Fig2_NonEquilibrium_Theory_SimRecovery	180	158	119	0	PASS (0 clipped, 0 overlaps)
+Fig3_China_5D_Identifiability_Hysteresis	180	194	218	0	PASS (0 clipped, 0 overlaps)

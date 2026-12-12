@@ -1,0 +1,822 @@
+{
+  "module": "u01_simulation_recovery",
+  "zero_oracle_guarantees": [
+    "p_true and p_eulerian_at_truth are stripped from sero_obs dictionaries before passing to estimators.",
+    "kappa_nb_true and m_bb_true are never passed to _fit_dynamic_estimator; both dispersions are profiled from observed data.",
+    "E5_lagrangian_blind_epistemic draws misspecified (D_R, eta_b, psi_boost, b0) blindly from wide Uniform priors [20..65y, 0.35..0.90, 0.40..1.00, 0.001..0.005].",
+    "E6_lagrangian_structural_misspec runs the unperturbed uniform-eta_b Lagrangian inverter with standard serion_2008_scaled kernel and blind Uniform priors on structurally perturbed synthetic data (age-varying eta_b, 1.22x faster decay kernel, b0=0.0040, AR(1) reporting drift)."
+  ],
+  "runtime_sec": 1223.44,
+  "n_replicates": 20,
+  "mathematical_definition_dynamic_ppv": "Exact Aumann-Shapley competing-hazard decomposition of Lagrangian birth-cohort seroprevalence p(x,t;c) = 1 - exp(-(Lambda_inf_<1y + Lambda_inf_1_10y + Lambda_boost + Lambda_b0)) with Lambda_b0 = -ln(1 - b0), yielding p_k = p * Lambda_k / Lambda_all and PPV_recent(a,t;c) = (W_a @ p_inf_<1y) / (W_a @ p_tot).",
+  "ground_truth_config": {
+    "kinetics": "serion_2008_scaled",
+    "dr_yr": 33.5,
+    "eta_b": 0.7,
+    "s_W": 0.35,
+    "rho_A": 0.35,
+    "psi_boost": 0.85,
+    "b0": 0.0025,
+    "beta0": 0.0545,
+    "pre_scale": 0.9,
+    "r20": 0.485,
+    "r21": 0.148,
+    "r23": 0.54,
+    "rho_coefs": [
+      -8.24,
+      1.13,
+      1.46,
+      0.69,
+      1.0
+    ],
+    "kappa_nb_true": 12.0,
+    "m_bb_true": 140.0
+  },
+  "domenech2025_steady_ppv_pct_by_age": {
+    "infant_0_2m": 99.95,
+    "infant_3_11m": 99.61,
+    "child_1_4y": 46.92,
+    "child_5_9y": 24.89,
+    "adolescent_10_17y": 18.06,
+    "young_adult_18_39y": 17.12,
+    "middle_adult_40_64y": 18.42,
+    "elderly_65plus": 19.23
+  },
+  "dynamic_ppv_4way_swing_pct": {
+    "child_5_9y": {
+      "2019_endemic": {
+        "ppv_recent_lt1y_pct": 23.386414427449573,
+        "residual_inf_1_10y_pct": 56.726006383356996,
+        "immune_boost_pct": 15.855444116857203,
+        "assay_bg_pct": 4.032135072336214,
+        "p100_pct": 6.0221214509227154
+      },
+      "2020_strict_phsm": {
+        "ppv_recent_lt1y_pct": 12.544041319600204,
+        "residual_inf_1_10y_pct": 68.16907937218095,
+        "immune_boost_pct": 14.569031017344903,
+        "assay_bg_pct": 4.717848290873956,
+        "p100_pct": 5.197082412737422
+      },
+      "2021_2022_suppression": {
+        "ppv_recent_lt1y_pct": 9.975903951360836,
+        "residual_inf_1_10y_pct": 70.9644954870164,
+        "immune_boost_pct": 12.886561076161321,
+        "assay_bg_pct": 6.173039485461439,
+        "p100_pct": 4.002282439966271
+      },
+      "2024_resurgence_peak": {
+        "ppv_recent_lt1y_pct": 36.61235644074487,
+        "residual_inf_1_10y_pct": 40.38167062796519,
+        "immune_boost_pct": 19.056539408444927,
+        "assay_bg_pct": 3.9494335228450135,
+        "p100_pct": 6.408654447174244
+      },
+      "2025_postpeak_collapse": {
+        "ppv_recent_lt1y_pct": 23.52054589232494,
+        "residual_inf_1_10y_pct": 53.224842392083715,
+        "immune_boost_pct": 19.589974161276896,
+        "assay_bg_pct": 3.664637554314463,
+        "p100_pct": 6.67351085263307
+      }
+    },
+    "young_adult_18_39y": {
+      "2019_endemic": {
+        "ppv_recent_lt1y_pct": 15.636424698709863,
+        "residual_inf_1_10y_pct": 26.9213550976264,
+        "immune_boost_pct": 49.10747534237594,
+        "assay_bg_pct": 8.334744861287804,
+        "p100_pct": 2.960789803364478
+      },
+      "2020_strict_phsm": {
+        "ppv_recent_lt1y_pct": 8.681986081258792,
+        "residual_inf_1_10y_pct": 33.2841936222351,
+        "immune_boost_pct": 48.28380199043725,
+        "assay_bg_pct": 9.75001830606887,
+        "p100_pct": 2.5530388204629015
+      },
+      "2021_2022_suppression": {
+        "ppv_recent_lt1y_pct": 6.415078552884184,
+        "residual_inf_1_10y_pct": 34.38994734994856,
+        "immune_boost_pct": 46.180416165364356,
+        "assay_bg_pct": 13.014557931802898,
+        "p100_pct": 1.9204471759826611
+      },
+      "2024_resurgence_peak": {
+        "ppv_recent_lt1y_pct": 24.761291716611762,
+        "residual_inf_1_10y_pct": 18.699275766281843,
+        "immune_boost_pct": 48.861460831773954,
+        "assay_bg_pct": 7.677971685332447,
+        "p100_pct": 3.446353920254249
+      },
+      "2025_postpeak_collapse": {
+        "ppv_recent_lt1y_pct": 17.239733300108718,
+        "residual_inf_1_10y_pct": 26.61479525724064,
+        "immune_boost_pct": 49.69146240604717,
+        "assay_bg_pct": 6.45400903660348,
+        "p100_pct": 3.8536488159318836
+      }
+    },
+    "elderly_65plus": {
+      "2019_endemic": {
+        "ppv_recent_lt1y_pct": 17.107759765835507,
+        "residual_inf_1_10y_pct": 28.490228845489433,
+        "immune_boost_pct": 42.74932651831209,
+        "assay_bg_pct": 11.652684870362974,
+        "p100_pct": 2.1266846747706007
+      },
+      "2020_strict_phsm": {
+        "ppv_recent_lt1y_pct": 9.615442618729091,
+        "residual_inf_1_10y_pct": 34.91422471746847,
+        "immune_boost_pct": 42.16595552290066,
+        "assay_bg_pct": 13.30437714090178,
+        "p100_pct": 1.875481861304969
+      },
+      "2021_2022_suppression": {
+        "ppv_recent_lt1y_pct": 6.378685044180838,
+        "residual_inf_1_10y_pct": 35.84527664127091,
+        "immune_boost_pct": 40.24664635047025,
+        "assay_bg_pct": 17.529391964078,
+        "p100_pct": 1.4267683365947963
+      },
+      "2024_resurgence_peak": {
+        "ppv_recent_lt1y_pct": 26.70158020291338,
+        "residual_inf_1_10y_pct": 20.101602322433695,
+        "immune_boost_pct": 42.20321838308735,
+        "assay_bg_pct": 10.993599091565558,
+        "p100_pct": 2.4286282802655084
+      },
+      "2025_postpeak_collapse": {
+        "ppv_recent_lt1y_pct": 20.29308999873239,
+        "residual_inf_1_10y_pct": 27.66560905037149,
+        "immune_boost_pct": 43.20382986976632,
+        "assay_bg_pct": 8.83747108112982,
+        "p100_pct": 2.8248313747994804
+      }
+    },
+    "all_ages": {
+      "2019_endemic": {
+        "ppv_recent_lt1y_pct": 20.657144533278707,
+        "residual_inf_1_10y_pct": 34.1468991811987,
+        "immune_boost_pct": 37.57208343861732,
+        "assay_bg_pct": 7.6238728469052734,
+        "p100_pct": 3.2323366861372205
+      },
+      "2020_strict_phsm": {
+        "ppv_recent_lt1y_pct": 11.288480694958688,
+        "residual_inf_1_10y_pct": 42.36197506245515,
+        "immune_boost_pct": 37.32873184794194,
+        "assay_bg_pct": 9.020812394644212,
+        "p100_pct": 2.7579887813178363
+      },
+      "2021_2022_suppression": {
+        "ppv_recent_lt1y_pct": 8.336133496053296,
+        "residual_inf_1_10y_pct": 43.38528051951169,
+        "immune_boost_pct": 36.08850123697511,
+        "assay_bg_pct": 12.190084747459899,
+        "p100_pct": 2.0497746336464924
+      },
+      "2024_resurgence_peak": {
+        "ppv_recent_lt1y_pct": 29.83128923949014,
+        "residual_inf_1_10y_pct": 23.135611168855977,
+        "immune_boost_pct": 39.71112329539214,
+        "assay_bg_pct": 7.321976296261742,
+        "p100_pct": 3.5989272720461765
+      },
+      "2025_postpeak_collapse": {
+        "ppv_recent_lt1y_pct": 20.28541150531855,
+        "residual_inf_1_10y_pct": 32.15683042059772,
+        "immune_boost_pct": 41.298900079302065,
+        "assay_bg_pct": 6.2588579947816765,
+        "p100_pct": 3.973153343686479
+      }
+    }
+  },
+  "parameter_recovery_summary": {
+    "E3_eulerian_fixed_age": {
+      "beta0_true": 0.0545,
+      "beta0_mean": 0.04316218003660954,
+      "beta0_rel_bias_pct": -20.80333938236781,
+      "mean_ll_joint": -1566.0604079165237,
+      "mean_chi2_sero": 766.8521212127971
+    },
+    "E4_lagrangian_sveiars_sirws": {
+      "beta0_true": 0.0545,
+      "beta0_mean": 0.0551651355429037,
+      "beta0_rel_bias_pct": 1.2204321888141256,
+      "R0_true": 8.886062131541426,
+      "R0_mean": 8.994510494112781,
+      "r20_mean": 0.47169184850913376,
+      "r21_mean": 0.15051369865322506,
+      "r23_mean": 0.535630800233027,
+      "rho24_true_pct": 1.9063114291611627,
+      "rho24_mean_pct": 1.856293088053146,
+      "kappa_nb_mean": 12.878632336134544,
+      "m_bb_mean": 132.74856403518373,
+      "mean_ll_joint": -1510.1917116701593,
+      "mean_chi2_sero": 340.96471674612155
+    },
+    "E5_lagrangian_blind_epistemic": {
+      "beta0_true": 0.0545,
+      "beta0_mean": 0.05481536427806283,
+      "beta0_rel_bias_pct": 0.578650051491428,
+      "rho24_true_pct": 1.9063114291611627,
+      "rho24_mean_pct": 1.8275936419600503,
+      "mean_ll_joint": -1510.779964475673,
+      "mean_chi2_sero": 353.84134293149015
+    }
+  },
+  "wave_ratio_recovery": {
+    "E1_static_serocatalytic": {
+      "true_ratio_2024_vs_2019": 2.763,
+      "est_ratio_2024_vs_2019": 1.22,
+      "true_ratio_2025_vs_2024": 0.078,
+      "est_ratio_2025_vs_2024": 1.101
+    },
+    "E2_steady_state_ppv_domenech2025": {
+      "true_ratio_2024_vs_2019": 2.763,
+      "est_ratio_2024_vs_2019": 1.18,
+      "true_ratio_2025_vs_2024": 0.078,
+      "est_ratio_2025_vs_2024": 1.04
+    },
+    "E3_eulerian_fixed_age_deconv": {
+      "true_ratio_2024_vs_2019": 2.763,
+      "est_ratio_2024_vs_2019": 3.3,
+      "true_ratio_2025_vs_2024": 0.078,
+      "est_ratio_2025_vs_2024": 0.093
+    },
+    "E4_lagrangian_sveiars_sirws": {
+      "true_ratio_2024_vs_2019": 2.763,
+      "est_ratio_2024_vs_2019": 2.741,
+      "true_ratio_2025_vs_2024": 0.078,
+      "est_ratio_2025_vs_2024": 0.08
+    },
+    "E5_lagrangian_blind_epistemic": {
+      "true_ratio_2024_vs_2019": 2.763,
+      "est_ratio_2024_vs_2019": 2.727,
+      "true_ratio_2025_vs_2024": 0.078,
+      "est_ratio_2025_vs_2024": 0.08
+    }
+  },
+  "all_age_incidence_estimator_benchmark": {
+    "E1_static_serocatalytic": {
+      "overall_mean_rel_rmse_pct": 310.3354221403805,
+      "by_year": {
+        "2018": {
+          "true_100k": 3484.144136802564,
+          "est_mean_100k": 4048.382559568837,
+          "rel_bias_pct": 16.194462703373716,
+          "rel_rmse_pct": 33.53632085982184,
+          "fold_est_over_true": 1.1619446270337372
+        },
+        "2019": {
+          "true_100k": 2844.463615791483,
+          "est_mean_100k": 4398.863594034185,
+          "rel_bias_pct": 54.646505921651034,
+          "rel_rmse_pct": 67.53652385728893,
+          "fold_est_over_true": 1.5464650592165103
+        },
+        "2021": {
+          "true_100k": 499.27054953252974,
+          "est_mean_100k": 2898.7538959097615,
+          "rel_bias_pct": 480.5978138754395,
+          "rel_rmse_pct": 521.9275168870053,
+          "fold_est_over_true": 5.805978138754396
+        },
+        "2024": {
+          "true_100k": 7859.116835745771,
+          "est_mean_100k": 5368.267902186229,
+          "rel_bias_pct": -31.69375116336694,
+          "rel_rmse_pct": 34.95276186259634,
+          "fold_est_over_true": 0.6830624883663307
+        },
+        "2025": {
+          "true_100k": 616.5172152051725,
+          "est_mean_100k": 5907.9284204837,
+          "rel_bias_pct": 858.2746880016293,
+          "rel_rmse_pct": 893.7239872351903,
+          "fold_est_over_true": 9.582746880016293
+        }
+      }
+    },
+    "E2_steady_state_ppv_domenech2025": {
+      "overall_mean_rel_rmse_pct": 182.34186474425712,
+      "by_year": {
+        "2018": {
+          "true_100k": 3484.144136802564,
+          "est_mean_100k": 2805.9210051960895,
+          "rel_bias_pct": -19.465989493445214,
+          "rel_rmse_pct": 25.112264578251388,
+          "fold_est_over_true": 0.8053401050655479
+        },
+        "2019": {
+          "true_100k": 2844.463615791483,
+          "est_mean_100k": 2947.1892355113855,
+          "rel_bias_pct": 3.6114232275500147,
+          "rel_rmse_pct": 23.40124257661871,
+          "fold_est_over_true": 1.0361142322755001
+        },
+        "2021": {
+          "true_100k": 499.27054953252974,
+          "est_mean_100k": 1857.543795297137,
+          "rel_bias_pct": 272.05154540686755,
+          "rel_rmse_pct": 300.6359734472712,
+          "fold_est_over_true": 3.7205154540686753
+        },
+        "2024": {
+          "true_100k": 7859.116835745771,
+          "est_mean_100k": 3478.4309374943027,
+          "rel_bias_pct": -55.74018035113959,
+          "rel_rmse_pct": 56.38430675992036,
+          "fold_est_over_true": 0.44259819648860405
+        },
+        "2025": {
+          "true_100k": 616.5172152051725,
+          "est_mean_100k": 3617.6409657415743,
+          "rel_bias_pct": 486.7866908692321,
+          "rel_rmse_pct": 506.1755363592239,
+          "fold_est_over_true": 5.867866908692322
+        }
+      }
+    },
+    "E3_eulerian_fixed_age_deconv": {
+      "overall_mean_rel_rmse_pct": 22.14153934058941,
+      "by_year": {
+        "2018": {
+          "true_100k": 3484.144136802564,
+          "est_mean_100k": 3378.353191324031,
+          "rel_bias_pct": -3.036353874143065,
+          "rel_rmse_pct": 13.562459342968527,
+          "fold_est_over_true": 0.9696364612585694
+        },
+        "2019": {
+          "true_100k": 2844.463615791483,
+          "est_mean_100k": 2910.007459699499,
+          "rel_bias_pct": 2.3042602318461514,
+          "rel_rmse_pct": 9.397598144670862,
+          "fold_est_over_true": 1.0230426023184616
+        },
+        "2021": {
+          "true_100k": 499.27054953252974,
+          "est_mean_100k": 439.45929723845546,
+          "rel_bias_pct": -11.979727694749059,
+          "rel_rmse_pct": 14.528053049455622,
+          "fold_est_over_true": 0.8802027230525095
+        },
+        "2024": {
+          "true_100k": 7859.116835745771,
+          "est_mean_100k": 9602.166252182065,
+          "rel_bias_pct": 22.17869326625034,
+          "rel_rmse_pct": 24.240422248012084,
+          "fold_est_over_true": 1.2217869326625035
+        },
+        "2025": {
+          "true_100k": 616.5172152051725,
+          "est_mean_100k": 889.0387138276892,
+          "rel_bias_pct": 44.20338830795235,
+          "rel_rmse_pct": 48.979163917839976,
+          "fold_est_over_true": 1.4420338830795236
+        }
+      }
+    },
+    "E4_lagrangian_sveiars_sirws": {
+      "overall_mean_rel_rmse_pct": 7.56097460569619,
+      "by_year": {
+        "2018": {
+          "true_100k": 3484.144136802564,
+          "est_mean_100k": 3555.6109692601945,
+          "rel_bias_pct": 2.0512019495042013,
+          "rel_rmse_pct": 9.433881122825094,
+          "fold_est_over_true": 1.020512019495042
+        },
+        "2019": {
+          "true_100k": 2844.463615791483,
+          "est_mean_100k": 2835.7806067011375,
+          "rel_bias_pct": -0.3052599809025626,
+          "rel_rmse_pct": 3.7482951545889347,
+          "fold_est_over_true": 0.9969474001909744
+        },
+        "2021": {
+          "true_100k": 499.27054953252974,
+          "est_mean_100k": 502.74872023620264,
+          "rel_bias_pct": 0.69665048477815,
+          "rel_rmse_pct": 4.906462980362093,
+          "fold_est_over_true": 1.0069665048477816
+        },
+        "2024": {
+          "true_100k": 7859.116835745771,
+          "est_mean_100k": 7771.949119602233,
+          "rel_bias_pct": -1.109128645944944,
+          "rel_rmse_pct": 5.3439208488243874,
+          "fold_est_over_true": 0.9889087135405505
+        },
+        "2025": {
+          "true_100k": 616.5172152051725,
+          "est_mean_100k": 624.3129916757817,
+          "rel_bias_pct": 1.2644864211966624,
+          "rel_rmse_pct": 14.372312921880436,
+          "fold_est_over_true": 1.0126448642119665
+        }
+      }
+    },
+    "E5_lagrangian_blind_epistemic": {
+      "overall_mean_rel_rmse_pct": 18.11289730635182,
+      "by_year": {
+        "2018": {
+          "true_100k": 3484.144136802564,
+          "est_mean_100k": 3670.4264830565758,
+          "rel_bias_pct": 5.346574049171373,
+          "rel_rmse_pct": 17.456443463950063,
+          "fold_est_over_true": 1.0534657404917138
+        },
+        "2019": {
+          "true_100k": 2844.463615791483,
+          "est_mean_100k": 2936.720943296725,
+          "rel_bias_pct": 3.24339980982922,
+          "rel_rmse_pct": 17.601215557826603,
+          "fold_est_over_true": 1.0324339980982922
+        },
+        "2021": {
+          "true_100k": 499.27054953252974,
+          "est_mean_100k": 506.086326644544,
+          "rel_bias_pct": 1.365147036691009,
+          "rel_rmse_pct": 17.58285612058397,
+          "fold_est_over_true": 1.0136514703669102
+        },
+        "2024": {
+          "true_100k": 7859.116835745771,
+          "est_mean_100k": 8008.867974227325,
+          "rel_bias_pct": 1.9054448688234076,
+          "rel_rmse_pct": 17.726418198832125,
+          "fold_est_over_true": 1.019054448688234
+        },
+        "2025": {
+          "true_100k": 616.5172152051725,
+          "est_mean_100k": 644.2011941439589,
+          "rel_bias_pct": 4.490382142787908,
+          "rel_rmse_pct": 20.197553190566328,
+          "fold_est_over_true": 1.0449038214278792
+        }
+      }
+    }
+  },
+  "structural_misspecification_benchmark": {
+    "description": "Anti-inverse-crime structural misspecification benchmark (E6): synthetic ground truth generated under simultaneous structural perturbations absent from the inverter: (a) age-varying boosting efficiency (eta_b=0.45 for <18y, eta_b=0.85 for >=18y vs uniform eta_b), (b) time-compressed faster antibody decay kernel K_c(1.22*tau) (~18% shorter dwell time) with elevated nonspecific background b0=0.0040 (vs standard serion_2008_scaled and b0=0.0025), and (c) non-stationary AR(1) multiplicative reporting drift (rho=0.75, marginal sd=0.18) on monthly notifications. All estimators run zero-oracle without knowledge of any perturbation.",
+    "n_replicates": 20,
+    "dgp_perturbations": {
+      "eta_b_lt18": 0.45,
+      "eta_b_ge18": 0.85,
+      "eta_b_by_age": {
+        "infant_0_2m": 0.45,
+        "infant_3_11m": 0.45,
+        "child_1_4y": 0.45,
+        "child_5_9y": 0.45,
+        "adolescent_10_17y": 0.45,
+        "young_adult_18_39y": 0.85,
+        "middle_adult_40_64y": 0.85,
+        "elderly_65plus": 0.85
+      },
+      "kernel_time_compression_factor": 1.22,
+      "kernel_omega100_std_yr": 0.6242,
+      "kernel_omega100_perturbed_yr": 0.5116,
+      "kernel_dwell_time_change_pct": -18.03,
+      "b0_perturbed": 0.004,
+      "b0_standard": 0.0025,
+      "reporting_ar1_rho": 0.75,
+      "reporting_ar1_sd": 0.18
+    },
+    "wave_ratio_recovery": {
+      "E1_struct_misspec_static": {
+        "true_ratio_2024_vs_2019": 2.717,
+        "est_ratio_2024_vs_2019": 1.208,
+        "est_ratio_2024_vs_2019_q025": 0.6,
+        "est_ratio_2024_vs_2019_q975": 2.535,
+        "true_ratio_2025_vs_2024": 0.083,
+        "est_ratio_2025_vs_2024": 1.041,
+        "est_ratio_2025_vs_2024_q025": 0.581,
+        "est_ratio_2025_vs_2024_q975": 1.785
+      },
+      "E2_struct_misspec_const_ppv": {
+        "true_ratio_2024_vs_2019": 2.717,
+        "est_ratio_2024_vs_2019": 1.148,
+        "est_ratio_2024_vs_2019_q025": 0.592,
+        "est_ratio_2024_vs_2019_q975": 2.252,
+        "true_ratio_2025_vs_2024": 0.083,
+        "est_ratio_2025_vs_2024": 1.006,
+        "est_ratio_2025_vs_2024_q025": 0.587,
+        "est_ratio_2025_vs_2024_q975": 1.609
+      },
+      "E6_lagrangian_structural_misspec": {
+        "true_ratio_2024_vs_2019": 2.717,
+        "est_ratio_2024_vs_2019": 3.04,
+        "est_ratio_2024_vs_2019_q025": 2.517,
+        "est_ratio_2024_vs_2019_q975": 3.507,
+        "true_ratio_2025_vs_2024": 0.083,
+        "est_ratio_2025_vs_2024": 0.083,
+        "est_ratio_2025_vs_2024_q025": 0.071,
+        "est_ratio_2025_vs_2024_q975": 0.11
+      }
+    },
+    "all_age_incidence_estimator_benchmark": {
+      "E1_struct_misspec_static": {
+        "overall_mean_rel_rmse_pct": 265.31345556464936,
+        "overall_4epoch_mean_rel_rmse_pct": 319.2458941975066,
+        "by_year": {
+          "2018": {
+            "true_100k": 3355.917974612969,
+            "est_mean_100k": 4236.691594898384,
+            "est_q025_100k": 2323.9677026369477,
+            "est_q975_100k": 6816.4755787453505,
+            "rel_bias_pct": 26.24538582135617,
+            "rel_rmse_pct": 49.583701033220365,
+            "fold_est_over_true": 1.2624538582135616
+          },
+          "2019": {
+            "true_100k": 2712.945802841995,
+            "est_mean_100k": 3947.528651482935,
+            "est_q025_100k": 2237.6359865919994,
+            "est_q975_100k": 7186.656144074028,
+            "rel_bias_pct": 45.50709591572492,
+            "rel_rmse_pct": 67.19824698393808,
+            "fold_est_over_true": 1.4550709591572493
+          },
+          "2021": {
+            "true_100k": 495.0930939540142,
+            "est_mean_100k": 2420.0663532267436,
+            "est_q025_100k": 726.3492539943043,
+            "est_q975_100k": 4284.036414267281,
+            "rel_bias_pct": 388.8103637033416,
+            "rel_rmse_pct": 436.33183068111,
+            "fold_est_over_true": 4.888103637033416
+          },
+          "2024": {
+            "true_100k": 7370.018789920098,
+            "est_mean_100k": 4767.310047687276,
+            "est_q025_100k": 2717.076073694133,
+            "est_q975_100k": 7764.543559732488,
+            "rel_bias_pct": -35.31481827146114,
+            "rel_rmse_pct": 40.73260222924206,
+            "fold_est_over_true": 0.6468518172853885
+          },
+          "2025": {
+            "true_100k": 611.9165554692363,
+            "est_mean_100k": 4964.34053850589,
+            "est_q025_100k": 3276.9597628106744,
+            "est_q975_100k": 6904.932542708334,
+            "rel_bias_pct": 711.277370114473,
+            "rel_rmse_pct": 732.7208968957362,
+            "fold_est_over_true": 8.11277370114473
+          }
+        }
+      },
+      "E2_struct_misspec_const_ppv": {
+        "overall_mean_rel_rmse_pct": 155.61156176648885,
+        "overall_4epoch_mean_rel_rmse_pct": 186.81796508865258,
+        "by_year": {
+          "2018": {
+            "true_100k": 3355.917974612969,
+            "est_mean_100k": 2787.378040022412,
+            "est_q025_100k": 1695.2260677269505,
+            "est_q975_100k": 4329.5646601594435,
+            "rel_bias_pct": -16.94141331497012,
+            "rel_rmse_pct": 30.78594847783392,
+            "fold_est_over_true": 0.8305858668502988
+          },
+          "2019": {
+            "true_100k": 2712.945802841995,
+            "est_mean_100k": 2685.9104791271884,
+            "est_q025_100k": 1753.5198198854264,
+            "est_q975_100k": 4625.999827204181,
+            "rel_bias_pct": -0.9965301808272459,
+            "rel_rmse_pct": 29.470891191480362,
+            "fold_est_over_true": 0.9900346981917275
+          },
+          "2021": {
+            "true_100k": 495.0930939540142,
+            "est_mean_100k": 1532.9964094270788,
+            "est_q025_100k": 497.36042663931875,
+            "est_q975_100k": 2645.900773993002,
+            "rel_bias_pct": 209.638011143308,
+            "rel_rmse_pct": 239.31551133227083,
+            "fold_est_over_true": 3.09638011143308
+          },
+          "2024": {
+            "true_100k": 7370.018789920098,
+            "est_mean_100k": 3082.4322916226547,
+            "est_q025_100k": 1966.1595926553182,
+            "est_q975_100k": 4806.0317224185865,
+            "rel_bias_pct": -58.17605925457793,
+            "rel_rmse_pct": 59.34159730104018,
+            "fold_est_over_true": 0.4182394074542207
+          },
+          "2025": {
+            "true_100k": 611.9165554692363,
+            "est_mean_100k": 3101.7853745183284,
+            "est_q025_100k": 2157.645792183462,
+            "est_q975_100k": 4250.951309637871,
+            "rel_bias_pct": 406.89678956958187,
+            "rel_rmse_pct": 419.143860529819,
+            "fold_est_over_true": 5.068967895695819
+          }
+        }
+      },
+      "E6_lagrangian_structural_misspec": {
+        "overall_mean_rel_rmse_pct": 32.856348664321175,
+        "overall_4epoch_mean_rel_rmse_pct": 35.205046294448636,
+        "by_year": {
+          "2018": {
+            "true_100k": 3355.917974612969,
+            "est_mean_100k": 3407.45495953087,
+            "est_q025_100k": 2312.5608297420504,
+            "est_q975_100k": 5195.905181428761,
+            "rel_bias_pct": 1.5357045466477668,
+            "rel_rmse_pct": 23.461558143811327,
+            "fold_est_over_true": 1.0153570454664778
+          },
+          "2019": {
+            "true_100k": 2712.945802841995,
+            "est_mean_100k": 2828.828488551295,
+            "est_q025_100k": 2006.99300828214,
+            "est_q975_100k": 4353.053663709032,
+            "rel_bias_pct": 4.271470723370329,
+            "rel_rmse_pct": 26.011136257468003,
+            "fold_est_over_true": 1.0427147072337033
+          },
+          "2021": {
+            "true_100k": 495.0930939540142,
+            "est_mean_100k": 489.10739952857637,
+            "est_q025_100k": 330.83443598301244,
+            "est_q975_100k": 720.8030030698989,
+            "rel_bias_pct": -1.2090038214093526,
+            "rel_rmse_pct": 25.315097214860454,
+            "fold_est_over_true": 0.9879099617859065
+          },
+          "2024": {
+            "true_100k": 7370.018789920098,
+            "est_mean_100k": 8599.159800719191,
+            "est_q025_100k": 5735.915175337049,
+            "est_q975_100k": 14831.561299923957,
+            "rel_bias_pct": 16.677583135611233,
+            "rel_rmse_pct": 42.047864608883536,
+            "fold_est_over_true": 1.1667758313561123
+          },
+          "2025": {
+            "true_100k": 611.9165554692363,
+            "est_mean_100k": 717.214961288442,
+            "est_q025_100k": 445.2356678555904,
+            "est_q975_100k": 1325.24680051422,
+            "rel_bias_pct": 17.20796812540228,
+            "rel_rmse_pct": 47.44608709658253,
+            "fold_est_over_true": 1.1720796812540228
+          }
+        }
+      }
+    },
+    "E6_stratum_diagnostics": {
+      "pediatric_lt10y": {
+        "overall_mean_rel_rmse_pct": 13.350863594682721,
+        "by_year": {
+          "2019": {
+            "true_100k": 9393.0072070696,
+            "est_mean_100k": 8969.964944016936,
+            "rel_bias_pct": -4.503800047489199,
+            "rel_rmse_pct": 6.786205757647801,
+            "fold_est_over_true": 0.954961999525108
+          },
+          "2021": {
+            "true_100k": 1836.5820376246247,
+            "est_mean_100k": 1666.7645800562757,
+            "rel_bias_pct": -9.246385627727546,
+            "rel_rmse_pct": 15.375903726046133,
+            "fold_est_over_true": 0.9075361437227245
+          },
+          "2024": {
+            "true_100k": 23192.50693400907,
+            "est_mean_100k": 24420.499117102492,
+            "rel_bias_pct": 5.294779846730223,
+            "rel_rmse_pct": 13.597066480202818,
+            "fold_est_over_true": 1.0529477984673021
+          },
+          "2025": {
+            "true_100k": 1948.5005357348512,
+            "est_mean_100k": 1969.0486174638797,
+            "rel_bias_pct": 1.0545586902432718,
+            "rel_rmse_pct": 15.562652466076997,
+            "fold_est_over_true": 1.0105455869024327
+          }
+        }
+      },
+      "child_5_9y": {
+        "overall_mean_rel_rmse_pct": 20.915250788195145,
+        "by_year": {
+          "2019": {
+            "true_100k": 5893.445609405947,
+            "est_mean_100k": 5470.532090961448,
+            "rel_bias_pct": -7.1759976501611895,
+            "rel_rmse_pct": 15.85602108711048,
+            "fold_est_over_true": 0.9282400234983881
+          },
+          "2021": {
+            "true_100k": 1230.7503283430426,
+            "est_mean_100k": 1072.98748710298,
+            "rel_bias_pct": -12.818427719004438,
+            "rel_rmse_pct": 19.15166126916603,
+            "fold_est_over_true": 0.8718157228099557
+          },
+          "2024": {
+            "true_100k": 16127.958769707513,
+            "est_mean_100k": 16795.80540611246,
+            "rel_bias_pct": 4.140924750250083,
+            "rel_rmse_pct": 21.363136310219915,
+            "fold_est_over_true": 1.0414092475025007
+          },
+          "2025": {
+            "true_100k": 1114.896728706839,
+            "est_mean_100k": 1107.5574528224058,
+            "rel_bias_pct": -0.6582919920256596,
+            "rel_rmse_pct": 27.793119686125035,
+            "fold_est_over_true": 0.9934170800797434
+          }
+        }
+      },
+      "young_adult_18_39y": {
+        "overall_mean_rel_rmse_pct": 54.958293977143434,
+        "by_year": {
+          "2019": {
+            "true_100k": 1662.3872152436995,
+            "est_mean_100k": 1988.4574184298974,
+            "rel_bias_pct": 19.61457596618952,
+            "rel_rmse_pct": 50.543452912651375,
+            "fold_est_over_true": 1.1961457596618952
+          },
+          "2021": {
+            "true_100k": 305.9877982242043,
+            "est_mean_100k": 346.7786128225317,
+            "rel_bias_pct": 13.330863137372246,
+            "rel_rmse_pct": 45.16108799407351,
+            "fold_est_over_true": 1.1333086313737224
+          },
+          "2024": {
+            "true_100k": 5340.083655134819,
+            "est_mean_100k": 7017.512389924166,
+            "rel_bias_pct": 31.412031030195486,
+            "rel_rmse_pct": 65.25906889979584,
+            "fold_est_over_true": 1.314120310301955
+          },
+          "2025": {
+            "true_100k": 446.88791520666035,
+            "est_mean_100k": 595.2059878339182,
+            "rel_bias_pct": 33.189099006776495,
+            "rel_rmse_pct": 70.57813839481743,
+            "fold_est_over_true": 1.331890990067765
+          }
+        }
+      },
+      "vaccine_screened_ge5y": {
+        "overall_mean_rel_rmse_pct": 41.37651884129408,
+        "by_year": {
+          "2019": {
+            "true_100k": 2063.7602642389547,
+            "est_mean_100k": 2213.024189369988,
+            "rel_bias_pct": 7.232619394679395,
+            "rel_rmse_pct": 36.56696622675839,
+            "fold_est_over_true": 1.0723261939467938
+          },
+          "2021": {
+            "true_100k": 385.41658411476243,
+            "est_mean_100k": 388.69829591422297,
+            "rel_bias_pct": 0.8514713519653241,
+            "rel_rmse_pct": 32.98682699202821,
+            "fold_est_over_true": 1.0085147135196533
+          },
+          "2024": {
+            "true_100k": 6364.99998175363,
+            "est_mean_100k": 7560.3447714874055,
+            "rel_bias_pct": 18.77996532852219,
+            "rel_rmse_pct": 49.23745613635269,
+            "fold_est_over_true": 1.187799653285222
+          },
+          "2025": {
+            "true_100k": 519.6042654277642,
+            "est_mean_100k": 626.2094567092628,
+            "rel_bias_pct": 20.516612040075515,
+            "rel_rmse_pct": 56.252744876920815,
+            "fold_est_over_true": 1.205166120400755
+          }
+        }
+      }
+    },
+    "E6_parameter_diagnostics": {
+      "beta0_true": 0.0545,
+      "beta0_mean": 0.05367191276605972,
+      "R0_true": 8.886062131541426,
+      "R0_mean": 8.75104498271336,
+      "rho24_base_true_pct": 1.9063114291611627,
+      "rho24_mean_pct": 1.7706274608934938,
+      "kappa_nb_mean": 10.197799167216889,
+      "m_bb_mean": 135.9898607552546,
+      "mean_ll_joint": -1527.311580193758,
+      "mean_chi2_sero": 354.6728917741211
+    }
+  }
+}

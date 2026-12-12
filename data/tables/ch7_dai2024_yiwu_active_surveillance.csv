@@ -1,0 +1,15 @@
+study,site,period,age_level,age_group,estimated_inpatient_cases_n,estimated_outpatient_cases_n,medical_consultation_rate_percent,estimated_community_cases_n,resident_population_n,incidence_per_100k,incidence_lower_95CrI,incidence_upper_95CrI,hospitalized_percent,hospitalized_lower_95CrI,hospitalized_upper_95CrI,source_doi
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,broad,<1 y,29.6,84.8,100.0,114.4,13738,832.7,614.9,1059.4,,,,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,broad,1 y,0.0,149.5,90.0,166.2,19872,836.4,434.0,1308.8,0.0,0.0,0.0,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,broad,2–3 y,3.5,187.7,82.7,231.2,36722,629.6,385.7,925.7,1.5,1.0,2.5,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,broad,4–5 y,5.9,353.3,86.4,415.7,36013,1154.3,817.4,1553.5,1.4,1.0,2.0,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,broad,6–19 y,3.7,492.1,45.0,1101.9,220586,499.5,331.2,828.6,0.3,0.2,0.5,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,broad,20–59 y,0.0,94.5,62.8,150.5,1341805,11.2,6.3,17.7,0.0,0.0,0.0,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,broad,≥60 y,1.4,14.0,73.3,21.0,190654,11.0,0.8,32.6,6.7,2.2,91.7,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,broad,All groups,46.5,1463.4,75.0,2013.2,1859390,108.3,91.7,126.4,2.3,2.0,2.7,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,infant_month,<3 m,13.2,7.7,100.0,20.9,3836,544.8,434.9,690.0,63.1,51.5,86.1,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,infant_month,3 m,5.8,3.7,100.0,9.4,1151,816.7,571.5,1081.4,61.4,47.7,83.0,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,infant_month,4 m,7.3,6.6,100.0,13.8,1141,1209.5,841.5,1636.5,52.6,40.0,73.6,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,infant_month,5 m,3.6,8.3,100.0,12.0,1159,1035.4,359.2,1729.4,30.3,18.2,58.0,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,infant_month,6–11 m,0.0,39.2,100.0,39.2,6451,607.7,125.1,1102.5,0.0,0.0,0.0,10.3390/microorganisms12112186
+Dai2024_Yiwu_active_surveillance,"Yiwu, Zhejiang, China",2021-06-01/2022-05-31,infant_month,All groups <1 y,29.6,84.8,100.0,114.4,13738,832.7,614.9,1059.4,,,,10.3390/microorganisms12112186

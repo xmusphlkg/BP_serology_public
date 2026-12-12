@@ -1,0 +1,303 @@
+{
+  "age_year_audit": {
+    "years_merged_26group": [
+      2004,
+      2024
+    ],
+    "n_years_26group": 21,
+    "years_complete_19group": [
+      2004,
+      2025
+    ],
+    "n_years_19group": 22,
+    "n_cells_crosswalk_verified_2004_2024": 420,
+    "total_abs_case_discrepancy_vs_nndrs_2004_2024": 0,
+    "total_abs_death_discrepancy_vs_nndrs_2004_2024": 0,
+    "nndrs_2025_finalized_annual": {
+      "cases": 33364,
+      "deaths": 0
+    },
+    "cohort_aging_checks_sample": [
+      {
+        "cohort_transition": "2021_rank1->2022_rank2",
+        "pop_t": 12009597.0,
+        "pop_t1": 11984898.0,
+        "rel_diff_pct": 0.206
+      },
+      {
+        "cohort_transition": "2021_rank2->2022_rank3",
+        "pop_t": 15683427.0,
+        "pop_t1": 14483788.0,
+        "rel_diff_pct": 7.649
+      },
+      {
+        "cohort_transition": "2021_rank3->2022_rank4",
+        "pop_t": 17075053.0,
+        "pop_t1": 15375888.0,
+        "rel_diff_pct": 9.951
+      },
+      {
+        "cohort_transition": "2021_rank4->2022_rank5",
+        "pop_t": 16569109.0,
+        "pop_t1": 18552902.0,
+        "rel_diff_pct": 11.973
+      },
+      {
+        "cohort_transition": "2021_rank5->2022_rank6",
+        "pop_t": 16550254.0,
+        "pop_t1": 17957756.0,
+        "rel_diff_pct": 8.504
+      },
+      {
+        "cohort_transition": "2021_rank6->2022_rank7",
+        "pop_t": 17413436.0,
+        "pop_t1": 16544536.0,
+        "rel_diff_pct": 4.99
+      }
+    ],
+    "annual_crosswalk_audit": [
+      {
+        "year": 2004,
+        "n_groups_checked": 20,
+        "total_cases": 4705,
+        "known_age_cases": 4703,
+        "unknown_age_cases": 2,
+        "total_deaths": 9,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2005,
+        "n_groups_checked": 20,
+        "total_cases": 3844,
+        "known_age_cases": 3844,
+        "unknown_age_cases": 0,
+        "total_deaths": 2,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2006,
+        "n_groups_checked": 20,
+        "total_cases": 2547,
+        "known_age_cases": 2547,
+        "unknown_age_cases": 0,
+        "total_deaths": 4,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2007,
+        "n_groups_checked": 20,
+        "total_cases": 2881,
+        "known_age_cases": 2881,
+        "unknown_age_cases": 0,
+        "total_deaths": 0,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2008,
+        "n_groups_checked": 20,
+        "total_cases": 2387,
+        "known_age_cases": 2387,
+        "unknown_age_cases": 0,
+        "total_deaths": 1,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2009,
+        "n_groups_checked": 20,
+        "total_cases": 1612,
+        "known_age_cases": 1612,
+        "unknown_age_cases": 0,
+        "total_deaths": 1,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2010,
+        "n_groups_checked": 20,
+        "total_cases": 1764,
+        "known_age_cases": 1764,
+        "unknown_age_cases": 0,
+        "total_deaths": 1,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2011,
+        "n_groups_checked": 20,
+        "total_cases": 2517,
+        "known_age_cases": 2517,
+        "unknown_age_cases": 0,
+        "total_deaths": 2,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2012,
+        "n_groups_checked": 20,
+        "total_cases": 2183,
+        "known_age_cases": 2183,
+        "unknown_age_cases": 0,
+        "total_deaths": 1,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2013,
+        "n_groups_checked": 20,
+        "total_cases": 1712,
+        "known_age_cases": 1712,
+        "unknown_age_cases": 0,
+        "total_deaths": 0,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2014,
+        "n_groups_checked": 20,
+        "total_cases": 3408,
+        "known_age_cases": 3408,
+        "unknown_age_cases": 0,
+        "total_deaths": 2,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2015,
+        "n_groups_checked": 20,
+        "total_cases": 6658,
+        "known_age_cases": 6658,
+        "unknown_age_cases": 0,
+        "total_deaths": 2,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2016,
+        "n_groups_checked": 20,
+        "total_cases": 5584,
+        "known_age_cases": 5584,
+        "unknown_age_cases": 0,
+        "total_deaths": 3,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2017,
+        "n_groups_checked": 20,
+        "total_cases": 10390,
+        "known_age_cases": 10390,
+        "unknown_age_cases": 0,
+        "total_deaths": 0,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2018,
+        "n_groups_checked": 20,
+        "total_cases": 22057,
+        "known_age_cases": 22057,
+        "unknown_age_cases": 0,
+        "total_deaths": 2,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2019,
+        "n_groups_checked": 20,
+        "total_cases": 30027,
+        "known_age_cases": 30027,
+        "unknown_age_cases": 0,
+        "total_deaths": 2,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2020,
+        "n_groups_checked": 20,
+        "total_cases": 4475,
+        "known_age_cases": 4475,
+        "unknown_age_cases": 0,
+        "total_deaths": 1,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2021,
+        "n_groups_checked": 20,
+        "total_cases": 9611,
+        "known_age_cases": 9611,
+        "unknown_age_cases": 0,
+        "total_deaths": 2,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_explicit_label_and_nndrs_verified"
+      },
+      {
+        "year": 2022,
+        "n_groups_checked": 20,
+        "total_cases": 38295,
+        "known_age_cases": 38295,
+        "unknown_age_cases": 0,
+        "total_deaths": 2,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_26row_nndrs_19group_exact_anchored"
+      },
+      {
+        "year": 2023,
+        "n_groups_checked": 20,
+        "total_cases": 41124,
+        "known_age_cases": 41124,
+        "unknown_age_cases": 0,
+        "total_deaths": 5,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_26row_nndrs_19group_exact_anchored"
+      },
+      {
+        "year": 2024,
+        "n_groups_checked": 20,
+        "total_cases": 476690,
+        "known_age_cases": 476690,
+        "unknown_age_cases": 0,
+        "total_deaths": 30,
+        "abs_case_diff_vs_nndrs": 0,
+        "abs_death_diff_vs_nndrs": 0,
+        "label_status": "phsdc_26row_nndrs_19group_exact_anchored"
+      }
+    ]
+  },
+  "monthly_audit": {
+    "public_monthly_span": "2010-01 to 2025-12",
+    "n_months_public": 192,
+    "nndrs_monthly_span": "2010-01 to 2024-12",
+    "n_months_nndrs": 180,
+    "log_corr_public_vs_nndrs_180mo": 0.99475,
+    "sum_2024_public_monthly": 494321,
+    "sum_2024_finalized_annual": 476690,
+    "sum_2025_public_monthly": 35679,
+    "sum_2025_finalized_annual": 33364
+  }
+}

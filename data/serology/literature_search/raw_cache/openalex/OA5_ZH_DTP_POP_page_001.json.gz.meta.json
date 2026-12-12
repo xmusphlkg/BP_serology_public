@@ -1,0 +1,6 @@
+{
+  "url": "https://api.openalex.org/works?filter=title.search%3A%E7%99%BE%E7%99%BD%E7%A0%B4%2Ctitle.search%3A%E4%BA%BA%E7%BE%A4%7C%E6%8A%97%E4%BD%93%E6%B0%B4%E5%B9%B3%7C%E5%85%8D%E7%96%AB%E6%B0%B4%E5%B9%B3&per_page=200&cursor=%2A&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Clanguage%2Cids%2Cabstract_inverted_index%2Cprimary_location%2Ctype%2Cauthorships%2Cbiblio",
+  "status": 200,
+  "retrieved_utc": "2026-12-11T01:25:56+00:00",
+  "sha256": "c27d0bec82bad7d7915fe9fb4720b1ffed107356271d8b84d5b88d2f456ac5d7"
+}

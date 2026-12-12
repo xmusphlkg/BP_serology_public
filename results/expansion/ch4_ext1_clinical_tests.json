@@ -1,0 +1,498 @@
+{
+  "hospital_5cohorts_total_tested": 76162,
+  "hospital_5cohorts_total_positive": 11950,
+  "all_6cohorts_incl_platform_tested": 143400,
+  "all_6cohorts_incl_platform_positive": 15306,
+  "testing_cohorts": {
+    "hubei": {
+      "tested": 20727,
+      "positive": 2523,
+      "overall_pos_pct": 12.17,
+      "chi2": 731.92,
+      "dof": 4,
+      "chi2_p": 4.2577342368723227e-157,
+      "ca_trend_z": 9.74,
+      "ca_trend_p": 0.0,
+      "pr_5_9y_vs_1_4y": [
+        3.56,
+        3.21,
+        3.94
+      ]
+    },
+    "chengdu": {
+      "tested": 19084,
+      "positive": 3905,
+      "overall_pos_pct": 20.46,
+      "age_chi2": 1098.21,
+      "age_dof": 4,
+      "age_chi2_p": 1.846967621089696e-236,
+      "ca_trend_z": 24.97,
+      "ca_trend_p": 0.0,
+      "pr_school_vs_toddler": [
+        3.41,
+        3.02,
+        3.86
+      ],
+      "pr_school_vs_preschool": [
+        2.41,
+        2.26,
+        2.57
+      ],
+      "season_chi2": 614.37,
+      "season_dof": 3,
+      "season_p": 7.73740701930069e-133,
+      "summer_pos_pct": 25.62,
+      "winter_pos_pct": 5.87,
+      "pr_summer_vs_winter": [
+        4.37,
+        3.45,
+        5.53
+      ]
+    },
+    "zhejiang": {
+      "tested": 8560,
+      "positive": 2019,
+      "overall_pos_pct": 23.59,
+      "age_chi2": 423.93,
+      "age_dof": 4,
+      "age_chi2_p": 1.8758110106672868e-90,
+      "pediatric_ca_trend_z": 16.44,
+      "pediatric_ca_trend_p": 0.0,
+      "pr_5_10y_vs_0_4y": [
+        2.5,
+        2.26,
+        2.76
+      ],
+      "adult_19_40_pct": 14.66,
+      "adult_gt40_pct": 16.34
+    },
+    "beijing_bch": {
+      "tested": 7732,
+      "positive": 1531,
+      "overall_pos_pct": 19.8,
+      "period_chi2": 137.34,
+      "period_dof": 6,
+      "period_p": 3.6479721182531664e-27,
+      "age_chi2": 164.95,
+      "age_dof": 5,
+      "age_p": 8.707489879509847e-34,
+      "age_ca_trend_z": -7.61,
+      "age_ca_trend_p": 2.6423307986078726e-14,
+      "pos_2021_trough_pct": 4.25,
+      "pos_2024q1_pct": 22.35,
+      "share_6_16y_2018_pct": 1.96,
+      "share_6_16y_2024q1_pct": 40.82,
+      "pr_6_16y_share_2024_vs_2018": [
+        20.82,
+        10.67,
+        40.62
+      ]
+    },
+    "jinan_tngs": {
+      "tested": 20059,
+      "positive": 1972,
+      "overall_pos_pct": 9.83,
+      "pos_2022_pct": 14.56,
+      "pos_2023_pct": 3.26,
+      "pos_2024_pct": 32.24,
+      "year_chi2": 2698.35,
+      "year_dof": 2,
+      "year_p": 0.0,
+      "pr_2024_vs_2023": [
+        9.89,
+        8.92,
+        10.96
+      ]
+    },
+    "digital_platform": {
+      "tested": 67238,
+      "positive": 3356,
+      "overall_pos_pct": 4.99,
+      "overall_pos_ci": [
+        4.83,
+        5.16
+      ],
+      "shanghai_pos_pct": 7.82,
+      "gz_sz_pos_pct": 2.6,
+      "beijing_pos_pct": 2.08,
+      "city_chi2": 1104.66,
+      "city_dof": 2,
+      "city_p": 1.336916258114831e-240,
+      "positive_6_17y_pct": 52.41,
+      "positive_ge18y_n": 894,
+      "positive_ge18y_pct": 26.64,
+      "positive_ge18y_ci": [
+        25.17,
+        28.16
+      ]
+    }
+  },
+  "five_province_14874_severity": {
+    "hospitalization": {
+      "label_cn": "住院",
+      "total_events": 828,
+      "total_pct": 5.567,
+      "events_0_2m": 227,
+      "rate_0_2m_pct": 53.29,
+      "ci_0_2m_pct": [
+        48.54,
+        57.97
+      ],
+      "events_6_10y": 144,
+      "rate_6_10y_pct": 1.85,
+      "share_in_0_2m_pct": 27.42,
+      "enrichment_0_2m_factor": 9.57,
+      "ca_trend_z": -50.77,
+      "ca_trend_p": 0.0,
+      "pr_0_2m_vs_6_10y": [
+        28.8,
+        23.94,
+        34.64
+      ],
+      "pr_0_2m_vs_6_10y_haldane_adj": false,
+      "fisher_p_0_2m_vs_6_10y": 5.399959913142135e-219,
+      "pr_0_2m_vs_3_11m": [
+        1.84,
+        1.61,
+        2.1
+      ],
+      "pr_0_2m_vs_3_11m_haldane_adj": false,
+      "pr_0_2m_vs_ge1y": [
+        23.04,
+        20.0,
+        26.54
+      ],
+      "pr_0_2m_vs_ge1y_haldane_adj": false
+    },
+    "complications": {
+      "label_cn": "并发症",
+      "total_events": 594,
+      "total_pct": 3.994,
+      "events_0_2m": 160,
+      "rate_0_2m_pct": 37.56,
+      "ci_0_2m_pct": [
+        33.09,
+        42.25
+      ],
+      "events_6_10y": 119,
+      "rate_6_10y_pct": 1.53,
+      "share_in_0_2m_pct": 26.94,
+      "enrichment_0_2m_factor": 9.4,
+      "ca_trend_z": -41.75,
+      "ca_trend_p": 0.0,
+      "pr_0_2m_vs_6_10y": [
+        24.56,
+        19.78,
+        30.49
+      ],
+      "pr_0_2m_vs_6_10y_haldane_adj": false,
+      "fisher_p_0_2m_vs_6_10y": 5.53960260098871e-141,
+      "pr_0_2m_vs_3_11m": [
+        1.83,
+        1.54,
+        2.18
+      ],
+      "pr_0_2m_vs_3_11m_haldane_adj": false,
+      "pr_0_2m_vs_ge1y": [
+        22.05,
+        18.47,
+        26.34
+      ],
+      "pr_0_2m_vs_ge1y_haldane_adj": false
+    },
+    "pneumonia": {
+      "label_cn": "肺炎",
+      "total_events": 577,
+      "total_pct": 3.879,
+      "events_0_2m": 147,
+      "rate_0_2m_pct": 34.51,
+      "ci_0_2m_pct": [
+        30.15,
+        39.14
+      ],
+      "events_6_10y": 119,
+      "rate_6_10y_pct": 1.53,
+      "share_in_0_2m_pct": 25.48,
+      "enrichment_0_2m_factor": 8.9,
+      "ca_trend_z": -40.21,
+      "ca_trend_p": 0.0,
+      "pr_0_2m_vs_6_10y": [
+        22.57,
+        18.09,
+        28.15
+      ],
+      "pr_0_2m_vs_6_10y_haldane_adj": false,
+      "fisher_p_0_2m_vs_6_10y": 3.44228614428711e-125,
+      "pr_0_2m_vs_3_11m": [
+        1.71,
+        1.43,
+        2.05
+      ],
+      "pr_0_2m_vs_3_11m_haldane_adj": false,
+      "pr_0_2m_vs_ge1y": [
+        20.35,
+        16.94,
+        24.45
+      ],
+      "pr_0_2m_vs_ge1y_haldane_adj": false
+    },
+    "icu_admission": {
+      "label_cn": "ICU收治",
+      "total_events": 47,
+      "total_pct": 0.316,
+      "events_0_2m": 32,
+      "rate_0_2m_pct": 7.51,
+      "ci_0_2m_pct": [
+        5.37,
+        10.41
+      ],
+      "events_6_10y": 0,
+      "rate_6_10y_pct": 0.0,
+      "share_in_0_2m_pct": 68.09,
+      "enrichment_0_2m_factor": 23.77,
+      "ca_trend_z": -19.72,
+      "ca_trend_p": 0.0,
+      "pr_0_2m_vs_6_10y": [
+        1184.77,
+        72.67,
+        19315.22
+      ],
+      "pr_0_2m_vs_6_10y_haldane_adj": true,
+      "fisher_p_0_2m_vs_6_10y": 2.4727864401851488e-42,
+      "pr_0_2m_vs_3_11m": [
+        6.27,
+        3.26,
+        12.05
+      ],
+      "pr_0_2m_vs_3_11m_haldane_adj": false,
+      "pr_0_2m_vs_ge1y": [
+        336.7,
+        103.51,
+        1095.21
+      ],
+      "pr_0_2m_vs_ge1y_haldane_adj": false
+    },
+    "pulmonary_hypertension": {
+      "label_cn": "肺动脉高压",
+      "total_events": 9,
+      "total_pct": 0.061,
+      "events_0_2m": 8,
+      "rate_0_2m_pct": 1.88,
+      "ci_0_2m_pct": [
+        0.95,
+        3.66
+      ],
+      "events_6_10y": 0,
+      "rate_6_10y_pct": 0.0,
+      "share_in_0_2m_pct": 88.89,
+      "enrichment_0_2m_factor": 31.04,
+      "ca_trend_z": -8.77,
+      "ca_trend_p": 0.0,
+      "pr_0_2m_vs_6_10y": [
+        309.86,
+        17.91,
+        5359.52
+      ],
+      "pr_0_2m_vs_6_10y_haldane_adj": true,
+      "fisher_p_0_2m_vs_6_10y": 4.944766564421376e-11,
+      "pr_0_2m_vs_3_11m": [
+        39.89,
+        2.31,
+        689.59
+      ],
+      "pr_0_2m_vs_3_11m_haldane_adj": true,
+      "pr_0_2m_vs_ge1y": [
+        252.53,
+        31.66,
+        2014.51
+      ],
+      "pr_0_2m_vs_ge1y_haldane_adj": false
+    },
+    "encephalopathy": {
+      "label_cn": "百日咳脑病",
+      "total_events": 6,
+      "total_pct": 0.04,
+      "events_0_2m": 4,
+      "rate_0_2m_pct": 0.94,
+      "ci_0_2m_pct": [
+        0.37,
+        2.39
+      ],
+      "events_6_10y": 0,
+      "rate_6_10y_pct": 0.0,
+      "share_in_0_2m_pct": 66.67,
+      "enrichment_0_2m_factor": 23.28,
+      "ca_trend_z": -7.36,
+      "ca_trend_p": 1.8118839761882555e-13,
+      "pr_0_2m_vs_6_10y": [
+        164.04,
+        8.85,
+        3041.95
+      ],
+      "pr_0_2m_vs_6_10y_haldane_adj": true,
+      "fisher_p_0_2m_vs_6_10y": 7.159338123657734e-06,
+      "pr_0_2m_vs_3_11m": [
+        4.7,
+        0.86,
+        25.56
+      ],
+      "pr_0_2m_vs_3_11m_haldane_adj": false,
+      "pr_0_2m_vs_ge1y": [
+        283.45,
+        15.29,
+        5256.28
+      ],
+      "pr_0_2m_vs_ge1y_haldane_adj": true
+    },
+    "seizures": {
+      "label_cn": "惊厥",
+      "total_events": 2,
+      "total_pct": 0.013,
+      "events_0_2m": 1,
+      "rate_0_2m_pct": 0.23,
+      "ci_0_2m_pct": [
+        0.04,
+        1.32
+      ],
+      "events_6_10y": 0,
+      "rate_6_10y_pct": 0.0,
+      "share_in_0_2m_pct": 50.0,
+      "enrichment_0_2m_factor": 17.46,
+      "ca_trend_z": -4.07,
+      "ca_trend_p": 4.650926257743215e-05,
+      "pr_0_2m_vs_6_10y": [
+        54.68,
+        2.23,
+        1340.3
+      ],
+      "pr_0_2m_vs_6_10y_haldane_adj": true,
+      "fisher_p_0_2m_vs_6_10y": 0.051900584795321635,
+      "pr_0_2m_vs_3_11m": [
+        2.35,
+        0.15,
+        37.48
+      ],
+      "pr_0_2m_vs_3_11m_haldane_adj": false,
+      "pr_0_2m_vs_ge1y": [
+        94.48,
+        3.85,
+        2315.94
+      ],
+      "pr_0_2m_vs_ge1y_haldane_adj": true
+    }
+  },
+  "five_province_ser_by_age": {
+    "0-2m": {
+      "hosp_n": 227,
+      "icu_given_hosp_pct": 14.1,
+      "icu_given_hosp_ci": [
+        10.17,
+        19.22
+      ],
+      "comp_given_hosp_pct": 70.48,
+      "pneum_given_hosp_pct": 64.76,
+      "ph_given_hosp_pct": 3.52,
+      "enc_given_hosp_pct": 1.76
+    },
+    "3-6m": {
+      "hosp_n": 253,
+      "icu_given_hosp_pct": 4.35,
+      "icu_given_hosp_ci": [
+        2.44,
+        7.62
+      ],
+      "comp_given_hosp_pct": 70.36,
+      "pneum_given_hosp_pct": 69.17,
+      "ph_given_hosp_pct": 0.0,
+      "enc_given_hosp_pct": 0.79
+    },
+    "7-11m": {
+      "hosp_n": 37,
+      "icu_given_hosp_pct": 2.7,
+      "icu_given_hosp_ci": [
+        0.48,
+        13.82
+      ],
+      "comp_given_hosp_pct": 72.97,
+      "pneum_given_hosp_pct": 72.97,
+      "ph_given_hosp_pct": 0.0,
+      "enc_given_hosp_pct": 0.0
+    },
+    "1-2y": {
+      "hosp_n": 57,
+      "icu_given_hosp_pct": 1.75,
+      "icu_given_hosp_ci": [
+        0.31,
+        9.29
+      ],
+      "comp_given_hosp_pct": 73.68,
+      "pneum_given_hosp_pct": 73.68,
+      "ph_given_hosp_pct": 0.0,
+      "enc_given_hosp_pct": 0.0
+    },
+    "3-5y": {
+      "hosp_n": 91,
+      "icu_given_hosp_pct": 2.2,
+      "icu_given_hosp_ci": [
+        0.6,
+        7.66
+      ],
+      "comp_given_hosp_pct": 63.74,
+      "pneum_given_hosp_pct": 62.64,
+      "ph_given_hosp_pct": 1.1,
+      "enc_given_hosp_pct": 0.0
+    },
+    "6-10y": {
+      "hosp_n": 144,
+      "icu_given_hosp_pct": 0.0,
+      "icu_given_hosp_ci": [
+        0.0,
+        2.6
+      ],
+      "comp_given_hosp_pct": 82.64,
+      "pneum_given_hosp_pct": 82.64,
+      "ph_given_hosp_pct": 0.0,
+      "enc_given_hosp_pct": 0.0
+    },
+    "11-17y": {
+      "hosp_n": 19,
+      "icu_given_hosp_pct": 0.0,
+      "icu_given_hosp_ci": [
+        0.0,
+        16.82
+      ],
+      "comp_given_hosp_pct": 52.63,
+      "pneum_given_hosp_pct": 52.63,
+      "ph_given_hosp_pct": 0.0,
+      "enc_given_hosp_pct": 0.0
+    },
+    "total_lt12m": {
+      "hosp_n": 517,
+      "icu_given_hosp_pct": 8.51,
+      "icu_given_hosp_ci": [
+        6.4,
+        11.23
+      ],
+      "comp_given_hosp_pct": 70.6,
+      "pneum_given_hosp_pct": 67.5,
+      "ph_given_hosp_pct": 1.55,
+      "enc_given_hosp_pct": 1.16
+    },
+    "total_0_17y": {
+      "hosp_n": 828,
+      "icu_given_hosp_pct": 5.68,
+      "icu_given_hosp_ci": [
+        4.3,
+        7.47
+      ],
+      "comp_given_hosp_pct": 71.74,
+      "pneum_given_hosp_pct": 69.69,
+      "ph_given_hosp_pct": 1.09,
+      "enc_given_hosp_pct": 0.72
+    }
+  },
+  "ca_trend_icu_given_hosp": {
+    "z": -5.54,
+    "p": 3.049222363493698e-08
+  }
+}

@@ -1,0 +1,8 @@
+regime_id,regime_label_cn,unprotected_person_days_0_60d,unprotected_person_days_60_120d,unprotected_person_days_0_90d,unprotected_person_days_0_180d,unprotected_pd_0_180d_lo,unprotected_pd_0_180d_hi,reduction_vs_S0_0_90d_pct,reduction_vs_S0_0_180d_pct,incremental_ref_id,incremental_red_0_90d_pct,incremental_red_0_180d_pct
+S0_Old3m_Delayed,旧程序（3-4-5月龄）+ 河南分剂次延迟,58.54,59.18,88.48,147.8,145.13,148.81,0.0,0.0,S0_Old3m_Delayed,0.0,0.0
+S1_Dose1Only_Delayed,仅首剂前移（2-4-5月龄）+ 河南分剂次延迟,58.54,48.2,87.65,134.11,131.48,135.11,0.94,9.26,S0_Old3m_Delayed,0.94,9.26
+S1_New2m_Delayed,2025新程序（2-4-6月龄）+ 河南分剂次延迟,58.54,48.2,87.65,134.21,131.58,135.22,0.94,9.19,S0_Old3m_Delayed,0.94,9.19
+S1_New2m_Timely,2025新程序（2-4-6月龄）+ 严格准时接种,58.53,38.31,81.24,113.9,111.33,114.89,8.19,22.94,S1_New2m_Delayed,7.32,15.14
+S1_Plus_Maternal_62pct,2025新程序（河南延迟）+ 孕期免疫62.0%覆盖,30.69,39.5,52.9,97.21,88.57,103.45,40.22,34.23,S1_New2m_Delayed,39.65,27.57
+S1_Plus_Maternal_100pct,2025新程序（河南延迟）+ 孕期免疫100%受种人群,13.62,34.16,31.6,74.53,62.2,83.98,64.29,49.58,S1_New2m_Delayed,63.95,44.47
+S1_Timely_Plus_Maternal_100pct,2025新程序（严格准时）+ 孕期免疫100%受种人群,13.62,26.92,27.26,57.08,47.04,65.16,69.19,61.38,S1_New2m_Timely,66.44,49.88

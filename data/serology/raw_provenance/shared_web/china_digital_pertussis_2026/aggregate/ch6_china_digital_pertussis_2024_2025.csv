@@ -1,0 +1,13 @@
+analysis_unit,stratum,numerator,denominator,estimate,unit,measure,period,notes
+platform_participants,all_cities,3356,67238,4.9,%,IS481 RT-PCR positivity,2024-05 to 2025-08,四城市数字平台症状就诊者
+platform_participants,Beijing,473,22793,2.1,%,IS481 RT-PCR positivity,2024-05 to 2025-08,城市分层
+platform_participants,Guangzhou_and_Shenzhen,295,11355,2.6,%,IS481 RT-PCR positivity,2024-05 to 2025-08,城市分层
+platform_participants,Shanghai,2588,33090,7.8,%,IS481 RT-PCR positivity,2024-05 to 2025-08,城市分层
+positive_cases,age_<1y,50,3356,1.5,%,share of positive cases,2024-05 to 2025-08,阳性病例年龄构成
+positive_cases,age_1_5y,653,3356,19.5,%,share of positive cases,2024-05 to 2025-08,阳性病例年龄构成
+positive_cases,age_6_17y,1759,3356,52.4,%,share of positive cases,2024-05 to 2025-08,阳性病例年龄构成
+positive_cases,age_18_59y,772,3356,23.0,%,share of positive cases,2024-05 to 2025-08,阳性病例年龄构成
+positive_cases,age_>=60y,122,3356,3.6,%,share of positive cases,2024-05 to 2025-08,阳性病例年龄构成
+high_load_sequencing,ptxP3,60,63,95.2,%,genotype frequency,2024-10 to 2024-11,高载量测序子集
+high_load_sequencing,23S_rRNA_wild_type_A2047,60,63,95.2,%,allele frequency,2024-10 to 2024-11,高载量测序子集；非耐药突变
+high_load_sequencing,23S_rRNA_A2047G,3,63,4.8,%,mutation frequency,2024-10 to 2024-11,高载量测序子集；不能外推全国MRBP率

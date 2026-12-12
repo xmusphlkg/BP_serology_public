@@ -1,0 +1,5 @@
+scenario,slope,intercept,source_threshold_40,source_threshold_100,mapped_no_event_source_zero,scenario_role
+nominal,1.0,0.0,40.0,100.0,0.0,S99_nominal_main_analysis
+reference_assignment_335_over_368,0.9103260869565217,0.0,43.940298507462686,109.85074626865672,0.0,reference_assignment_perturbation_not_assay_error_CI
+reference_assignment_335_over_315,1.0634920634920635,0.0,37.61194029850746,94.02985074626865,0.0,reference_assignment_perturbation_not_assay_error_CI
+historical_Serion_2008,0.3,28.4,38.66666666666667,238.66666666666666,28.4,historical_reference_serum_stress_not_2017_batch_calibration

@@ -1,0 +1,126 @@
+{
+  "n_fulltext_studies_dual_extracted": 74,
+  "author1_total_rows": 803,
+  "author2_total_rows": 658,
+  "consensus_total_rows": 803,
+  "study_level_who_eligibility_agreement_pct": 98.65,
+  "study_level_who_eligibility_cohens_kappa": 0.9695,
+  "modern_included_total": 76,
+  "modern_obtained_or_curated": 73,
+  "modern_obtained_pct": 96.05,
+  "modern_unobtained_count": 3,
+  "modern_unobtained_uids": [
+    "SERO-2835",
+    "SERO-2842",
+    "SERO-2475"
+  ],
+  "historical_pre2015_included_total": 125,
+  "historical_pre2015_unobtained_count": 91,
+  "panel_study_counts": {
+    "GLOBAL_AND_HK_TW_COMPARATOR_PANEL": 16,
+    "CN_WHO_SEROPROTECTION_OR_VAX_WANING_PANEL": 4,
+    "CN_MATERNAL_CORD_SEROLOGY_PANEL": 11,
+    "CN_LINKED_OVERLAPPING_SUBCOHORT": 5,
+    "CN_MIXED_OR_FHA_KIT_METAREGRESSION_PANEL": 18,
+    "CN_PRIMARY_WHO_NATURAL_EXPOSURE_CALIBRATION": 20
+  },
+  "newly_unlocked_who_primary_cohorts_count": 12,
+  "newly_unlocked_who_primary_cohorts": [
+    {
+      "study_uid": "PMID:35062745",
+      "year": "2022",
+      "province_city": "Beijing (Haidian District)",
+      "sampling_period": "2019",
+      "max_n_tested": 735,
+      "kit_manufacturer": "Institut Virion/Serion GmbH (Wurzburg, Germany)"
+    },
+    {
+      "study_uid": "PMID:40006747",
+      "year": "2025",
+      "province_city": "Guizhou, Qiandongnan (Rongjiang and Leishan Counties)",
+      "sampling_period": "2005-11",
+      "max_n_tested": 368,
+      "kit_manufacturer": "Euroimmun (Lubeck, Germany)"
+    },
+    {
+      "study_uid": "PMID:43059339",
+      "year": "2026",
+      "province_city": "Sichuan, Luzhou",
+      "sampling_period": "2024-06 to 2025-12",
+      "max_n_tested": 1247,
+      "kit_manufacturer": "Institut Virion/Serion GmbH (Germany, Cat. ESR1201G)"
+    },
+    {
+      "study_uid": "PMID:43122987",
+      "year": "2026",
+      "province_city": "Hunan (7 prefecture-level cities: Zhuzhou, Zhangjiajie, Changsha, Hengyang, Yongzhou, Loudi, Yueyang)",
+      "sampling_period": "2023-03",
+      "max_n_tested": 3059,
+      "kit_manufacturer": "Institut Virion/Serion GmbH (Germany; LOD 5 IU/mL)"
+    },
+    {
+      "study_uid": "SINOMED:2025294138",
+      "year": "2025",
+      "province_city": "Xinjiang (6 prefectures/cities: Urumqi, Turpan, Aksu, Kashgar, Hotan, Ili; 12 counties)",
+      "sampling_period": "2018",
+      "max_n_tested": 1265,
+      "kit_manufacturer": "Institut Virion/Serion GmbH (Germany) ELISA Classic Bordetella pertussis Toxin IgG"
+    },
+    {
+      "study_uid": "SINOMED:2025464368",
+      "year": "2025",
+      "province_city": "Xinjiang, Karamay (4 districts: Karamay, Dushanzi, Baijiantan, Wuerhe)",
+      "sampling_period": "2022-06 to 2023-10",
+      "max_n_tested": 3508,
+      "kit_manufacturer": "Virion/Serion Biotechnology (Shenzhen) Co., Ltd. (Institut Virion/Serion anti-PT IgG ELISA)"
+    },
+    {
+      "study_uid": "SINOMED:2025608271",
+      "year": "2025",
+      "province_city": "Hebei (7 cities/counties: Qinhuangdao, Tangshan, Baoding, Xingtai, Shijiazhuang, Chengde, Handan)",
+      "sampling_period": "2023",
+      "max_n_tested": 344,
+      "kit_manufacturer": "Institut Virion/Serion GmbH (Germany) Bordetella Pertussis Toxin IgG (Version V 8.13/02-1)"
+    },
+    {
+      "study_uid": "SINOMED:2026156862",
+      "year": "2025",
+      "province_city": "Guangdong, Guangzhou (Zengcheng District)",
+      "sampling_period": "2020-2022 (100 per year)",
+      "max_n_tested": 300,
+      "kit_manufacturer": "Institut Virion/Serion GmbH (Germany), tested at Guangzhou Municipal CDC"
+    },
+    {
+      "study_uid": "SINOMED:2026168738",
+      "year": "2025",
+      "province_city": "Shaanxi (10 prefecture-level cities, 30 counties)",
+      "sampling_period": "2017",
+      "max_n_tested": 1777,
+      "kit_manufacturer": "Institut Virion/Serion GmbH (Germany) Pertussis Toxin IgG ELISA"
+    },
+    {
+      "study_uid": "SINOMED:2026254968",
+      "year": "2026",
+      "province_city": "Guangdong, Shenzhen (Futian and Nanshan Districts)",
+      "sampling_period": "2023",
+      "max_n_tested": 2312,
+      "kit_manufacturer": "Institut Virion/Serion GmbH (Germany) Bordetella Pertussis Toxin IgG ELISA"
+    },
+    {
+      "study_uid": "SINOMED:2026314187",
+      "year": "2026",
+      "province_city": "Guangdong, Zhaoqing (4 counties/districts per year)",
+      "sampling_period": "2020-2023",
+      "max_n_tested": 483,
+      "kit_manufacturer": "Institut Virion/Serion GmbH (Germany) Pertussis Toxin IgG ELISA"
+    },
+    {
+      "study_uid": "SINOMED:2026427097",
+      "year": "2026",
+      "province_city": "Jilin (9 prefecture-level cities/autonomous prefecture)",
+      "sampling_period": "2024",
+      "max_n_tested": 2417,
+      "kit_manufacturer": "EUROIMMUN Medizinische Labordiagnostika AG (Germany)"
+    }
+  ]
+}

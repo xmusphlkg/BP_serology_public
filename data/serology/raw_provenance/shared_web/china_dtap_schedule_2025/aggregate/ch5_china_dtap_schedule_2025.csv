@@ -1,0 +1,11 @@
+source_id,program_id,program_label,dose_number,vaccine_product,recommended_age_months,recommended_age_label,policy_status,source_url,denominator_definition,uncertainty_note,notes
+S35,S0,调整前程序,1,DTaP,3,3月龄,implemented_before_2025,https://www.ndcpa.gov.cn/jbkzzx/c100013/common/content/content_1872097235698307072.html,not_applicable,not_an_estimand,政策输入；不代表实际接种日期
+S35,S0,调整前程序,2,DTaP,4,4月龄,implemented_before_2025,https://www.ndcpa.gov.cn/jbkzzx/c100013/common/content/content_1872097235698307072.html,not_applicable,not_an_estimand,政策输入；不代表实际接种日期
+S35,S0,调整前程序,3,DTaP,5,5月龄,implemented_before_2025,https://www.ndcpa.gov.cn/jbkzzx/c100013/common/content/content_1872097235698307072.html,not_applicable,not_an_estimand,政策输入；不代表实际接种日期
+S35,S0,调整前程序,4,DTaP,18,18月龄,implemented_before_2025,https://www.ndcpa.gov.cn/jbkzzx/c100013/common/content/content_1872097235698307072.html,not_applicable,not_an_estimand,政策输入；不代表实际接种日期
+S35,S0,调整前程序,5,DT,72,6周岁,implemented_before_2025,https://www.ndcpa.gov.cn/jbkzzx/c100013/common/content/content_1872097235698307072.html,not_applicable,not_an_estimand,白破疫苗剂次；政策输入；不代表实际接种日期
+S35,S1,调整后程序,1,DTaP,2,2月龄,implemented_from_2025,https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_1872098276166717440.html,not_applicable,not_an_estimand,政策输入；不代表实际接种日期
+S35,S1,调整后程序,2,DTaP,4,4月龄,implemented_from_2025,https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_1872098276166717440.html,not_applicable,not_an_estimand,政策输入；不代表实际接种日期
+S35,S1,调整后程序,3,DTaP,6,6月龄,implemented_from_2025,https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_1872098276166717440.html,not_applicable,not_an_estimand,政策输入；不代表实际接种日期
+S35,S1,调整后程序,4,DTaP,18,18月龄,implemented_from_2025,https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_1872098276166717440.html,not_applicable,not_an_estimand,政策输入；不代表实际接种日期
+S35,S1,调整后程序,5,DTaP,72,6周岁,implemented_from_2025,https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_1872098276166717440.html,not_applicable,not_an_estimand,政策输入；不代表实际接种日期

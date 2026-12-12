@@ -1,0 +1,6924 @@
+[
+  {
+    "DOI": "10.19914/j.CJVI.2026002",
+    "author": [
+      {
+        "literal": "李玲君"
+      },
+      {
+        "literal": "张倩"
+      },
+      {
+        "literal": "李明爽"
+      },
+      {
+        "literal": "吴丹"
+      },
+      {
+        "literal": "闫婷婷"
+      },
+      {
+        "literal": "郑徽"
+      }
+    ],
+    "container-title": "中国疫苗和免疫",
+    "id": "li2026infant_hospitalization",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "in Chinese",
+    "page": "7-12",
+    "title": "2024年7月–2025年6月中国部分地区2–11月龄百日咳病例住院及其影响因素分析",
+    "type": "article-journal",
+    "volume": "32"
+  },
+  {
+    "DOI": "10.1016/j.ijid.2026.108793",
+    "PMID": "42128158",
+    "author": [
+      {
+        "family": "Zhu",
+        "given": "Yao"
+      },
+      {
+        "family": "Zhou",
+        "given": "Yang"
+      },
+      {
+        "family": "Qi",
+        "given": "Xiaohua"
+      },
+      {
+        "family": "Chi",
+        "given": "Peihan"
+      },
+      {
+        "family": "Gao",
+        "given": "Kai"
+      },
+      {
+        "family": "He",
+        "given": "Hanqing"
+      }
+    ],
+    "container-title": "International Journal of Infectious Diseases",
+    "id": "zhu2026zhejiang_dose_cohort",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "108793",
+    "title": "Timeliness and dose-dependent protection of pertussis vaccination in children under 5 years: Evidence from a population-based cohort in zhejiang province, china",
+    "title-short": "Timeliness and dose-dependent protection of pertussis vaccination in children under 5 years",
+    "type": "article-journal",
+    "volume": "169"
+  },
+  {
+    "DOI": "10.3784/j.issn.1003-9961.2017.06.012",
+    "author": [
+      {
+        "family": "Yao",
+        "given": "Ning"
+      },
+      {
+        "family": "Wang",
+        "given": "Qing"
+      },
+      {
+        "family": "Zhou",
+        "given": "Chunbei"
+      }
+    ],
+    "container-title": "Disease Surveillance",
+    "id": "yao2017chongqing_serology",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "note": "Chinese article; Chinese title: 2015年重庆市健康人群百日咳抗体水平特征分析",
+    "page": "490-493",
+    "title": "Epidemiological analysis on antibody level to pertussis in healthy population in chongqing, 2015",
+    "type": "article-journal",
+    "volume": "32"
+  },
+  {
+    "DOI": "10.3760/cma.j.issn.0254-6450.2014.12.009",
+    "PMID": "25623453",
+    "author": [
+      {
+        "family": "Huang",
+        "given": "Haitao"
+      },
+      {
+        "family": "Liu",
+        "given": "Yong"
+      },
+      {
+        "family": "Gao",
+        "given": "Zhigang"
+      },
+      {
+        "family": "Liu",
+        "given": "Peng"
+      },
+      {
+        "family": "Li",
+        "given": "Yongcheng"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ying"
+      },
+      {
+        "family": "Cao",
+        "given": "Weihua"
+      }
+    ],
+    "container-title": "Chinese Journal of Epidemiology",
+    "id": "huang2014tianjinserology",
+    "issue": "12",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "note": "Chinese article; Chinese title: 天津市2010－2012年社区人群百日咳血清流行病学调查",
+    "page": "1354-1357",
+    "title": "A sero-epidemiological study on pertussis among the community-based populations in tianjin during 2010–2012",
+    "type": "article-journal",
+    "volume": "35"
+  },
+  {
+    "DOI": "10.1016/j.vaccine.2015.10.133",
+    "PMID": "26562317",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Ying"
+      },
+      {
+        "family": "Huang",
+        "given": "Haitao"
+      },
+      {
+        "family": "Gao",
+        "given": "Zhigang"
+      },
+      {
+        "family": "Liu",
+        "given": "Yong"
+      },
+      {
+        "family": "Liu",
+        "given": "Peng"
+      },
+      {
+        "family": "Ding",
+        "given": "Yaxing"
+      },
+      {
+        "family": "Wang",
+        "given": "Lijuan"
+      },
+      {
+        "family": "Chen",
+        "given": "Derong"
+      },
+      {
+        "family": "Wu",
+        "given": "Shuqing"
+      }
+    ],
+    "container-title": "Vaccine",
+    "id": "zhang2015tianjinserology",
+    "issue": "51",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "page": "7183-7187",
+    "title": "A sera-epidemiological study on pertussis immunity levels among community populations and an analysis of the underlying factors in tianjin china",
+    "type": "article-journal",
+    "volume": "33"
+  },
+  {
+    "DOI": "10.1371/journal.pcbi.1009098",
+    "URL": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009098",
+    "author": [
+      {
+        "family": "Prem",
+        "given": "Kiesha"
+      },
+      {
+        "dropping-particle": "van",
+        "family": "Zandvoort",
+        "given": "Kevin"
+      },
+      {
+        "family": "Klepac",
+        "given": "Petra"
+      },
+      {
+        "family": "Eggo",
+        "given": "Rosalind M."
+      },
+      {
+        "family": "Davies",
+        "given": "Nicholas G."
+      },
+      {
+        "family": "Cook",
+        "given": "Alex R."
+      },
+      {
+        "family": "Jit",
+        "given": "Mark"
+      }
+    ],
+    "container-title": "PLoS Computational Biology",
+    "id": "prem2021contactmatrices",
+    "issue": "7",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "e1009098",
+    "title": "Projecting contact matrices in 177 geographical regions: An update and comparison with empirical data for the COVID-19 era",
+    "title-short": "Projecting contact matrices in 177 geographical regions",
+    "type": "article-journal",
+    "volume": "17"
+  },
+  {
+    "URL": "https://population.un.org/wpp/",
+    "author": [
+      {
+        "literal": "United Nations, Department of Economic and Social Affairs, Population Division"
+      }
+    ],
+    "id": "un2024wpp",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "note": "Population by age and sex; CC BY 3.0 IGO",
+    "title": "World population prospects 2024, online edition",
+    "type": ""
+  },
+  {
+    "URL": "https://www.chinacdc.cn/jksj/jksj01/202410/t20241010_301346.html",
+    "author": [
+      {
+        "literal": "中国疾病预防控制中心"
+      }
+    ],
+    "id": "chinacdc2023annual_pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9
+        ]
+      ]
+    },
+    "note": "2023年度百日咳报告病例41124例、死亡5例；中国大陆不含港澳台",
+    "title": "2023年全国法定传染病疫情概况",
+    "type": ""
+  },
+  {
+    "URL": "https://id-info.jihs.go.jp/surveillance/idss/target-diseases/pertussis/2025/20260731pertussis.pdf",
+    "author": [
+      {
+        "literal": "国立健康危機管理研究機構"
+      }
+    ],
+    "id": "jihs2026pertussis2025overview",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7
+        ]
+      ]
+    },
+    "language": "ja-JP",
+    "note": "2026年1月8日時点；2025年第1—52周全年概览，非正式年报逐周表",
+    "title": "感染症発生動向調査により届出された百日咳の概要，2018～2025年",
+    "type": ""
+  },
+  {
+    "URL": "https://www.nhc.gov.cn/guihuaxxs/c100133/202512/f1c3a3c617484a27a1a26a468afbaeee/files/2024%E5%B9%B4%E6%88%91%E5%9B%BD%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E4%BA%8B%E4%B8%9A%E5%8F%91%E5%B1%95%E7%BB%9F%E8%AE%A1%E5%85%AC%E6%8A%A5-20251201161542231.pdf",
+    "author": [
+      {
+        "literal": "国家卫生健康委员会"
+      }
+    ],
+    "id": "nhc2024annual_pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12
+        ]
+      ]
+    },
+    "note": "表17列示2024年百日咳报告病例476690例、死亡30例",
+    "title": "2024年我国卫生健康事业发展统计公报",
+    "type": ""
+  },
+  {
+    "URL": "https://www.ndcpa.gov.cn/jbkzzx/c100016/second/content/content_2099411934094200832.html",
+    "author": [
+      {
+        "literal": "国家疾病预防控制局"
+      }
+    ],
+    "id": "ndcpa2025annual_pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9
+        ]
+      ]
+    },
+    "note": "2025年度百日咳报告病例33364例、死亡0例、报告发病率2.3725/10万；中国大陆不含港澳台",
+    "title": "2025年全国法定传染病疫情概况",
+    "type": ""
+  },
+  {
+    "DOI": "10.2900/831122",
+    "URL": "https://www.ecdc.europa.eu/en/publications-data/increase-pertussis-cases-eueea",
+    "author": [
+      {
+        "literal": "European Centre for Disease Prevention and Control"
+      }
+    ],
+    "id": "ecdc2024pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "publisher": "European Centre for Disease Prevention and Control",
+    "publisher-place": "Stockholm",
+    "title": "Increase of pertussis cases in the EU/EEA",
+    "type": "report"
+  },
+  {
+    "URL": "https://www.ecdc.europa.eu/en/publications-data/pertussis-annual-epidemiological-report-2024",
+    "author": [
+      {
+        "literal": "European Centre for Disease Prevention and Control"
+      }
+    ],
+    "id": "ecdc2026pertussisannual2024",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          20
+        ]
+      ]
+    },
+    "publisher": "European Centre for Disease Prevention and Control",
+    "publisher-place": "Stockholm",
+    "title": "Pertussis. In: ECDC. Annual epidemiological report for 2024",
+    "title-short": "Pertussis. In",
+    "type": "report"
+  },
+  {
+    "URL": "https://www.who.int/publications/i/item/WHO-WER9035",
+    "author": [
+      {
+        "literal": "World Health Organization"
+      }
+    ],
+    "container-title": "Weekly Epidemiological Record",
+    "id": "who2015pertussis",
+    "issue": "35",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "page": "433-458",
+    "title": "Pertussis vaccines: WHO position paper — august 2015",
+    "title-short": "Pertussis vaccines",
+    "type": "article-journal",
+    "volume": "90"
+  },
+  {
+    "DOI": "10.1038/s41579-024-01064-8",
+    "author": [
+      {
+        "family": "Domenech de Cellès",
+        "given": "Matthieu"
+      },
+      {
+        "family": "Rohani",
+        "given": "Pejman"
+      }
+    ],
+    "container-title": "Nature Reviews Microbiology",
+    "id": "domenech2024pertussis",
+    "issue": "11",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "722-735",
+    "title": "Pertussis vaccines, epidemiology and evolution",
+    "type": "article-journal",
+    "volume": "22"
+  },
+  {
+    "DOI": "10.1186/s12879-026-12521-5",
+    "author": [
+      {
+        "family": "Choi",
+        "given": "Yoon Hong"
+      },
+      {
+        "dropping-particle": "van",
+        "family": "Leeuwen",
+        "given": "Edwin"
+      },
+      {
+        "family": "Miller",
+        "given": "Elizabeth"
+      }
+    ],
+    "container-title": "BMC Infectious Diseases",
+    "id": "choi2026england",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "369",
+    "title": "Exploring the cause of the pertussis resurgence in england following the COVID-19 pandemic: A mathematical modelling study",
+    "title-short": "Exploring the cause of the pertussis resurgence in england following the COVID-19 pandemic",
+    "type": "article-journal",
+    "volume": "26"
+  },
+  {
+    "DOI": "10.1038/s44321-025-00199-2",
+    "PMCID": "PMC11982557",
+    "PMID": "39994481",
+    "author": [
+      {
+        "family": "Locht",
+        "given": "Camille"
+      }
+    ],
+    "container-title": "EMBO Molecular Medicine",
+    "id": "locht2025pertussis",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "594-598",
+    "title": "Pertussis before, during and after Covid-19",
+    "type": "article-journal",
+    "volume": "17"
+  },
+  {
+    "DOI": "10.1038/s41467-026-69885-0",
+    "PMCID": "PMC13035834",
+    "PMID": "41720794",
+    "author": [
+      {
+        "family": "Gaasbeek",
+        "given": "Channah M."
+      },
+      {
+        "family": "Vos",
+        "given": "Eric R. A."
+      },
+      {
+        "dropping-particle": "van",
+        "family": "Roon",
+        "given": "Annika M."
+      },
+      {
+        "dropping-particle": "van",
+        "family": "Meijeren",
+        "given": "Dimphey"
+      },
+      {
+        "family": "Smits",
+        "given": "Gaby"
+      },
+      {
+        "family": "Kuijer",
+        "given": "Marjan"
+      },
+      {
+        "family": "Koopmans",
+        "given": "Marion"
+      },
+      {
+        "dropping-particle": "de",
+        "family": "Melker",
+        "given": "Hester"
+      },
+      {
+        "dropping-particle": "van der",
+        "family": "Klis",
+        "given": "Fiona R. M."
+      },
+      {
+        "dropping-particle": "van",
+        "family": "Binnendijk",
+        "given": "Rob"
+      },
+      {
+        "dropping-particle": "den",
+        "family": "Hartog",
+        "given": "Gerco"
+      }
+    ],
+    "container-title": "Nature Communications",
+    "id": "gaasbeek2026antibody",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "2989",
+    "title": "Antibody waning and Bordetella pertussis resurgence after the COVID-19 pandemic in the netherlands",
+    "type": "article-journal",
+    "volume": "17"
+  },
+  {
+    "DOI": "10.1038/s41467-025-64716-0",
+    "author": [
+      {
+        "family": "Domenech de Cellès",
+        "given": "Matthieu"
+      },
+      {
+        "family": "Wong",
+        "given": "Anabelle"
+      },
+      {
+        "family": "Dalby",
+        "given": "Tine"
+      },
+      {
+        "family": "Rohani",
+        "given": "Pejman"
+      }
+    ],
+    "container-title": "Nature Communications",
+    "id": "domenech2025boosting",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "8883",
+    "title": "Natural immune boosting biases pertussis infection estimates in seroprevalence studies",
+    "type": "article-journal",
+    "volume": "16"
+  },
+  {
+    "URL": "https://www.who.int/publications/m/item/vaccine-preventable-diseases-surveillance-standards-pertussis",
+    "author": [
+      {
+        "literal": "World Health Organization"
+      }
+    ],
+    "id": "who2018pertussissurveillance",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "publisher": "World Health Organization",
+    "publisher-place": "Geneva",
+    "title": "Vaccine-preventable diseases surveillance standards: pertussis",
+    "title-short": "Vaccine-preventable diseases surveillance standards",
+    "type": "report"
+  },
+  {
+    "DOI": "10.1073/pnas.1314688110",
+    "author": [
+      {
+        "family": "Warfel",
+        "given": "Jason M."
+      },
+      {
+        "family": "Zimmerman",
+        "given": "Lihua I."
+      },
+      {
+        "family": "Merkel",
+        "given": "Tod J."
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "id": "warfel2014aptransmission",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "page": "787-792",
+    "title": "Acellular pertussis vaccines protect against disease but fail to prevent infection and transmission in a nonhuman primate model",
+    "type": "article-journal",
+    "volume": "111"
+  },
+  {
+    "DOI": "10.1073/pnas.1415573112",
+    "author": [
+      {
+        "family": "Riolo",
+        "given": "Maria A."
+      },
+      {
+        "family": "Rohani",
+        "given": "Pejman"
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences of the United States of America",
+    "id": "riolo2015booster",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "page": "E472-E477",
+    "title": "Combating pertussis resurgence: One booster vaccination schedule does not fit all",
+    "title-short": "Combating pertussis resurgence",
+    "type": "article-journal",
+    "volume": "112"
+  },
+  {
+    "DOI": "10.1126/scitranslmed.aaj1748",
+    "author": [
+      {
+        "family": "Domenech de Cellès",
+        "given": "Matthieu"
+      },
+      {
+        "family": "Magpantay",
+        "given": "Fabien G. M."
+      },
+      {
+        "family": "King",
+        "given": "Aaron A."
+      },
+      {
+        "family": "Rohani",
+        "given": "Pejman"
+      }
+    ],
+    "container-title": "Science Translational Medicine",
+    "id": "domenech2018resurgence",
+    "issue": "434",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "page": "eaaj1748",
+    "title": "The impact of past vaccination coverage and immunity on pertussis resurgence",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "DOI": "10.1038/s41467-021-23114-y",
+    "author": [
+      {
+        "family": "Berbers",
+        "given": "Guy"
+      },
+      {
+        "dropping-particle": "van",
+        "family": "Gageldonk",
+        "given": "Pieter"
+      },
+      {
+        "dropping-particle": "van de",
+        "family": "Kassteele",
+        "given": "Jan"
+      },
+      {
+        "family": "Wiedermann",
+        "given": "Ursula"
+      },
+      {
+        "family": "Desombere",
+        "given": "Isabelle"
+      },
+      {
+        "family": "Dalby",
+        "given": "Tine"
+      },
+      {
+        "family": "Toubiana",
+        "given": "Julie"
+      },
+      {
+        "family": "Tsiodras",
+        "given": "Sotirios"
+      },
+      {
+        "family": "Paluska Ferencz",
+        "given": "Ildikó"
+      },
+      {
+        "family": "Mullan",
+        "given": "Kathryn"
+      },
+      {
+        "family": "Griskevicius",
+        "given": "Algirdas"
+      },
+      {
+        "family": "Kolupajeva",
+        "given": "Tatjana"
+      },
+      {
+        "family": "Vestrheim",
+        "given": "Didrik Frimann"
+      },
+      {
+        "family": "Palminha",
+        "given": "Paula"
+      },
+      {
+        "family": "Popovici",
+        "given": "Odette"
+      },
+      {
+        "family": "Wehlin",
+        "given": "Lena"
+      },
+      {
+        "family": "Kastrin",
+        "given": "Tamara"
+      },
+      {
+        "family": "Maďarová",
+        "given": "Lucia"
+      },
+      {
+        "family": "Campbell",
+        "given": "Helen"
+      },
+      {
+        "family": "Ködmön",
+        "given": "Csaba"
+      },
+      {
+        "family": "Bacci",
+        "given": "Sabrina"
+      },
+      {
+        "family": "Barkoff",
+        "given": "Alex-Mikael"
+      },
+      {
+        "family": "He",
+        "given": "Qiushui"
+      },
+      {
+        "literal": "Serosurveillance Study Team"
+      }
+    ],
+    "container-title": "Nature Communications",
+    "id": "berbers2021adultsero",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "2871",
+    "title": "Circulation of pertussis and poor protection against diphtheria among middle-aged adults in 18 european countries",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.1016/j.lanwpc.2025.101628",
+    "PMCID": "PMC12272891",
+    "PMID": "40688167",
+    "URL": "https://doi.org/10.1016/j.lanwpc.2025.101628",
+    "author": [
+      {
+        "family": "Cai",
+        "given": "Jiehao"
+      },
+      {
+        "family": "Liu",
+        "given": "Qiyi"
+      },
+      {
+        "family": "Chen",
+        "given": "Biquan"
+      },
+      {
+        "family": "Jiang",
+        "given": "Yue"
+      },
+      {
+        "family": "Zeng",
+        "given": "Xiaoyan"
+      },
+      {
+        "family": "Huang",
+        "given": "Jiebin"
+      },
+      {
+        "family": "Lin",
+        "given": "Daojiong"
+      },
+      {
+        "family": "Li",
+        "given": "Huanyou"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jinqiang"
+      },
+      {
+        "family": "Zhuo",
+        "given": "Zhiqiang"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yanping"
+      },
+      {
+        "family": "Lv",
+        "given": "Panpan"
+      },
+      {
+        "family": "Wang",
+        "given": "Qiang"
+      },
+      {
+        "family": "Zhang",
+        "given": "Wenhong"
+      },
+      {
+        "family": "Chen",
+        "given": "Mingliang"
+      },
+      {
+        "family": "Zeng",
+        "given": "Mei"
+      }
+    ],
+    "container-title": "The Lancet Regional Health – Western Pacific",
+    "id": "cai2025chinaoutbreak",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "101628",
+    "title": "Waning immunity, prevailing non-vaccine type ptxP3 and macrolide-resistant strains in the 2024 pertussis outbreak in china: A multicentre cross-sectional descriptive study",
+    "title-short": "Waning immunity, prevailing non-vaccine type ptxP3 and macrolide-resistant strains in the 2024 pertussis outbreak in china",
+    "type": "article-journal",
+    "volume": "60"
+  },
+  {
+    "DOI": "10.1038/s41591-026-04660-8",
+    "URL": "https://www.nature.com/articles/s41591-026-04660-8",
+    "author": [
+      {
+        "literal": "GBD 2023 Pertussis Collaborators"
+      },
+      {
+        "family": "Mosser",
+        "given": "Jonathan F."
+      },
+      {
+        "family": "Liu",
+        "given": "Jue"
+      }
+    ],
+    "container-title": "Nature Medicine",
+    "id": "mosser2026gbdpertussis",
+    "issue": "11",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "4021-4035",
+    "title": "Global, regional and national burden of pertussis in 1990–2023: A global burden of disease study",
+    "title-short": "Global, regional and national burden of pertussis in 1990–2023",
+    "type": "article-journal",
+    "volume": "32"
+  },
+  {
+    "DOI": "10.1016/j.vaccine.2019.10.104",
+    "author": [
+      {
+        "family": "Perrett",
+        "given": "KP"
+      },
+      {
+        "family": "Halperin",
+        "given": "SA"
+      },
+      {
+        "family": "Nolan",
+        "given": "T"
+      },
+      {
+        "family": "Carmona Martínez",
+        "given": "A"
+      },
+      {
+        "family": "Martinón-Torres",
+        "given": "F"
+      },
+      {
+        "family": "García-Sicilia",
+        "given": "J"
+      },
+      {
+        "family": "Virta",
+        "given": "M"
+      },
+      {
+        "family": "Vanderkooi",
+        "given": "OG"
+      },
+      {
+        "family": "Zuccotti",
+        "given": "GV"
+      },
+      {
+        "family": "Manzoni",
+        "given": "P"
+      },
+      {
+        "family": "Kostanyan",
+        "given": "L"
+      },
+      {
+        "family": "Meyer",
+        "given": "N"
+      },
+      {
+        "family": "Ceregido",
+        "given": "MA"
+      },
+      {
+        "family": "Cheuvart",
+        "given": "B"
+      },
+      {
+        "family": "Kuriyakose",
+        "given": "SO"
+      },
+      {
+        "family": "Stranak",
+        "given": "Z"
+      },
+      {
+        "family": "Merino Arribas",
+        "given": "JM"
+      },
+      {
+        "family": "Cilleruelo Ortega",
+        "given": "MJ"
+      },
+      {
+        "family": "Miranda-Valdivieso",
+        "given": "M"
+      },
+      {
+        "family": "Arias Novas",
+        "given": "B"
+      },
+      {
+        "family": "Ramos Amador",
+        "given": "JT"
+      },
+      {
+        "family": "Omeñaca",
+        "given": "F"
+      },
+      {
+        "family": "Baca",
+        "given": "M"
+      },
+      {
+        "family": "Marchisio",
+        "given": "PG"
+      },
+      {
+        "family": "Mesaros",
+        "given": "N"
+      }
+    ],
+    "container-title": "Vaccine",
+    "id": "perrett2020seroresponse",
+    "issue": "8",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "note": "PMID 31776027",
+    "page": "2105-2114",
+    "title": "Impact of tetanus-diphtheria-acellular pertussis immunization during pregnancy on subsequent infant immunization seroresponses: Follow-up from a large randomized placebo-controlled trial",
+    "title-short": "Impact of tetanus-diphtheria-acellular pertussis immunization during pregnancy on subsequent infant immunization seroresponses",
+    "type": "article-journal",
+    "volume": "38"
+  },
+  {
+    "DOI": "10.1001/jamapediatrics.2019.0711",
+    "author": [
+      {
+        "family": "Domenech de Cellès",
+        "given": "M"
+      },
+      {
+        "family": "Rohani",
+        "given": "P"
+      },
+      {
+        "family": "King",
+        "given": "AA"
+      }
+    ],
+    "container-title": "JAMA Pediatrics",
+    "id": "domenech2019duration",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "note": "PMID 31009031",
+    "page": "588-594",
+    "title": "Duration of immunity and effectiveness of diphtheria-tetanus-acellular pertussis vaccines in children",
+    "type": "article-journal",
+    "volume": "173"
+  },
+  {
+    "DOI": "10.1542/peds.2005-1759",
+    "author": [
+      {
+        "family": "Pichichero",
+        "given": "ME"
+      },
+      {
+        "family": "Blatter",
+        "given": "MM"
+      },
+      {
+        "family": "Kennedy",
+        "given": "WA"
+      },
+      {
+        "family": "Hedrick",
+        "given": "J"
+      },
+      {
+        "family": "Descamps",
+        "given": "D"
+      },
+      {
+        "family": "Friedland",
+        "given": "LR"
+      }
+    ],
+    "container-title": "Pediatrics",
+    "id": "pichichero2006booster",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "note": "PMID 16585302",
+    "page": "1084-93",
+    "title": "Acellular pertussis vaccine booster combined with diphtheria and tetanus toxoids for adolescents",
+    "type": "article-journal",
+    "volume": "117"
+  },
+  {
+    "DOI": "10.1186/s12916-016-0665-8",
+    "author": [
+      {
+        "family": "Choi",
+        "given": "Yoon Hong"
+      },
+      {
+        "family": "Campbell",
+        "given": "Helen"
+      },
+      {
+        "family": "Amirthalingam",
+        "given": "Gayatri"
+      },
+      {
+        "dropping-particle": "van",
+        "family": "Hoek",
+        "given": "Albert Jan"
+      },
+      {
+        "family": "Miller",
+        "given": "Elizabeth"
+      }
+    ],
+    "container-title": "BMC Medicine",
+    "id": "choi2016resurgence",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "page": "121",
+    "title": "Investigating the pertussis resurgence in england and wales, and options for future control",
+    "type": "article-journal",
+    "volume": "14"
+  },
+  {
+    "DOI": "10.1016/S0140-6736(99)04482-7",
+    "author": [
+      {
+        "family": "Rohani",
+        "given": "Pejman"
+      },
+      {
+        "family": "Earn",
+        "given": "David JD"
+      },
+      {
+        "family": "Grenfell",
+        "given": "Bryan T"
+      }
+    ],
+    "container-title": "The Lancet",
+    "id": "rohani2000immunisation",
+    "issue": "9200",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "page": "285-286",
+    "title": "Impact of immunisation on pertussis transmission in england and wales",
+    "type": "article-journal",
+    "volume": "355"
+  },
+  {
+    "DOI": "10.1016/S1473-3099(11)70007-X",
+    "author": [
+      {
+        "family": "Zepp",
+        "given": "Fred"
+      },
+      {
+        "family": "Heininger",
+        "given": "Ulrich"
+      },
+      {
+        "family": "Mertsola",
+        "given": "Jussi"
+      },
+      {
+        "family": "Bernatowska",
+        "given": "Ewa"
+      },
+      {
+        "family": "Guiso",
+        "given": "Nicole"
+      },
+      {
+        "family": "Roord",
+        "given": "John"
+      },
+      {
+        "family": "Tozzi",
+        "given": "Alberto E."
+      },
+      {
+        "family": "Van Damme",
+        "given": "Pierre"
+      }
+    ],
+    "container-title": "The Lancet Infectious Diseases",
+    "id": "zepp2011booster",
+    "issue": "7",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "page": "557-570",
+    "title": "Rationale for pertussis booster vaccination throughout life in europe",
+    "type": "article-journal",
+    "volume": "11"
+  },
+  {
+    "DOI": "10.1371/journal.pone.0035874",
+    "author": [
+      {
+        "family": "Campbell",
+        "given": "Patricia"
+      },
+      {
+        "family": "McIntyre",
+        "given": "Peter"
+      },
+      {
+        "family": "Quinn",
+        "given": "Helen"
+      },
+      {
+        "family": "Hueston",
+        "given": "Linda"
+      },
+      {
+        "family": "Gilbert",
+        "given": "Gwendolyn L."
+      },
+      {
+        "family": "McVernon",
+        "given": "Jodie"
+      }
+    ],
+    "container-title": "PLoS ONE",
+    "id": "campbell2012seroaus",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "page": "e35874",
+    "title": "Increased population prevalence of low pertussis toxin antibody levels in young children preceding a record pertussis epidemic in australia",
+    "type": "article-journal",
+    "volume": "7"
+  },
+  {
+    "DOI": "10.1097/INF.0b013e31820eaf88",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Chuan-Qing"
+      },
+      {
+        "family": "Zhu",
+        "given": "Qi-Rong"
+      }
+    ],
+    "container-title": "Pediatric Infectious Disease Journal",
+    "id": "wang2011serochina",
+    "issue": "7",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "page": "593-596",
+    "title": "Seroprevalence of bordetella pertussis antibody in children and adolescents in china",
+    "type": "article-journal",
+    "volume": "30"
+  },
+  {
+    "DOI": "10.1371/journal.pone.0155965",
+    "PMCID": "PMC4880341",
+    "PMID": "27223467",
+    "URL": "https://doi.org/10.1371/journal.pone.0155965",
+    "author": [
+      {
+        "family": "He",
+        "given": "Hanqing"
+      },
+      {
+        "family": "Yao",
+        "given": "Pingping"
+      },
+      {
+        "family": "Zhou",
+        "given": "Yang"
+      },
+      {
+        "family": "Deng",
+        "given": "Xuan"
+      },
+      {
+        "family": "Pan",
+        "given": "Jinren"
+      }
+    ],
+    "container-title": "PLOS ONE",
+    "id": "he2016serozhejiang",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "note": "Open full text; Table 1 reports age-stratified anti-PT IgG >=80 FDA-U/mL counts",
+    "page": "e0155965",
+    "title": "Is pertussis infection neglected in china? Evidence from a seroepidemiology survey in zhejiang, an eastern province of china",
+    "type": "article-journal",
+    "volume": "11"
+  },
+  {
+    "DOI": "10.1016/j.puhe.2017.12.009",
+    "author": [
+      {
+        "family": "Yao",
+        "given": "N."
+      },
+      {
+        "family": "Zeng",
+        "given": "Q."
+      },
+      {
+        "family": "Wang",
+        "given": "Q."
+      }
+    ],
+    "container-title": "Public Health",
+    "id": "yao2018serochongqing",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "page": "60-66",
+    "title": "Seroepidemiology of diphtheria and pertussis in chongqing, china: Serology-based evidence of bordetella pertussis infection",
+    "title-short": "Seroepidemiology of diphtheria and pertussis in chongqing, china",
+    "type": "article-journal",
+    "volume": "156"
+  },
+  {
+    "DOI": "10.1016/j.vaccine.2018.11.007",
+    "author": [
+      {
+        "family": "Kurova",
+        "given": "Natalia"
+      },
+      {
+        "family": "Timofeeva",
+        "given": "Elena V."
+      },
+      {
+        "family": "Guiso",
+        "given": "Nicole"
+      },
+      {
+        "family": "Macina",
+        "given": "Denis"
+      }
+    ],
+    "container-title": "Vaccine",
+    "id": "kurova2018serorussia",
+    "issue": "52",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "page": "7936-7942",
+    "title": "A cross-sectional study of bordetella pertussis seroprevalence and estimated duration of vaccine protection against pertussis in st. Petersburg, russia",
+    "type": "article-journal",
+    "volume": "36"
+  },
+  {
+    "DOI": "10.1371/journal.pone.0219255",
+    "author": [
+      {
+        "family": "Fumimoto",
+        "given": "Rei"
+      },
+      {
+        "family": "Otsuka",
+        "given": "Nao"
+      },
+      {
+        "family": "Kamiya",
+        "given": "Hajime"
+      },
+      {
+        "family": "Sunagawa",
+        "given": "Tomimasa"
+      },
+      {
+        "family": "Tanaka-Taya",
+        "given": "Keiko"
+      },
+      {
+        "family": "Kamachi",
+        "given": "Kazunari"
+      },
+      {
+        "family": "Shibayama",
+        "given": "Keigo"
+      }
+    ],
+    "container-title": "PLOS ONE",
+    "id": "fumimoto2019serojapan",
+    "issue": "7",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "page": "e0219255",
+    "title": "Seroprevalence of IgA and IgM antibodies to bordetella pertussis in healthy japanese donors: Assessment for the serological diagnosis of pertussis",
+    "title-short": "Seroprevalence of IgA and IgM antibodies to bordetella pertussis in healthy japanese donors",
+    "type": "article-journal",
+    "volume": "14"
+  },
+  {
+    "DOI": "10.1007/s40121-021-00440-8",
+    "author": [
+      {
+        "family": "Macina",
+        "given": "Denis"
+      },
+      {
+        "family": "Evans",
+        "given": "Keith E."
+      }
+    ],
+    "container-title": "Infectious Diseases and Therapy",
+    "id": "macina2021middleeast",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "719-738",
+    "title": "Bordetella pertussis in school-age children, adolescents, and adults: A systematic review of epidemiology, burden, and mortality in the middle east",
+    "title-short": "Bordetella pertussis in school-age children, adolescents, and adults",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "DOI": "10.1007/s40121-021-00442-6",
+    "author": [
+      {
+        "family": "Macina",
+        "given": "Denis"
+      },
+      {
+        "family": "Evans",
+        "given": "Keith E."
+      }
+    ],
+    "container-title": "Infectious Diseases and Therapy",
+    "id": "macina2021africa",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "1097-1113",
+    "title": "Bordetella pertussis in school-age children, adolescents, and adults: A systematic review of epidemiology, burden, and mortality in africa",
+    "title-short": "Bordetella pertussis in school-age children, adolescents, and adults",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "DOI": "10.1007/s40121-021-00439-1",
+    "PMID": "33928533",
+    "author": [
+      {
+        "family": "Macina",
+        "given": "Denis"
+      },
+      {
+        "family": "Evans",
+        "given": "Keith E."
+      }
+    ],
+    "container-title": "Infectious Diseases and Therapy",
+    "id": "macina2021asia",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "1115-1140",
+    "title": "Bordetella pertussis in school-age children, adolescents, and adults: A systematic review of epidemiology, burden, and mortality in asia",
+    "title-short": "Bordetella pertussis in school-age children, adolescents, and adults",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "DOI": "10.1016/j.jinf.2005.10.020",
+    "author": [
+      {
+        "dropping-particle": "de",
+        "family": "Melker",
+        "given": "Hester E."
+      },
+      {
+        "family": "Versteegh",
+        "given": "Florens G. A."
+      },
+      {
+        "family": "Schellekens",
+        "given": "Joop F. P."
+      },
+      {
+        "family": "Teunis",
+        "given": "Peter F. M."
+      },
+      {
+        "family": "Kretzschmar",
+        "given": "Mirjam"
+      }
+    ],
+    "container-title": "Journal of Infection",
+    "id": "demelker2006incidence",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "page": "106-113",
+    "title": "The incidence of bordetella pertussis infections estimated in the population from a combination of serological surveys",
+    "type": "article-journal",
+    "volume": "53"
+  },
+  {
+    "DOI": "10.1186/s12879-025-10536-y",
+    "author": [
+      {
+        "family": "Luo",
+        "given": "Feng"
+      },
+      {
+        "family": "Zheng",
+        "given": "Shuhan"
+      },
+      {
+        "family": "Zhou",
+        "given": "Yang"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yao"
+      },
+      {
+        "family": "Su",
+        "given": "Ying"
+      },
+      {
+        "family": "Dai",
+        "given": "Rongrong"
+      },
+      {
+        "family": "Hua",
+        "given": "Chunzhen"
+      },
+      {
+        "family": "Zhang",
+        "given": "Hangjie"
+      },
+      {
+        "family": "He",
+        "given": "Hanqing"
+      }
+    ],
+    "container-title": "BMC Infectious Diseases",
+    "id": "luo2025siblings",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "198",
+    "title": "Sources and clinical characteristics of infant pertussis in china: Increasing contribution of siblings",
+    "title-short": "Sources and clinical characteristics of infant pertussis in china",
+    "type": "article-journal",
+    "volume": "25"
+  },
+  {
+    "DOI": "10.1186/s12879-025-10590-6",
+    "author": [
+      {
+        "family": "Noel",
+        "given": "Gaelle"
+      },
+      {
+        "family": "Harimanana",
+        "given": "Aina"
+      },
+      {
+        "family": "Borand",
+        "given": "Laurence"
+      },
+      {
+        "family": "Campana",
+        "given": "Florence"
+      },
+      {
+        "family": "Leng",
+        "given": "Chanthy"
+      },
+      {
+        "family": "Botr",
+        "given": "Chhunly"
+      },
+      {
+        "family": "Rafetrarivony",
+        "given": "Lala"
+      },
+      {
+        "family": "Rajabizadeh",
+        "given": "Mahdi"
+      },
+      {
+        "family": "Kerleguer",
+        "given": "Alexandra"
+      },
+      {
+        "family": "Dim",
+        "given": "Bunnet"
+      },
+      {
+        "family": "Randriamoramanana",
+        "given": "Anny M."
+      },
+      {
+        "family": "Ait-Ahmed",
+        "given": "Mohand"
+      },
+      {
+        "family": "Guiso",
+        "given": "Nicole"
+      },
+      {
+        "family": "Collard",
+        "given": "Jean-Marc"
+      },
+      {
+        "family": "Taieb",
+        "given": "Fabien"
+      },
+      {
+        "literal": "PERILIC working group"
+      }
+    ],
+    "container-title": "BMC Infectious Diseases",
+    "id": "noel2025contacts",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "287",
+    "title": "High circulation of pertussis in infants and close contacts in antananarivo, the capital of madagascar in africa, and cambodia in asia",
+    "type": "article-journal",
+    "volume": "25"
+  },
+  {
+    "DOI": "10.1097/INF.0000000000004302",
+    "author": [
+      {
+        "family": "Arakkal",
+        "given": "Alan T."
+      },
+      {
+        "family": "Cavanaugh",
+        "given": "Joseph E."
+      },
+      {
+        "family": "Polgreen",
+        "given": "Philip M."
+      },
+      {
+        "family": "Miller",
+        "given": "Aaron C."
+      }
+    ],
+    "container-title": "Pediatric Infectious Disease Journal",
+    "id": "arakkal2024household",
+    "issue": "7",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "614-619",
+    "title": "The increase in household transmission of pertussis associated with diagnostic delays",
+    "type": "article-journal",
+    "volume": "43"
+  },
+  {
+    "DOI": "10.3201/eid3001.230261",
+    "author": [
+      {
+        "family": "Pearce",
+        "given": "Rodney"
+      },
+      {
+        "family": "Chen",
+        "given": "Jing"
+      },
+      {
+        "family": "Chin",
+        "given": "Ken L."
+      },
+      {
+        "family": "Guignard",
+        "given": "Adrienne"
+      },
+      {
+        "family": "Latorre",
+        "given": "Leah-Anne"
+      },
+      {
+        "family": "MacIntyre",
+        "given": "C. Raina"
+      },
+      {
+        "family": "Schoeninger",
+        "given": "Brittany"
+      },
+      {
+        "family": "Shantakumar",
+        "given": "Sumitra"
+      }
+    ],
+    "container-title": "Emerging Infectious Diseases",
+    "id": "pearce2024older",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "105-115",
+    "title": "Population-based study of pertussis incidence and risk factors among persons >50 years of age, australia",
+    "type": "article-journal",
+    "volume": "30"
+  },
+  {
+    "DOI": "10.1097/INF.0000000000001378",
+    "author": [
+      {
+        "family": "Kara",
+        "given": "Edna O."
+      },
+      {
+        "family": "Campbell",
+        "given": "Helen"
+      },
+      {
+        "family": "Ribeiro",
+        "given": "Sonia"
+      },
+      {
+        "family": "Fry",
+        "given": "Norman K."
+      },
+      {
+        "family": "Litt",
+        "given": "David"
+      },
+      {
+        "family": "Eletu",
+        "given": "Seyi"
+      },
+      {
+        "family": "Amirthalingam",
+        "given": "Gayatri"
+      }
+    ],
+    "container-title": "Pediatric Infectious Disease Journal",
+    "id": "kara2017household",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "page": "140-145",
+    "title": "Survey of household contacts of infants with laboratory-confirmed pertussis infection during a national pertussis outbreak in england and wales",
+    "type": "article-journal",
+    "volume": "36"
+  },
+  {
+    "DOI": "10.1093/cid/ciz531",
+    "author": [
+      {
+        "family": "Craig",
+        "given": "Rodger"
+      },
+      {
+        "family": "Kunkel",
+        "given": "Elizabeth"
+      },
+      {
+        "family": "Crowcroft",
+        "given": "Natasha S"
+      },
+      {
+        "family": "Fitzpatrick",
+        "given": "Meagan C"
+      },
+      {
+        "dropping-particle": "de",
+        "family": "Melker",
+        "given": "Hester"
+      },
+      {
+        "family": "Althouse",
+        "given": "Benjamin M"
+      },
+      {
+        "family": "Merkel",
+        "given": "Tod"
+      },
+      {
+        "family": "Scarpino",
+        "given": "Samuel V"
+      },
+      {
+        "family": "Koelle",
+        "given": "Katia"
+      },
+      {
+        "family": "Friedman",
+        "given": "Lindsay"
+      },
+      {
+        "family": "Arnold",
+        "given": "Callum"
+      },
+      {
+        "family": "Bolotin",
+        "given": "Shelly"
+      }
+    ],
+    "container-title": "Clinical Infectious Diseases",
+    "id": "craig2020asymptomatic",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "page": "152-161",
+    "title": "Asymptomatic infection and transmission of pertussis in households: A systematic review",
+    "title-short": "Asymptomatic infection and transmission of pertussis in households",
+    "type": "article-journal",
+    "volume": "70"
+  },
+  {
+    "DOI": "10.1038/s41598-026-47780-4",
+    "PMCID": "PMC13254374",
+    "PMID": "42000803",
+    "author": [
+      {
+        "family": "Ai",
+        "given": "Xin"
+      },
+      {
+        "family": "Mori",
+        "given": "Hirotake"
+      },
+      {
+        "family": "Krokva",
+        "given": "Daria"
+      },
+      {
+        "family": "Remez",
+        "given": "Dmytro"
+      },
+      {
+        "family": "Hadano",
+        "given": "Yoshiro"
+      },
+      {
+        "family": "Maude",
+        "given": "Rapeephan R."
+      },
+      {
+        "family": "Blackley",
+        "given": "Marisa"
+      },
+      {
+        "family": "Deshpande",
+        "given": "Gautam A."
+      },
+      {
+        "family": "Naito",
+        "given": "Toshio"
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "id": "ai2026pertussisresurgence",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "18047",
+    "title": "Pertussis resurgence after the COVID-19 pandemic in four western pacific countries and the USA, highlighting the 2025 outbreak in japan",
+    "type": "article-journal",
+    "volume": "16"
+  },
+  {
+    "DOI": "10.1128/cmr.18.2.326-382.2005",
+    "PMID": "15831828",
+    "author": [
+      {
+        "family": "Mattoo",
+        "given": "Seema"
+      },
+      {
+        "family": "Cherry",
+        "given": "James D."
+      }
+    ],
+    "container-title": "Clinical Microbiology Reviews",
+    "id": "cmrpertussis2005",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "page": "326-382",
+    "title": "Molecular pathogenesis, epidemiology, and clinical manifestations of respiratory infections due to bordetella pertussis and other bordetella subspecies",
+    "type": "article-journal",
+    "volume": "18"
+  },
+  {
+    "DOI": "10.1016/j.jinf.2024.106222",
+    "PMID": "39002934",
+    "author": [
+      {
+        "family": "Hu",
+        "given": "Yahong"
+      },
+      {
+        "family": "Shi",
+        "given": "Wei"
+      },
+      {
+        "family": "Meng",
+        "given": "Qinghong"
+      },
+      {
+        "family": "Yuan",
+        "given": "Lin"
+      },
+      {
+        "family": "Gao",
+        "given": "Wei"
+      },
+      {
+        "family": "Wang",
+        "given": "Lei"
+      },
+      {
+        "family": "Yao",
+        "given": "Kaihu"
+      }
+    ],
+    "container-title": "Journal of Infection",
+    "id": "hu2024bordetella",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "106222",
+    "title": "Detection of bordetella spp. In children with pertussis-like illness from 2018 to 2024 in china",
+    "type": "article-journal",
+    "volume": "89"
+  },
+  {
+    "DOI": "10.1016/j.jinf.2016.04.004",
+    "PMID": "27063282",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Zhiyun"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jing"
+      },
+      {
+        "family": "Cao",
+        "given": "Lina"
+      },
+      {
+        "family": "Zhang",
+        "given": "Nan"
+      },
+      {
+        "family": "Zhu",
+        "given": "Junping"
+      },
+      {
+        "family": "Ping",
+        "given": "Guoling"
+      },
+      {
+        "family": "Zhao",
+        "given": "Jianhong"
+      },
+      {
+        "family": "Li",
+        "given": "Shuming"
+      },
+      {
+        "family": "He",
+        "given": "Qiushui"
+      }
+    ],
+    "container-title": "The Journal of Infection",
+    "id": "chen2016adultchina",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "page": "38-44",
+    "title": "Seroprevalence of pertussis among adults in china where whole cell vaccines have been used for 50 years",
+    "type": "article-journal",
+    "volume": "73"
+  },
+  {
+    "DOI": "10.1016/j.jinf.2019.04.011",
+    "PMID": "31009653",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Yuxiao"
+      },
+      {
+        "family": "Chen",
+        "given": "Zhiyun"
+      },
+      {
+        "family": "Zhao",
+        "given": "Jianhong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Nan"
+      },
+      {
+        "family": "Chen",
+        "given": "Ning"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jing"
+      },
+      {
+        "family": "Li",
+        "given": "Shuming"
+      },
+      {
+        "family": "He",
+        "given": "Qiushui"
+      }
+    ],
+    "container-title": "The Journal of Infection",
+    "id": "zhang2019childbearing",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "page": "1-6",
+    "title": "Increased susceptibility to pertussis in adults at childbearing age as determined by comparative seroprevalence study, china 2010–2016",
+    "type": "article-journal",
+    "volume": "79"
+  },
+  {
+    "DOI": "10.3389/fpubh.2022.1054617",
+    "PMID": "36530663",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Qiang"
+      },
+      {
+        "family": "Wang",
+        "given": "Wen"
+      },
+      {
+        "family": "Shi",
+        "given": "Xiuyun"
+      },
+      {
+        "family": "Xu",
+        "given": "Yan"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yanhong"
+      },
+      {
+        "family": "Wu",
+        "given": "Yun"
+      },
+      {
+        "family": "Wang",
+        "given": "Zhiguo"
+      },
+      {
+        "family": "Sun",
+        "given": "Hui"
+      },
+      {
+        "family": "Sun",
+        "given": "Xiang"
+      }
+    ],
+    "container-title": "Frontiers in Public Health",
+    "id": "chen2022jiangsu",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "page": "1054617",
+    "title": "Seroepidemiology of pertussis in the east of china: Estimates of incidence of infection in adolescents and adults pre- and post-COVID-19",
+    "title-short": "Seroepidemiology of pertussis in the east of china",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "DOI": "10.1080/21645515.2024.2331438",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10962620/",
+    "author": [
+      {
+        "family": "Sun",
+        "given": "Xiang"
+      },
+      {
+        "family": "Zhang",
+        "given": "Tingting"
+      },
+      {
+        "family": "Sun",
+        "given": "Jinning"
+      },
+      {
+        "family": "Zhou",
+        "given": "Juan"
+      },
+      {
+        "family": "Chen",
+        "given": "Qiang"
+      },
+      {
+        "family": "Jia",
+        "given": "Chengmei"
+      },
+      {
+        "family": "Xu",
+        "given": "Yan"
+      },
+      {
+        "family": "Wu",
+        "given": "Yun"
+      },
+      {
+        "family": "Wang",
+        "given": "Zhiguo"
+      },
+      {
+        "family": "Wang",
+        "given": "Wen"
+      }
+    ],
+    "container-title": "Human Vaccines & Immunotherapeutics",
+    "id": "sun2024jiangsu_serology_covid",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "note": "Open access; age-stratified anti-PT IgG >=80 IU/mL aggregate from Table 1",
+    "page": "2331438",
+    "title": "The seroepidemiology of immunoglobulin g antibodies against pertussis toxin and filamentous hemagglutinin in the east of china during the COVID-19 pandemic",
+    "type": "article-journal",
+    "volume": "20"
+  },
+  {
+    "DOI": "10.3390/vaccines10010084",
+    "PMID": "35062745",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Zhiyun"
+      },
+      {
+        "family": "Pang",
+        "given": "Jie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Nan"
+      },
+      {
+        "family": "Chen",
+        "given": "Ning"
+      },
+      {
+        "family": "Ding",
+        "given": "Yiwei"
+      },
+      {
+        "family": "He",
+        "given": "Qiushui"
+      }
+    ],
+    "container-title": "Vaccines",
+    "id": "chen2022beijing",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "page": "84",
+    "title": "Seroprevalence study of pertussis in adults at childbearing age and young infants reveals the necessity of booster immunizations in adults in china",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "DOI": "10.1136/bmjopen-2021-053316",
+    "PMID": "35273046",
+    "author": [
+      {
+        "family": "Yu",
+        "given": "Jianxing"
+      },
+      {
+        "family": "He",
+        "given": "Hanqing"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yanyang"
+      },
+      {
+        "family": "Gao",
+        "given": "Yuan"
+      },
+      {
+        "family": "Chen",
+        "given": "Chuanwei"
+      },
+      {
+        "family": "Xu",
+        "given": "Juan"
+      },
+      {
+        "family": "Xu",
+        "given": "Li"
+      },
+      {
+        "family": "Zhang",
+        "given": "Xiaoxiao"
+      },
+      {
+        "family": "Zhou",
+        "given": "Qianqian"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yao"
+      },
+      {
+        "family": "Tang",
+        "given": "Xuewen"
+      },
+      {
+        "family": "Guo",
+        "given": "Yonghao"
+      },
+      {
+        "family": "Chen",
+        "given": "Zhiping"
+      },
+      {
+        "family": "Shao",
+        "given": "Zhujun"
+      }
+    ],
+    "container-title": "BMJ Open",
+    "id": "yu2022pertussischina",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "page": "e053316",
+    "title": "Burden of whooping cough in china (PertussisChina): Study protocol of a prospective, population-based case-control study",
+    "title-short": "Burden of whooping cough in china (PertussisChina)",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.1007/s10096-024-05001-8",
+    "PMID": "39652276",
+    "author": [
+      {
+        "family": "Dai",
+        "given": "Hanying"
+      },
+      {
+        "family": "He",
+        "given": "Hanqing"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yanyang"
+      },
+      {
+        "family": "Xu",
+        "given": "Juan"
+      },
+      {
+        "family": "Che",
+        "given": "Jie"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yao"
+      },
+      {
+        "family": "Fu",
+        "given": "Tao"
+      },
+      {
+        "family": "Chen",
+        "given": "Chuanwei"
+      },
+      {
+        "family": "Zhou",
+        "given": "Qian"
+      },
+      {
+        "family": "Chen",
+        "given": "Bohan"
+      },
+      {
+        "family": "Gao",
+        "given": "Yuan"
+      },
+      {
+        "family": "Qin",
+        "given": "Aiping"
+      },
+      {
+        "family": "Zhang",
+        "given": "Maojun"
+      },
+      {
+        "family": "Shao",
+        "given": "Zhujun"
+      }
+    ],
+    "container-title": "European Journal of Clinical Microbiology & Infectious Diseases",
+    "id": "dai2025active",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "355-364",
+    "title": "Population-based active surveillance of pertussis hospitalization rates in two cities of china",
+    "type": "article-journal",
+    "volume": "44"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112338-20241211-00788",
+    "PMID": "40518400",
+    "author": [
+      {
+        "family": "李杰"
+      },
+      {
+        "family": "何寒青"
+      },
+      {
+        "family": "张延炀"
+      },
+      {
+        "family": "陈博涵"
+      },
+      {
+        "family": "高源"
+      },
+      {
+        "family": "代函鹰"
+      },
+      {
+        "family": "徐娟"
+      },
+      {
+        "family": "朱瑶"
+      },
+      {
+        "family": "傅涛"
+      },
+      {
+        "family": "陈传伟"
+      },
+      {
+        "family": "周倩倩"
+      },
+      {
+        "family": "徐丽"
+      },
+      {
+        "family": "车洁"
+      },
+      {
+        "family": "张茂俊"
+      },
+      {
+        "family": "邵祝军"
+      }
+    ],
+    "container-title": "中华流行病学杂志",
+    "id": "li2025activesurveillance",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "language": "chinese",
+    "page": "1043-1050",
+    "title": "百日咳主动监测病例流行情况及临床特征分析",
+    "type": "article-journal",
+    "volume": "46"
+  },
+  {
+    "DOI": "10.3390/microorganisms12112186",
+    "PMID": "39597575",
+    "author": [
+      {
+        "family": "Dai",
+        "given": "Hanying"
+      },
+      {
+        "family": "He",
+        "given": "Hanqing"
+      },
+      {
+        "family": "Xu",
+        "given": "Juan"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yao"
+      },
+      {
+        "family": "Fu",
+        "given": "Tao"
+      },
+      {
+        "family": "Chen",
+        "given": "Bohan"
+      },
+      {
+        "family": "Li",
+        "given": "Jie"
+      },
+      {
+        "family": "Gao",
+        "given": "Yuan"
+      },
+      {
+        "family": "Qin",
+        "given": "Aiping"
+      },
+      {
+        "family": "Zhang",
+        "given": "Maojun"
+      },
+      {
+        "family": "Shao",
+        "given": "Zhujun"
+      }
+    ],
+    "container-title": "Microorganisms",
+    "id": "dai2024yiwu",
+    "issue": "11",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "2186",
+    "title": "Underestimated incidence rate of pertussis in the community: Results from active population-based surveillance in yiwu, china",
+    "title-short": "Underestimated incidence rate of pertussis in the community",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.1016/j.jinf.2024.106140",
+    "PMID": "38513738",
+    "author": [
+      {
+        "family": "Guo",
+        "given": "Mengyang"
+      },
+      {
+        "family": "Hu",
+        "given": "Yahong"
+      },
+      {
+        "family": "Meng",
+        "given": "Qinghong"
+      },
+      {
+        "family": "Shi",
+        "given": "Wei"
+      },
+      {
+        "family": "Yao",
+        "given": "Kaihu"
+      }
+    ],
+    "container-title": "The Journal of Infection",
+    "id": "guo2024resurgencechina",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "106140",
+    "title": "Resurgence and atypical patterns of pertussis in china",
+    "type": "article-journal",
+    "volume": "88"
+  },
+  {
+    "DOI": "10.1080/21645515.2024.2417532",
+    "PMCID": "PMC11572084",
+    "PMID": "39544177",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Zhujiazi"
+      },
+      {
+        "family": "Wang",
+        "given": "Qing"
+      },
+      {
+        "family": "Zhu",
+        "given": "Qi"
+      },
+      {
+        "family": "Bai",
+        "given": "Shuang"
+      },
+      {
+        "family": "Liu",
+        "given": "Yang"
+      },
+      {
+        "family": "Ren",
+        "given": "Jia"
+      },
+      {
+        "family": "Xu",
+        "given": "Xin"
+      },
+      {
+        "family": "Qu",
+        "given": "Jiangwen"
+      },
+      {
+        "family": "Pan",
+        "given": "Jingbin"
+      },
+      {
+        "family": "Lu",
+        "given": "Li"
+      },
+      {
+        "family": "Suo",
+        "given": "Luodan"
+      },
+      {
+        "family": "Sun",
+        "given": "Xiaodong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ying"
+      },
+      {
+        "family": "Wu",
+        "given": "Jiang"
+      }
+    ],
+    "container-title": "Human Vaccines & Immunotherapeutics",
+    "id": "zhang2024fiveprovince_serology",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "2417532",
+    "title": "Seroepidemiology of pertussis immunity in five provinces of china: A population-based, cross-sectional study",
+    "title-short": "Seroepidemiology of pertussis immunity in five provinces of china",
+    "type": "article-journal",
+    "volume": "20"
+  },
+  {
+    "DOI": "10.3389/fpubh.2025.1677699",
+    "author": [
+      {
+        "family": "Gao",
+        "given": "Kai"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yao"
+      },
+      {
+        "family": "Zhou",
+        "given": "Yang"
+      },
+      {
+        "family": "Ding",
+        "given": "Linling"
+      },
+      {
+        "family": "Liang",
+        "given": "Hui"
+      },
+      {
+        "family": "He",
+        "given": "Hanqing"
+      },
+      {
+        "family": "Qi",
+        "given": "Xiaohua"
+      }
+    ],
+    "container-title": "Frontiers in Public Health",
+    "id": "gao2025zhejiang_pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "1677699",
+    "title": "Pertussis resurgence and epidemiology of fully vaccinated cases in eastern china: Evidence for vaccination timing",
+    "title-short": "Pertussis resurgence and epidemiology of fully vaccinated cases in eastern china",
+    "type": "article-journal",
+    "volume": "13"
+  },
+  {
+    "DOI": "10.1080/22221751.2026.2695527",
+    "PMCID": "PMC13353460",
+    "PMID": "42419305",
+    "author": [
+      {
+        "family": "Xiang",
+        "given": "Chunyan"
+      },
+      {
+        "family": "Lei",
+        "given": "Zichen"
+      },
+      {
+        "family": "You",
+        "given": "Tingting"
+      },
+      {
+        "family": "Chu",
+        "given": "Ziyi"
+      },
+      {
+        "family": "Liu",
+        "given": "Dong"
+      },
+      {
+        "family": "Huang",
+        "given": "Jinghan"
+      },
+      {
+        "family": "Li",
+        "given": "You"
+      },
+      {
+        "family": "Lu",
+        "given": "Binghuai"
+      },
+      {
+        "family": "Cao",
+        "given": "Bin"
+      },
+      {
+        "family": "Wang",
+        "given": "Yeming"
+      }
+    ],
+    "container-title": "Emerging Microbes & Infections",
+    "id": "xiang2026digital_pertussis",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "2695527",
+    "title": "IS481-based pertussis positivity transition from preschool to school-aged children and the ptxP3 predominance in high-load subset: A digital platform surveillance study in china",
+    "title-short": "IS481-based pertussis positivity transition from preschool to school-aged children and the ptxP3 predominance in high-load subset",
+    "type": "article-journal",
+    "volume": "15"
+  },
+  {
+    "URL": "https://www.phsciencedata.cn/Share/jsp/customReport.jsp?id=1b138d30-0e50-4deb-a149-8cf0a6eacd21",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          25
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "中国疾病预防控制中心公共卫生科学数据中心"
+      }
+    ],
+    "id": "phsciencedata2026pertussis_age",
+    "note": "公开网络直报年龄—年份报表；2021保留年龄标签，2022—2024标签缺失；提取日期2026-10-25；动态查询，未提供固定出版日期",
+    "title": "百日咳分年龄组年度报告聚合查询（2004—2024）",
+    "type": "webpage"
+  },
+  {
+    "DOI": "10.3389/fpubh.2025.1620429",
+    "PMCID": "PMC12832240",
+    "PMID": "41601991",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12832240/",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Ju"
+      },
+      {
+        "family": "Xu",
+        "given": "Jiawei"
+      },
+      {
+        "family": "Xiao",
+        "given": "Dayong"
+      },
+      {
+        "family": "Li",
+        "given": "Baisong"
+      },
+      {
+        "family": "Xiong",
+        "given": "Yu"
+      },
+      {
+        "family": "Yang",
+        "given": "Jule"
+      },
+      {
+        "family": "Wei",
+        "given": "Wenshuang"
+      },
+      {
+        "family": "Chen",
+        "given": "Longyu"
+      },
+      {
+        "family": "Wang",
+        "given": "Qi"
+      },
+      {
+        "family": "Qin",
+        "given": "Yao"
+      },
+      {
+        "family": "Liu",
+        "given": "Yang"
+      },
+      {
+        "family": "Zhao",
+        "given": "Han"
+      },
+      {
+        "family": "Long",
+        "given": "Jiang"
+      },
+      {
+        "family": "Qi",
+        "given": "Li"
+      }
+    ],
+    "container-title": "Frontiers in Public Health",
+    "id": "wang2026chongqing_pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "CC BY 4.0; Table 1 aggregate age–year and month–year counts for Chongqing",
+    "page": "1620429",
+    "title": "Epidemiological and spatial–temporal clustering characteristics of pertussis in southwest china, 2013–2024",
+    "type": "article-journal",
+    "volume": "13"
+  },
+  {
+    "DOI": "10.1186/s12889-022-13872-9",
+    "PMCID": "PMC9338508",
+    "PMID": "35906580",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9338508/",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Meng"
+      },
+      {
+        "family": "Pan",
+        "given": "Jinhua"
+      },
+      {
+        "family": "Li",
+        "given": "Xinghui"
+      },
+      {
+        "family": "Li",
+        "given": "Mengying"
+      },
+      {
+        "family": "Liu",
+        "given": "Zhixi"
+      },
+      {
+        "family": "Zhao",
+        "given": "Qi"
+      },
+      {
+        "family": "Luo",
+        "given": "Linyun"
+      },
+      {
+        "family": "Chen",
+        "given": "Haiping"
+      },
+      {
+        "family": "Chen",
+        "given": "Sirui"
+      },
+      {
+        "family": "Jiang",
+        "given": "Feng"
+      },
+      {
+        "family": "Zhang",
+        "given": "Liping"
+      },
+      {
+        "family": "Wang",
+        "given": "Weibing"
+      },
+      {
+        "family": "Wang",
+        "given": "Ying"
+      }
+    ],
+    "container-title": "BMC Public Health",
+    "id": "wang2022arima_pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "note": "CC BY 4.0; Table 1 provides mainland-China annual population, reported cases and incidence for 2004–2019",
+    "page": "1447",
+    "title": "ARIMA and ARIMA-ERNN models for prediction of pertussis incidence in mainland china from 2004 to 2021",
+    "type": "article-journal",
+    "volume": "22"
+  },
+  {
+    "URL": "https://www.ndcpa.gov.cn/jbkzzx/c100016/common/content/content_2009510384572469248.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          29
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "国家疾病预防控制局"
+      }
+    ],
+    "id": "chinacdc2025monthly_pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          9
+        ]
+      ]
+    },
+    "title": "2025年12月全国法定传染病疫情概况",
+    "type": "webpage"
+  },
+  {
+    "URL": "https://www.ndcpa.gov.cn/jbkzzx/c100016/common/content/content_1746766719346462720.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          29
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "国家疾病预防控制局"
+      }
+    ],
+    "id": "nhc2022_ndcpa2023_monthly_pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          1,
+          15
+        ]
+      ]
+    },
+    "title": "2023年12月全国法定传染病疫情概况",
+    "type": "webpage"
+  },
+  {
+    "DOI": "10.11847/zgggws1145734",
+    "URL": "https://doi.org/10.11847/zgggws1145734",
+    "author": [
+      {
+        "family": "王长双"
+      },
+      {
+        "family": "白祎然"
+      },
+      {
+        "family": "王燕"
+      },
+      {
+        "family": "李军"
+      },
+      {
+        "family": "肖占沛"
+      },
+      {
+        "family": "马雅婷"
+      },
+      {
+        "family": "张明瑜"
+      },
+      {
+        "family": "路明霞"
+      },
+      {
+        "family": "张延炀"
+      }
+    ],
+    "container-title": "中国公共卫生",
+    "id": "wang2025henan_pertussis_timeliness",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "language": "chinese",
+    "note": "Open aggregate surveillance analysis; CC BY-NC-ND 4.0",
+    "page": "661-665",
+    "title": "河南省2012—2021年出生儿童含百日咳成分疫苗预防接种及时率分析",
+    "type": "article-journal",
+    "volume": "41"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112150-20250312-00197",
+    "PMID": "41856630",
+    "URL": "https://doi.org/10.3760/cma.j.cn112150-20250312-00197",
+    "author": [
+      {
+        "family": "张岩"
+      },
+      {
+        "family": "冯蕾"
+      },
+      {
+        "family": "袁心雨"
+      },
+      {
+        "family": "陶泽新"
+      },
+      {
+        "family": "徐爱强"
+      },
+      {
+        "family": "张丽"
+      }
+    ],
+    "container-title": "中华预防医学杂志",
+    "id": "zhang2026shandong_serology",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "Public abstract; overall and selected age-specific recent-infection rates; age-stratum integer denominators not reported",
+    "page": "432-437",
+    "title": "山东省社区人群百日咳抗体水平与报告发病率的关联性研究",
+    "type": "article-journal",
+    "volume": "60"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112137-20250401-00783",
+    "PMID": "40784790",
+    "URL": "https://doi.org/10.3760/cma.j.cn112137-20250401-00783",
+    "author": [
+      {
+        "family": "朱瑶"
+      },
+      {
+        "family": "周洋"
+      },
+      {
+        "family": "戚小华"
+      },
+      {
+        "family": "丁林玲"
+      },
+      {
+        "family": "唐学雯"
+      },
+      {
+        "family": "高垲"
+      },
+      {
+        "family": "梁玉霞"
+      },
+      {
+        "family": "何寒青"
+      }
+    ],
+    "container-title": "中华医学杂志",
+    "id": "zhu2025zhejiang_adult_pertussis",
+    "issue": "30",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "Public abstract; adult reported-case composition and selected clinical proportions",
+    "page": "2567-2572",
+    "title": "浙江省2024年成人百日咳流行病学与临床特征",
+    "type": "article-journal",
+    "volume": "105"
+  },
+  {
+    "DOI": "10.19914/j.CJVI.2024007",
+    "URL": "https://doi.org/10.19914/j.CJVI.2024007",
+    "author": [
+      {
+        "family": "张倩"
+      },
+      {
+        "family": "吴丹"
+      },
+      {
+        "family": "郑徽"
+      },
+      {
+        "family": "李明爽"
+      },
+      {
+        "family": "闫婷婷"
+      },
+      {
+        "family": "尹遵栋"
+      },
+      {
+        "family": "李艺星"
+      }
+    ],
+    "container-title": "中国疫苗和免疫",
+    "id": "zhang2024china_pertussis_age",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "note": "Public abstract; national 2022 age composition, infant-month composition and DTP history composition; subgroup integer denominators not fully reported",
+    "page": "34-38",
+    "title": "中国2022年百日咳流行病学特征",
+    "type": "article-journal",
+    "volume": "30"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112150-20250805-00756",
+    "PMID": "42331530",
+    "URL": "https://doi.org/10.3760/cma.j.cn112150-20250805-00756",
+    "author": [
+      {
+        "family": "刘倩"
+      },
+      {
+        "family": "唐玉婷"
+      },
+      {
+        "family": "孔江南"
+      },
+      {
+        "family": "王文慧"
+      },
+      {
+        "family": "豆巧华"
+      },
+      {
+        "family": "丰达星"
+      },
+      {
+        "family": "吕宛玉"
+      },
+      {
+        "family": "张璐"
+      },
+      {
+        "family": "僧明华"
+      },
+      {
+        "family": "丁宝龙"
+      },
+      {
+        "family": "李军"
+      },
+      {
+        "family": "姬艳芳"
+      },
+      {
+        "family": "郭永豪"
+      },
+      {
+        "family": "张延炀"
+      }
+    ],
+    "container-title": "中华预防医学杂志",
+    "id": "liu2026henan_serology",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "chinese",
+    "note": "Public abstract; 9233-person Henan population serology and age-stratified serology-derived infection-rate estimates; age-stratum denominators not fully reported",
+    "page": "908-915",
+    "title": "2024年河南省人群百日咳血清流行病学研究",
+    "type": "article-journal",
+    "volume": "60"
+  },
+  {
+    "DOI": "10.1371/journal.pone.0303508",
+    "PMCID": "PMC11104605",
+    "PMID": "38768133",
+    "URL": "https://doi.org/10.1371/journal.pone.0303508",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Yan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Chao"
+      },
+      {
+        "family": "Wang",
+        "given": "Yuda"
+      },
+      {
+        "family": "Luo",
+        "given": "Xiaofu"
+      },
+      {
+        "family": "Liu",
+        "given": "Guangtao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Zizhe"
+      },
+      {
+        "family": "Shen",
+        "given": "Jianyong"
+      }
+    ],
+    "container-title": "PLOS ONE",
+    "id": "liu2024huzhou_serology",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "note": "CC BY; Table 1 age-stratified aggregate anti-PT-IgG threshold counts; external calibration candidate only",
+    "page": "e0303508",
+    "title": "Seroepidemiology of pertussis in huzhou: A population-based, cross-sectional study",
+    "title-short": "Seroepidemiology of pertussis in huzhou",
+    "type": "article-journal",
+    "volume": "19"
+  },
+  {
+    "DOI": "10.1186/1471-2334-12-138",
+    "PMCID": "PMC3447642",
+    "PMID": "22892100",
+    "URL": "https://doi.org/10.1186/1471-2334-12-138",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Qi"
+      },
+      {
+        "family": "Zheng",
+        "given": "Huizhen"
+      },
+      {
+        "family": "Liu",
+        "given": "Meizhen"
+      },
+      {
+        "family": "Han",
+        "given": "Ke"
+      },
+      {
+        "family": "Shu",
+        "given": "Jun"
+      },
+      {
+        "family": "Wu",
+        "given": "Chenggang"
+      },
+      {
+        "family": "Xu",
+        "given": "Ning"
+      },
+      {
+        "family": "He",
+        "given": "Qiushui"
+      },
+      {
+        "family": "Luo",
+        "given": "Huiming"
+      }
+    ],
+    "container-title": "BMC Infectious Diseases",
+    "id": "wang2012guangdong_pertussis_serology",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "note": "Open access; Guangdong September 2010 population serosurvey; age-stratified anti-PT-IgG counts with an internal >=30-column total inconsistency",
+    "page": "138",
+    "title": "The seroepidemiology of immunoglobulin g antibodies against pertussis toxin in china: A cross sectional study",
+    "title-short": "The seroepidemiology of immunoglobulin g antibodies against pertussis toxin in china",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.1186/s12879-026-12799-5",
+    "PMCID": "PMC13005502",
+    "PMID": "41680669",
+    "URL": "https://doi.org/10.1186/s12879-026-12799-5",
+    "author": [
+      {
+        "family": "Yuan",
+        "given": "Chunyan"
+      },
+      {
+        "family": "Tang",
+        "given": "Lingyan"
+      },
+      {
+        "family": "Chen",
+        "given": "Cong"
+      },
+      {
+        "family": "Zhuang",
+        "given": "Weiyi"
+      },
+      {
+        "family": "Zhang",
+        "given": "Hong"
+      },
+      {
+        "family": "Xu",
+        "given": "Qin"
+      },
+      {
+        "family": "Pan",
+        "given": "Yingzi"
+      }
+    ],
+    "container-title": "BMC Infectious Diseases",
+    "id": "wujin2026pertussis_serology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "Open access; district-level 2024 case-age composition and 521-person anti-PT-IgG serosurvey; external calibration candidate only",
+    "page": "588",
+    "title": "Pertussis epidemiology and seroprevalence in wujin district, changzhou, china, 2024",
+    "type": "article-journal",
+    "volume": "26"
+  },
+  {
+    "DOI": "10.1186/s12887-018-1337-y",
+    "PMCID": "PMC6282317",
+    "PMID": "30518371",
+    "URL": "https://doi.org/10.1186/s12887-018-1337-y",
+    "author": [
+      {
+        "family": "Meng",
+        "given": "Qinghong"
+      },
+      {
+        "family": "Li",
+        "given": "Lijun"
+      },
+      {
+        "family": "Shi",
+        "given": "Wei"
+      },
+      {
+        "family": "Wang",
+        "given": "Qing"
+      },
+      {
+        "family": "Ding",
+        "given": "Mingjie"
+      },
+      {
+        "family": "Liu",
+        "given": "Yanqin"
+      },
+      {
+        "family": "Ma",
+        "given": "Xiang"
+      },
+      {
+        "family": "Yao",
+        "given": "Kaihu"
+      }
+    ],
+    "container-title": "BMC Pediatrics",
+    "id": "meng2018jinan_pertussis_serology",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "note": "Open access; Table 1 reports age-stratum denominators and anti-PT-IgG rates but no independent positive counts",
+    "page": "359",
+    "title": "Seroprevalence of diphtheria and pertussis immunoglobulin g among children with pneumonia in ji’nan, china",
+    "type": "article-journal",
+    "volume": "18"
+  },
+  {
+    "DOI": "10.16760/j.cnki.sdggws.2026.04.004",
+    "URL": "https://sdgw.cbpt.cnki.net/portal/journal/portal/client/paper/18962b602759af3b72b92f349a88e32c",
+    "author": [
+      {
+        "family": "魏来"
+      },
+      {
+        "family": "李子昂"
+      },
+      {
+        "family": "王怡婷"
+      },
+      {
+        "family": "董梅"
+      },
+      {
+        "family": "卢莉"
+      },
+      {
+        "family": "张朱佳子"
+      },
+      {
+        "family": "李晓梅"
+      }
+    ],
+    "container-title": "首都公共卫生",
+    "id": "wei2026beijing_pertussis",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "chinese",
+    "note": "Abstract-level public metadata; full-text PDF not exposed; age-specific integer counts and denominators unavailable",
+    "page": "231-236",
+    "title": "2023—2025年北京市百日咳流行病学与临床特征分析",
+    "type": "article-journal",
+    "volume": "20"
+  },
+  {
+    "DOI": "10.3784/jbjc.202510250712",
+    "URL": "https://doi.org/10.3784/jbjc.202510250712",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          30
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "何依娜"
+      },
+      {
+        "family": "黄雅靖"
+      },
+      {
+        "family": "贾鹏本"
+      },
+      {
+        "family": "潘碧雨"
+      },
+      {
+        "family": "陈碧玉"
+      },
+      {
+        "family": "谢淑云"
+      }
+    ],
+    "container-title": "疾病监测",
+    "id": "he2025hainan_pertussis",
+    "issue": "8",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "chinese",
+    "note": "Open HTML tables; Table 3 reports age-year integer case counts and Table 4 reports published age-specific notification rates, but age-year population denominators are not reported",
+    "page": "1014-1019",
+    "title": "2018—2024年海南省百日咳流行特征与发病趋势分析",
+    "type": "article-journal",
+    "volume": "41"
+  },
+  {
+    "DOI": "10.1080/21645515.2025.2460273",
+    "PMCID": "PMC11812399",
+    "PMID": "39924641",
+    "URL": "https://doi.org/10.1080/21645515.2025.2460273",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Yang"
+      },
+      {
+        "family": "Chen",
+        "given": "Jing"
+      },
+      {
+        "family": "Yao",
+        "given": "Ning"
+      },
+      {
+        "family": "Hu",
+        "given": "Xiaoxiao"
+      },
+      {
+        "family": "Yu",
+        "given": "Nian"
+      },
+      {
+        "family": "Wang",
+        "given": "Qing"
+      },
+      {
+        "family": "Xu",
+        "given": "Jiawei"
+      }
+    ],
+    "container-title": "Human Vaccines & Immunotherapeutics",
+    "id": "liu2025chongqing_under5",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "Open access; Table 1 reports age-by-year case counts and Table 2 reports age-by-dose counts; age-by-year population denominators are not reported",
+    "page": "2460273",
+    "title": "Pertussis epidemiological surveillance and immunization history in children under five years in a megacity in china from 2019 to 2023",
+    "type": "article-journal",
+    "volume": "21"
+  },
+  {
+    "DOI": "10.1186/s12879-025-11660-5",
+    "PMCID": "PMC12502221",
+    "PMID": "41053626",
+    "URL": "https://doi.org/10.1186/s12879-025-11660-5",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "Saisai"
+      },
+      {
+        "family": "Yuan",
+        "given": "Li"
+      },
+      {
+        "family": "Liu",
+        "given": "Weiyong"
+      },
+      {
+        "family": "Ye",
+        "given": "Chenglin"
+      },
+      {
+        "family": "Li",
+        "given": "Zhiqiang"
+      },
+      {
+        "family": "Segbo",
+        "given": "Julien Augustin Gaétan"
+      },
+      {
+        "family": "Jin",
+        "given": "Zhengjiang"
+      },
+      {
+        "family": "Zhu",
+        "given": "Chengliang"
+      }
+    ],
+    "container-title": "BMC Infectious Diseases",
+    "id": "xu2025hubei_pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "Open access CC BY-NC-ND 4.0; Hubei three-hospital PCR-tested pediatric aggregate; external validation only",
+    "page": "1238",
+    "title": "Epidemiological and clinical characteristics of pertussis in pediatric population: A multicenter study of 20,727 children in hubei, china",
+    "title-short": "Epidemiological and clinical characteristics of pertussis in pediatric population",
+    "type": "article-journal",
+    "volume": "25"
+  },
+  {
+    "DOI": "10.1080/21645515.2015.1062954",
+    "PMCID": "PMC4635875",
+    "PMID": "26177302",
+    "URL": "https://doi.org/10.1080/21645515.2015.1062954",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Xiaomei"
+      },
+      {
+        "family": "Chen",
+        "given": "Meng"
+      },
+      {
+        "family": "Zhang",
+        "given": "Tiegang"
+      },
+      {
+        "family": "Li",
+        "given": "Juan"
+      },
+      {
+        "family": "Zeng",
+        "given": "Yang"
+      },
+      {
+        "family": "Lu",
+        "given": "Li"
+      }
+    ],
+    "container-title": "Human Vaccines & Immunotherapeutics",
+    "id": "li2015beijingserology",
+    "issue": "10",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "note": "Public full text at PMC; Table 1 reports age-group denominators and anti-PT-IgG positivity rates but not age-group positive integers",
+    "page": "2434-2439",
+    "title": "Seroepidemiology of diphtheria and pertussis in beijing, china: A cross-sectional study",
+    "title-short": "Seroepidemiology of diphtheria and pertussis in beijing, china",
+    "type": "article-journal",
+    "volume": "11"
+  },
+  {
+    "DOI": "10.3389/fpubh.2026.1780333",
+    "PMCID": "PMC13021815",
+    "PMID": "41908752",
+    "URL": "https://doi.org/10.3389/fpubh.2026.1780333",
+    "author": [
+      {
+        "family": "Zhuo",
+        "given": "Yaning"
+      },
+      {
+        "family": "Che",
+        "given": "Xinren"
+      },
+      {
+        "family": "Xu",
+        "given": "Yuyang"
+      },
+      {
+        "family": "Zhang",
+        "given": "Xuechao"
+      },
+      {
+        "family": "Yang",
+        "given": "Yingying"
+      },
+      {
+        "family": "Zhang",
+        "given": "Xiaoping"
+      },
+      {
+        "family": "Liu",
+        "given": "Yan"
+      }
+    ],
+    "container-title": "Frontiers in Public Health",
+    "id": "zhuo2026hangzhou_serology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "Open access CC BY 4.0; Table 1 exact subgroup positive/tested pairs; single-city external calibration only",
+    "page": "1780333",
+    "title": "Investigation and analysis of pertussis antibody levels among healthy people in hangzhou, zhejiang province from 2021 to 2024",
+    "type": "article-journal",
+    "volume": "14"
+  },
+  {
+    "DOI": "10.1371/journal.pone.0351127",
+    "PMCID": "PMC13390857",
+    "PMID": "42485290",
+    "URL": "https://doi.org/10.1371/journal.pone.0351127",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Xu"
+      },
+      {
+        "family": "Chen",
+        "given": "Hongjia"
+      }
+    ],
+    "container-title": "PLOS ONE",
+    "id": "zhang2026chengdu_pertussis",
+    "issue": "7",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "Open-access pediatric hospital PCR aggregate; age and season margins are external calibration only",
+    "page": "e0351127",
+    "title": "The 2024–2025 pertussis outbreak in children in chengdu: A large-scale retrospective cross-sectional study",
+    "title-short": "The 2024–2025 pertussis outbreak in children in chengdu",
+    "type": "article-journal",
+    "volume": "21"
+  },
+  {
+    "DOI": "10.3389/fpubh.2025.1657953",
+    "PMCID": "PMC12436086",
+    "URL": "https://doi.org/10.3389/fpubh.2025.1657953",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Miao"
+      },
+      {
+        "family": "Wei",
+        "given": "Xiaoling"
+      },
+      {
+        "family": "Sun",
+        "given": "Jing"
+      },
+      {
+        "family": "Liu",
+        "given": "Yanqin"
+      },
+      {
+        "family": "Cheng",
+        "given": "Lu"
+      },
+      {
+        "family": "Han",
+        "given": "Yuling"
+      },
+      {
+        "family": "Ma",
+        "given": "Xiang"
+      }
+    ],
+    "container-title": "Frontiers in Public Health",
+    "id": "jinan2025pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "Open access CC BY 4.0; annual targeted next-generation sequencing testing totals and positive counts from a Jinan pediatric hospital; age-stratified denominators not reported",
+    "page": "1657953",
+    "title": "Molecular epidemiological characteristics of pertussis in a pediatric hospital in jinan city, china, 2022 to 2024",
+    "type": "article-journal",
+    "volume": "13"
+  },
+  {
+    "DOI": "10.3389/fmicb.2024.1448997",
+    "PMCID": "PMC11342075",
+    "URL": "https://doi.org/10.3389/fmicb.2024.1448997",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Huabin"
+      },
+      {
+        "family": "Fu",
+        "given": "Miao"
+      },
+      {
+        "family": "Chen",
+        "given": "Wei"
+      },
+      {
+        "family": "Ma",
+        "given": "Yongjun"
+      }
+    ],
+    "container-title": "Frontiers in Microbiology",
+    "id": "wang2024zhejiang_pertussis_arti",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "note": "Open access CC BY 4.0; three-hospital acute-respiratory-tract-infection cohort with explicit age-stratified pertussis PCR tested and positive counts; external validation only",
+    "page": "1448997",
+    "title": "Post-COVID-19 pandemic changes in pertussis incidence among patients with acute respiratory tract infections in zhejiang, china",
+    "type": "article-journal",
+    "volume": "15"
+  },
+  {
+    "DOI": "10.1080/21645515.2022.2133913",
+    "PMCID": "PMC9746365",
+    "PMID": "36255248",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9746365/",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Chao"
+      },
+      {
+        "family": "Hu",
+        "given": "Weijun"
+      },
+      {
+        "family": "Wang",
+        "given": "Ruize"
+      },
+      {
+        "family": "Wang",
+        "given": "Yinan"
+      },
+      {
+        "family": "Li",
+        "given": "Yajun"
+      },
+      {
+        "family": "Lv",
+        "given": "Yake"
+      },
+      {
+        "family": "Li",
+        "given": "Weixuan"
+      },
+      {
+        "family": "Si",
+        "given": "Yuan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Shaobai"
+      }
+    ],
+    "container-title": "Human Vaccines & Immunotherapeutics",
+    "id": "zhang2022shaanxi_pertussis",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "note": "Open-access Shaanxi adult serology Table 1; age-stratified anti-PT-IgG counts retained as external calibration only",
+    "page": "2133913",
+    "title": "Seroepidemiology of pertussis and diphtheria among healthy adults in shaanxi province, northwest china: A large-scale cross-sectional study",
+    "title-short": "Seroepidemiology of pertussis and diphtheria among healthy adults in shaanxi province, northwest china",
+    "type": "article-journal",
+    "volume": "18"
+  },
+  {
+    "DOI": "10.1016/j.vaccine.2022.10.020",
+    "PMCID": "PMC9581792",
+    "PMID": "36283895",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9581792/",
+    "author": [
+      {
+        "family": "He",
+        "given": "Hanqing"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yao"
+      },
+      {
+        "family": "Jin",
+        "given": "Mingjuan"
+      },
+      {
+        "family": "Zhou",
+        "given": "Yang"
+      },
+      {
+        "family": "Tang",
+        "given": "Xuewen"
+      },
+      {
+        "family": "Yan",
+        "given": "Rui"
+      },
+      {
+        "family": "Deng",
+        "given": "Xuan"
+      },
+      {
+        "family": "Chen",
+        "given": "Kun"
+      }
+    ],
+    "container-title": "Vaccine",
+    "id": "he2022zhejiang_covid_serology",
+    "issue": "48",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "note": "Open-access Zhejiang 2020 serosurvey Table 1; age-stratified anti-PT IgG threshold counts retained as external calibration only",
+    "page": "6956-6962",
+    "title": "The decline in immunity and circulation of pertussis among chinese population during the COVID-19 pandemic: A cross-sectional sero-epidemiological study",
+    "title-short": "The decline in immunity and circulation of pertussis among chinese population during the COVID-19 pandemic",
+    "type": "article-journal",
+    "volume": "40"
+  },
+  {
+    "URL": "https://www.ndcpa.gov.cn/jbkzzx/c100016/common/content/content_1998217472895258624.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          26
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "国家疾病预防控制局"
+      }
+    ],
+    "id": "ndcpa2024annual_pertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          9
+        ]
+      ]
+    },
+    "note": "年度表按发病日期统计；与按终审日期统计的月报区分",
+    "title": "2024年全国法定传染病疫情概况",
+    "type": "webpage"
+  },
+  {
+    "URL": "https://immunizationdata.who.int/global/wiise-detail-page/pertussis-reported-cases-and-incidence",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "World Health Organization"
+      }
+    ],
+    "id": "who2026pertussisjrf",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "Annual reported cases and notification rates per million population. Annual series extracted on 20 November 2026. The 2024 map uses the 29 October 2026 export, which contains the same surveillance data",
+    "title": "WHO immunization data portal: Pertussis reported cases and incidence",
+    "title-short": "WHO immunization data portal",
+    "type": "webpage"
+  },
+  {
+    "URL": "https://www.ecdc.europa.eu/en/publications-data/seroincidence-calculator-tool",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          26
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "European Centre for Disease Prevention and Control"
+      }
+    ],
+    "id": "ecdc2018seroincidence",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "ECDC seroincidence R package",
+    "type": "software",
+    "version": "2.0.0"
+  },
+  {
+    "DOI": "10.1128/CVI.00372-08",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2650870/",
+    "author": [
+      {
+        "family": "Xing",
+        "given": "Dorothy"
+      },
+      {
+        "family": "Wirsing von König",
+        "given": "Carl Heinz"
+      },
+      {
+        "family": "Newland",
+        "given": "Penny"
+      },
+      {
+        "family": "Riffelmann",
+        "given": "Marion"
+      },
+      {
+        "family": "Meade",
+        "given": "Bruce D."
+      },
+      {
+        "family": "Corbel",
+        "given": "Michael"
+      },
+      {
+        "family": "Gaines-Das",
+        "given": "Rose"
+      }
+    ],
+    "container-title": "Clinical and Vaccine Immunology",
+    "id": "xing2009pertussis_standard",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "page": "303-311",
+    "title": "Characterization of reference materials for human antiserum to pertussis antigens by an international collaborative study",
+    "type": "article-journal",
+    "volume": "16"
+  },
+  {
+    "DOI": "10.1128/JCM.01371-10",
+    "PMID": "20943873",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3008456/",
+    "author": [
+      {
+        "family": "Riffelmann",
+        "given": "Marion"
+      },
+      {
+        "family": "Thiel",
+        "given": "K."
+      },
+      {
+        "family": "Schmetz",
+        "given": "J."
+      },
+      {
+        "family": "Wirsing von Koenig",
+        "given": "Carl Heinz"
+      }
+    ],
+    "container-title": "Journal of Clinical Microbiology",
+    "id": "riffelmann2010pertussis_assays",
+    "issue": "12",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "page": "4459-4463",
+    "title": "Performance of commercial enzyme-linked immunosorbent assays for detection of antibodies to bordetella pertussis",
+    "type": "article-journal",
+    "volume": "48"
+  },
+  {
+    "URL": "https://www.gov.uk/government/publications/pertussis-laboratory-confirmed-cases-reported-in-england-2023",
+    "author": [
+      {
+        "literal": "UK Health Security Agency"
+      }
+    ],
+    "id": "ukhsa2023pertussisagetable",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "note": "Table 7: pertussis notifications by age group, England; Notes 7 identifies NOIDs; published 2024-10-31",
+    "title": "Laboratory confirmed cases of pertussis in england: Annual report for 2023 supplementary data tables",
+    "title-short": "Laboratory confirmed cases of pertussis in england",
+    "type": ""
+  },
+  {
+    "URL": "https://www.gov.uk/government/publications/pertussis-laboratory-confirmed-cases-reported-in-england-2024",
+    "author": [
+      {
+        "literal": "UK Health Security Agency"
+      }
+    ],
+    "id": "ukhsa2024pertussisagetable",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "Table 7: pertussis notifications by age group, England; Notes 7 identifies NOIDs; published 2025-11-27",
+    "title": "Laboratory confirmed cases of pertussis in england: Annual report for 2024 supplementary data tables",
+    "title-short": "Laboratory confirmed cases of pertussis in england",
+    "type": ""
+  },
+  {
+    "URL": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/kekkaku-kansenshou11/01.html",
+    "author": [
+      {
+        "literal": "厚生労働省"
+      }
+    ],
+    "id": "mhlw2021pertussisnotification",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          6
+        ]
+      ]
+    },
+    "language": "ja-JP",
+    "note": "2021年6月3日起百日咳报告标准修订，纳入免疫层析法检测病原体抗原。",
+    "title": "感染症法に基づく医師の届出のお願い",
+    "type": ""
+  },
+  {
+    "URL": "https://id-info.jihs.go.jp/surveillance/idss/target-diseases/pertussis/2021/index.html",
+    "author": [
+      {
+        "literal": "国立感染症研究所"
+      }
+    ],
+    "id": "jihs2022japanpertussis2021",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          12
+        ]
+      ]
+    },
+    "language": "ja-JP",
+    "note": "2022年12月26日公开；正文说明2018年1月1日全数报告及2021年6月3日报告标准修订。",
+    "title": "全数報告サーベイランスによる国内の百日咳報告患者の疫学（更新情報）－2021年疫学週第1週～第52週－",
+    "type": ""
+  },
+  {
+    "DOI": "10.2196/104376",
+    "PMID": "42944720",
+    "URL": "https://publichealth.jmir.org/2026/1/e104376",
+    "author": [
+      {
+        "family": "He",
+        "given": "Yue"
+      },
+      {
+        "family": "Liu",
+        "given": "Ziyan"
+      },
+      {
+        "family": "Yang",
+        "given": "Yanhua"
+      },
+      {
+        "family": "Li",
+        "given": "Kangguo"
+      },
+      {
+        "family": "Wang",
+        "given": "Yao"
+      },
+      {
+        "family": "Wu",
+        "given": "Yuqing"
+      },
+      {
+        "family": "Bu",
+        "given": "Zheni"
+      },
+      {
+        "family": "Liu",
+        "given": "Yuyang"
+      },
+      {
+        "family": "Su",
+        "given": "Yanhua"
+      },
+      {
+        "family": "Chen",
+        "given": "Qiuping"
+      },
+      {
+        "family": "Zhao",
+        "given": "Zeyu"
+      },
+      {
+        "family": "Rui",
+        "given": "Jia"
+      },
+      {
+        "family": "Luo",
+        "given": "Kaiwei"
+      },
+      {
+        "family": "Chen",
+        "given": "Tianmu"
+      }
+    ],
+    "container-title": "JMIR Public Health and Surveillance",
+    "id": "he2026hunanpertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "e104376",
+    "title": "Age-specific pertussis transmission dynamics and impact of immunization schedule revision in Hunan, China: Age-structured mathematical modeling study",
+    "title-short": "Age-specific pertussis transmission dynamics and impact of immunization schedule revision in Hunan, China",
+    "type": "article-journal",
+    "volume": "12"
+  },
+  {
+    "DOI": "10.1080/21645515.2026.2647548",
+    "PMID": "41873955",
+    "URL": "https://doi.org/10.1080/21645515.2026.2647548",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Zhen"
+      },
+      {
+        "family": "Jia",
+        "given": "Zhe"
+      },
+      {
+        "family": "Hou",
+        "given": "Yue"
+      },
+      {
+        "family": "Liu",
+        "given": "Jie"
+      },
+      {
+        "family": "Hu",
+        "given": "Yingxue"
+      },
+      {
+        "family": "Ma",
+        "given": "Jianxin"
+      },
+      {
+        "family": "Liu",
+        "given": "Fang"
+      }
+    ],
+    "container-title": "Human Vaccines & Immunotherapeutics",
+    "id": "li2026chaoyangdiagnosis",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "2647548",
+    "title": "Early diagnosis pathway for laboratory testing in the context of pertussis resurgence",
+    "type": "article-journal",
+    "volume": "22"
+  },
+  {
+    "URL": "https://ndc.services.cdc.gov/case-definitions/pertussis-2020/",
+    "author": [
+      {
+        "literal": "Centers for Disease Control and Prevention"
+      }
+    ],
+    "id": "cdc2020pertussiscase",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "note": "National Notifiable Diseases Surveillance System; CSTE position statement 19-ID-08",
+    "title": "Pertussis (whooping cough) 2020 case definition",
+    "type": ""
+  },
+  {
+    "DOI": "10.19914/j.CJVI.2022119",
+    "URL": "https://zgjm.cbpt.cnki.net/portal/journal/portal/client/paper/da83d5f622d033bfae828fc3f84ef3d4",
+    "author": [
+      {
+        "family": "吴丹"
+      },
+      {
+        "family": "郑徽"
+      },
+      {
+        "family": "李明爽"
+      },
+      {
+        "family": "闫婷婷"
+      },
+      {
+        "family": "张倩"
+      },
+      {
+        "family": "安志杰"
+      },
+      {
+        "family": "尹遵栋"
+      },
+      {
+        "family": "李艺星"
+      }
+    ],
+    "container-title": "中国疫苗和免疫",
+    "id": "wu2022chinapertussis",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "page": "638-643",
+    "title": "中国2018–2021年百日咳流行病学特征",
+    "type": "article-journal",
+    "volume": "28"
+  },
+  {
+    "DOI": "10.1016/S0140-6736(24)00367-2",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11126520/",
+    "author": [
+      {
+        "literal": "GBD 2021 Causes of Death Collaborators"
+      }
+    ],
+    "container-title": "The Lancet",
+    "id": "ihme2021pertussis_mortality",
+    "issue": "10440",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "note": "Supplementary appendix 1, pertussis (whooping cough) cause-of-death methods, pp. 673–675",
+    "page": "2100-2132",
+    "title": "Global burden of 288 causes of death and life expectancy decomposition in 204 countries and territories and 811 subnational locations, 1990–2021: A systematic analysis for the Global Burden of Disease Study 2021",
+    "title-short": "Global burden of 288 causes of death and life expectancy decomposition in 204 countries and territories and 811 subnational locations, 1990–2021",
+    "type": "article-journal",
+    "volume": "403"
+  },
+  {
+    "URL": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11122111.1/mmc1.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "GBD 2021 Diseases and Injuries Collaborators"
+      }
+    ],
+    "id": "ihme2021covid_pertussis_adjustment",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "note": "Pertussis adjustment, p. 268",
+    "publisher": "The Lancet",
+    "title": "Estimating COVID-19 impact on select infectious syndromes: Supplementary appendix 1 (pp. 263–270) to Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990–2021",
+    "title-short": "Estimating COVID-19 impact on select infectious syndromes",
+    "type": "report"
+  },
+  {
+    "URL": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-16-pertussis.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "Centers for Disease Control and Prevention"
+      }
+    ],
+    "edition": "14",
+    "id": "cdc2021pinkbookpertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "note": "Online chapter updated 2024-04-12",
+    "title": "Epidemiology and prevention of vaccine-preventable diseases: Chapter 16: pertussis",
+    "title-short": "Epidemiology and prevention of vaccine-preventable diseases",
+    "type": "webpage"
+  },
+  {
+    "URL": "https://www.cdc.gov/pertussis/hcp/clinical-signs/index.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "Centers for Disease Control and Prevention"
+      }
+    ],
+    "id": "cdc2025clinicalpertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "Clinical features of pertussis",
+    "type": "webpage"
+  },
+  {
+    "URL": "https://www.cdc.gov/pertussis/php/surveillance/index.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "Centers for Disease Control and Prevention"
+      }
+    ],
+    "id": "cdc2026pertussissurveillance",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "Pertussis surveillance and trends",
+    "type": "webpage"
+  },
+  {
+    "DOI": "10.3760/cma.j.issn.0254-6450.2011.06.004",
+    "PMID": "21781469",
+    "author": [
+      {
+        "family": "刁连东"
+      },
+      {
+        "family": "徐爱强"
+      },
+      {
+        "literal": "代表中华预防医学会"
+      }
+    ],
+    "container-title": "中华流行病学杂志",
+    "id": "diao2011pertussisconsensus",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "page": "550-553",
+    "title": "百日咳免疫预防专家共识",
+    "type": "article-journal",
+    "volume": "32"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112338-20210308-00186",
+    "PMID": "33874699",
+    "author": [
+      {
+        "literal": "中华预防医学会"
+      },
+      {
+        "literal": "中华预防医学会疫苗与免疫分会"
+      }
+    ],
+    "container-title": "中华流行病学杂志",
+    "id": "cpma2021pertussisinitiative",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "955-965",
+    "title": "中国百日咳行动计划专家共识",
+    "type": "article-journal",
+    "volume": "42"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112150-20210308-00230",
+    "PMID": "33874698",
+    "author": [
+      {
+        "literal": "中华预防医学会"
+      },
+      {
+        "literal": "中华预防医学会疫苗与免疫分会"
+      }
+    ],
+    "container-title": "中华预防医学杂志",
+    "id": "cpma2021pertussisinitiativeprev",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "709-719",
+    "title": "中国百日咳行动计划专家共识",
+    "type": "article-journal",
+    "volume": "55"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112137-20240124-00179",
+    "PMID": "38637166",
+    "author": [
+      {
+        "literal": "中华医学会感染病学分会儿科感染学组"
+      },
+      {
+        "literal": "国家卫生健康委能力建设和继续教育儿科专委会感染组"
+      },
+      {
+        "literal": "中国临床实践指南联盟方法学专委会"
+      },
+      {
+        "literal": "国家儿童医学中心（上海）"
+      },
+      {
+        "literal": "国家传染病医学中心"
+      }
+    ],
+    "container-title": "中华医学杂志",
+    "id": "cma2024pertussisguideline",
+    "issue": "15",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "1258-1279",
+    "title": "中国百日咳诊疗与预防指南（2024版）",
+    "type": "article-journal",
+    "volume": "104"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112338-20220825-00737",
+    "PMID": "36942347",
+    "author": [
+      {
+        "family": "张梦"
+      },
+      {
+        "family": "吴丹"
+      },
+      {
+        "family": "李艺星"
+      },
+      {
+        "family": "郑徽"
+      },
+      {
+        "family": "尹遵栋"
+      },
+      {
+        "family": "梁晓峰"
+      }
+    ],
+    "container-title": "中华流行病学杂志",
+    "id": "zhang2023pertussischallenges",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "page": "491-497",
+    "title": "全球百日咳防控面临的挑战",
+    "type": "article-journal",
+    "volume": "44"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112150-20250701-00615",
+    "PMID": "42331536",
+    "author": [
+      {
+        "literal": "中华预防医学会百日咳防控工作委员会"
+      }
+    ],
+    "container-title": "中华预防医学杂志",
+    "id": "cpi2026severeinfants",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "947-951",
+    "title": "婴幼儿百日咳重症与死亡情况及相关研究进展",
+    "type": "article-journal",
+    "volume": "60"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112150-20250918-00907",
+    "PMID": "42331537",
+    "author": [
+      {
+        "family": "郑徽"
+      },
+      {
+        "family": "陶泽新"
+      },
+      {
+        "family": "吴丹"
+      },
+      {
+        "family": "马霄"
+      },
+      {
+        "family": "王丽婵"
+      },
+      {
+        "family": "姚开虎"
+      },
+      {
+        "family": "邵祝军"
+      },
+      {
+        "family": "尹遵栋"
+      },
+      {
+        "family": "徐爱强"
+      }
+    ],
+    "container-title": "中华预防医学杂志",
+    "id": "zheng2026pertussisvaccines",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "952-960",
+    "title": "含百日咳成分疫苗研发及其免疫策略研究进展",
+    "type": "article-journal",
+    "volume": "60"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112137-20231107-01030",
+    "PMID": "38644294",
+    "author": [
+      {
+        "family": "康利民"
+      },
+      {
+        "family": "米荣"
+      },
+      {
+        "family": "崔小岱"
+      },
+      {
+        "family": "伏瑾"
+      },
+      {
+        "family": "王文鹏"
+      },
+      {
+        "family": "李莉"
+      },
+      {
+        "family": "李铁耕"
+      },
+      {
+        "family": "王晓颖"
+      },
+      {
+        "family": "肖飞"
+      },
+      {
+        "family": "侯新琳"
+      }
+    ],
+    "container-title": "中华医学杂志",
+    "id": "kang2024infantpertussis",
+    "issue": "16",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "1422-1425",
+    "title": "3月龄以下百日咳住院患儿临床特征分析",
+    "type": "article-journal",
+    "volume": "104"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112338-20250723-00518",
+    "PMID": "41765664",
+    "author": [
+      {
+        "family": "邓佩佩"
+      },
+      {
+        "family": "王婷婷"
+      },
+      {
+        "family": "屈佰莉"
+      },
+      {
+        "family": "刘雨阳"
+      },
+      {
+        "family": "秦家碧"
+      }
+    ],
+    "container-title": "中华流行病学杂志",
+    "id": "deng2026hunanpertussis",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "244-250",
+    "title": "2019-2023年湖南省百日咳疫情流行特征分析",
+    "type": "article-journal",
+    "volume": "47"
+  },
+  {
+    "DOI": "10.3760/cma.j.cn112150-20250620-00568",
+    "PMID": "42128679",
+    "author": [
+      {
+        "family": "齐俊鹏"
+      },
+      {
+        "family": "陈强"
+      },
+      {
+        "family": "许燕"
+      },
+      {
+        "family": "李梅"
+      },
+      {
+        "family": "汪志国"
+      },
+      {
+        "family": "霍翔"
+      }
+    ],
+    "container-title": "中华预防医学杂志",
+    "id": "qi2026childpertussisve",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "742-747",
+    "title": "基于病例对照研究的4月龄至6岁儿童含无细胞百日咳成分疫苗保护效果评价",
+    "type": "article-journal",
+    "volume": "60"
+  },
+  {
+    "DOI": "10.1001/jamanetworkopen.2026.22211",
+    "PMID": "42496978",
+    "author": [
+      {
+        "family": "Labe",
+        "given": "Pauline"
+      },
+      {
+        "family": "Meunier",
+        "given": "Alexandre"
+      },
+      {
+        "family": "Leroux",
+        "given": "Pauline"
+      },
+      {
+        "family": "Sadi",
+        "given": "Mirko"
+      },
+      {
+        "family": "Rodrigues",
+        "given": "Carla"
+      },
+      {
+        "family": "Bouchez",
+        "given": "Valerie"
+      },
+      {
+        "family": "Grimaud",
+        "given": "Marion"
+      },
+      {
+        "family": "Brisse",
+        "given": "Sylvain"
+      },
+      {
+        "family": "Cohen",
+        "given": "Jérémie F"
+      },
+      {
+        "family": "Toubiana",
+        "given": "Julie"
+      }
+    ],
+    "container-title": "JAMA Network Open",
+    "id": "labe2026severe",
+    "issue": "7",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "e2622211",
+    "title": "Variability in the diagnostic criteria for severe pertussis: A systematic review",
+    "title-short": "Variability in the diagnostic criteria for severe pertussis",
+    "type": "article-journal",
+    "volume": "9"
+  },
+  {
+    "DOI": "10.1016/j.vaccine.2026.128567",
+    "PMID": "41967186",
+    "author": [
+      {
+        "family": "Brown",
+        "given": "Nicole E"
+      },
+      {
+        "family": "Pawloski",
+        "given": "Lucia C"
+      },
+      {
+        "family": "Winter",
+        "given": "Kathleen"
+      },
+      {
+        "family": "Harriman",
+        "given": "Kathleen"
+      },
+      {
+        "family": "Ahmed",
+        "given": "Sana"
+      },
+      {
+        "family": "Dallmeyer",
+        "given": "Lisa"
+      },
+      {
+        "family": "Williams",
+        "given": "Margaret M"
+      },
+      {
+        "family": "Cassiday",
+        "given": "Pamela K"
+      },
+      {
+        "family": "Tondella",
+        "given": "M Lucia"
+      },
+      {
+        "family": "Weil",
+        "given": "Lauren M"
+      },
+      {
+        "family": "Acosta",
+        "given": "Anna M"
+      },
+      {
+        "family": "Skoff",
+        "given": "Tami H"
+      },
+      {
+        "literal": "Pertussis Study Work Group"
+      }
+    ],
+    "container-title": "Vaccine",
+    "id": "brown2026asymptomatic",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "128567",
+    "title": "Longitudinal assessment of asymptomatic infection of Bordetella pertussis among pertussis acellular vaccinated adolescents",
+    "type": "article-journal",
+    "volume": "81"
+  },
+  {
+    "DOI": "10.1016/s0264-410x(98)00227-8",
+    "PMID": "9796042",
+    "author": [
+      {
+        "family": "Storsaeter",
+        "given": "J"
+      },
+      {
+        "family": "Hallander",
+        "given": "H O"
+      },
+      {
+        "family": "Gustafsson",
+        "given": "L"
+      },
+      {
+        "family": "Olin",
+        "given": "P"
+      }
+    ],
+    "container-title": "Vaccine",
+    "id": "storsaeter1998householdantibodies",
+    "issue": "20",
+    "issued": {
+      "date-parts": [
+        [
+          1998
+        ]
+      ]
+    },
+    "page": "1907-1916",
+    "title": "Levels of anti-pertussis antibodies related to protection after household exposure to Bordetella pertussis",
+    "type": "article-journal",
+    "volume": "16"
+  },
+  {
+    "URL": "https://www.nhc.gov.cn/ylyjs/gzdt/202312/7553bd72c9934f4ca72327b361d111be.shtml",
+    "author": [
+      {
+        "literal": "国家卫生健康委办公厅"
+      },
+      {
+        "literal": "国家中医药局综合司"
+      }
+    ],
+    "id": "nhc2023pertussisprotocol",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12
+        ]
+      ]
+    },
+    "note": "《关于印发鼠疫等传染病诊疗方案（2023年版）的通知》附件6，国卫办医急函〔2023〕482号",
+    "title": "百日咳诊疗方案（2023年版）",
+    "type": ""
+  },
+  {
+    "URL": "https://www.ndcpa.gov.cn/jbkzzx/c100014/common/content/content_1794296609501982720.html",
+    "author": [
+      {
+        "literal": "国家疾控局综合司"
+      },
+      {
+        "literal": "国家卫生健康委办公厅"
+      }
+    ],
+    "id": "ndcpa2024pertussiscontrol",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "note": "国疾控综传防发〔2024〕6号",
+    "title": "关于印发百日咳防控方案（2024年版）的通知",
+    "type": ""
+  },
+  {
+    "URL": "https://www.cdc.gov/pertussis/php/laboratories/index.html",
+    "author": [
+      {
+        "literal": "Centers for Disease Control and Prevention"
+      }
+    ],
+    "id": "cdc2026labpertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6
+        ]
+      ]
+    },
+    "title": "Laboratory testing for pertussis",
+    "type": ""
+  },
+  {
+    "author": [
+      {
+        "literal": "GlobalID2"
+      }
+    ],
+    "id": "globalid2026pertussissnapshot",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "chinese",
+    "note": "第二章注明各分析所用的原始监测机构与资料版本",
+    "publisher": "研究数据集，2026年11月23日冻结版本",
+    "title": "百日咳跨国监测资料：作者汇集的数据库快照",
+    "type": ""
+  },
+  {
+    "URL": "https://atlas.ecdc.europa.eu/public/index.aspx/?Dataset=27&HealthTopic=38",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          23
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "European Centre for Disease Prevention and Control"
+      }
+    ],
+    "id": "ecdc2026ageatlas",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "Historical indicators: Distribution by age (seven age groups, percentages) and Reported cases (all ages). Counts for four age groups were extracted separately on 23 November 2026",
+    "title": "Surveillance atlas of infectious diseases: pertussis",
+    "title-short": "Surveillance atlas of infectious diseases",
+    "type": ""
+  },
+  {
+    "URL": "https://data.cdc.gov.tw/dataset/aagstable-pertussis",
+    "author": [
+      {
+        "literal": "衛生福利部疾病管制署"
+      }
+    ],
+    "id": "taiwancdc2026pertussisage",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "chinese",
+    "note": "開放資料，2026年11月23日查閱",
+    "title": "百日咳依發病日統計之確定病例資料",
+    "type": ""
+  },
+  {
+    "URL": "http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sinannet/cnv/coquebr.def",
+    "author": [
+      {
+        "literal": "Ministério da Saúde, Brasil"
+      }
+    ],
+    "id": "brazil2026sinanpertussis",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "SINAN Net, confirmed pertussis notifications by year, age group and place of residence",
+    "title": "Coqueluche: Casos confirmados notificados no sistema de informação de agravos de notificação, brasil",
+    "title-short": "Coqueluche",
+    "type": ""
+  },
+  {
+    "DOI": "10.3389/fpubh.2026.1807398",
+    "PMID": "42317980",
+    "author": [
+      {
+        "family": "Meng",
+        "given": "L."
+      },
+      {
+        "family": "Yu",
+        "given": "Y."
+      },
+      {
+        "family": "Lu",
+        "given": "F."
+      },
+      {
+        "family": "Gao",
+        "given": "S."
+      },
+      {
+        "family": "Wu",
+        "given": "J."
+      },
+      {
+        "family": "Zhang",
+        "given": "Z."
+      }
+    ],
+    "container-title": "Frontiers in Public Health",
+    "id": "meng2026globalsero",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "1807398",
+    "title": "Global seroepidemiology of pertussis: A systematic review and meta-analysis",
+    "title-short": "Global seroepidemiology of pertussis",
+    "type": "article-journal",
+    "volume": "14"
+  },
+  {
+    "DOI": "10.1016/j.jinf.2026.106708",
+    "PMID": "41759747",
+    "author": [
+      {
+        "family": "Ma",
+        "given": "Qin-Yi"
+      },
+      {
+        "family": "Li",
+        "given": "Tong"
+      },
+      {
+        "family": "Gong",
+        "given": "Shuo"
+      },
+      {
+        "family": "Li",
+        "given": "Jialing"
+      },
+      {
+        "family": "Wei",
+        "given": "Yongyue"
+      },
+      {
+        "family": "Hao",
+        "given": "Yuantao"
+      }
+    ],
+    "container-title": "Journal of Infection",
+    "id": "ma2026globalsero",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "106708",
+    "title": "A global systematic literature review of Bordetella pertussis anti-PT IgG seroprevalence 2010 to 2023",
+    "type": "article-journal",
+    "volume": "92"
+  },
+  {
+    "DOI": "10.1016/j.jiph.2025.102901",
+    "PMID": "40763454",
+    "author": [
+      {
+        "family": "Tsai",
+        "given": "M. H."
+      },
+      {
+        "family": "Chen",
+        "given": "C. J."
+      },
+      {
+        "family": "Yang",
+        "given": "L. Y."
+      },
+      {
+        "family": "Pan",
+        "given": "Y. B."
+      },
+      {
+        "family": "Shih",
+        "given": "H. J."
+      },
+      {
+        "family": "Chen",
+        "given": "C. L."
+      },
+      {
+        "family": "Chiu",
+        "given": "C. H."
+      }
+    ],
+    "container-title": "Journal of Infection and Public Health",
+    "id": "tsai2025taiwanolder",
+    "issue": "11",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "102901",
+    "title": "Under-estimated burden of pertussis among middle and older-aged adults: A longitudinal seroepidemiological study in taiwan during 2014–2020",
+    "title-short": "Under-estimated burden of pertussis among middle and older-aged adults",
+    "type": "article-journal",
+    "volume": "18"
+  },
+  {
+    "DOI": "10.19914/j.CJVI.2022023",
+    "URL": "https://www.sinomed.ac.cn/zh/detail.do?ui=2022214545",
+    "author": [
+      {
+        "family": "朱瑶"
+      },
+      {
+        "family": "何寒青"
+      },
+      {
+        "family": "唐学雯"
+      },
+      {
+        "family": "周洋"
+      }
+    ],
+    "container-title": "中国疫苗和免疫",
+    "id": "zhu2022chinaseroreview",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "page": "115-120",
+    "title": "中国人群百日咳血清流行病学研究系统评价",
+    "type": "article-journal",
+    "volume": "28"
+  },
+  {
+    "DOI": "10.1080/21645515.2024.2341454",
+    "PMCID": "PMC11067989",
+    "PMID": "38695296",
+    "author": [
+      {
+        "family": "Zhu",
+        "given": "Yao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Wanting"
+      },
+      {
+        "family": "Hu",
+        "given": "Jie"
+      },
+      {
+        "family": "Luo",
+        "given": "Shuying"
+      },
+      {
+        "family": "Zhou",
+        "given": "Yang"
+      },
+      {
+        "family": "Tang",
+        "given": "Xuewen"
+      },
+      {
+        "family": "Yan",
+        "given": "Rui"
+      },
+      {
+        "family": "Deng",
+        "given": "Xuan"
+      },
+      {
+        "family": "He",
+        "given": "Hanqing"
+      }
+    ],
+    "container-title": "Human Vaccines & Immunotherapeutics",
+    "id": "zhu2024chinaserometa",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "2341454",
+    "title": "Seroprevalence of IgG antibodies against pertussis toxin in the chinese population: A systematic review and meta-analysis",
+    "title-short": "Seroprevalence of IgG antibodies against pertussis toxin in the chinese population",
+    "type": "article-journal",
+    "volume": "20"
+  },
+  {
+    "DOI": "10.3967/bes2024.069",
+    "PMID": "38988113",
+    "author": [
+      {
+        "family": "Liang",
+        "given": "L."
+      },
+      {
+        "family": "Deng",
+        "given": "Q. Y."
+      },
+      {
+        "family": "Deng",
+        "given": "L. L."
+      },
+      {
+        "family": "Wei",
+        "given": "J. H."
+      },
+      {
+        "family": "Chen",
+        "given": "S. Y."
+      },
+      {
+        "family": "Wei",
+        "given": "Y. Z."
+      },
+      {
+        "family": "Ma",
+        "given": "Y. Y."
+      },
+      {
+        "family": "Qin",
+        "given": "Y."
+      },
+      {
+        "family": "Liu",
+        "given": "W."
+      }
+    ],
+    "container-title": "Biomedical and Environmental Sciences",
+    "id": "liang2024guangxiserosurvey",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "page": "628-638",
+    "title": "Antibody levels and infection status of pertussis in the population under pertussis resurgence in guangxi in 2018: A cross-sectional survey",
+    "title-short": "Antibody levels and infection status of pertussis in the population under pertussis resurgence in guangxi in 2018",
+    "type": "article-journal",
+    "volume": "37"
+  },
+  {
+    "DOI": "10.1186/s12879-025-11802-9",
+    "PMID": "41136990",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Yan"
+      },
+      {
+        "family": "Li",
+        "given": "Manshi"
+      },
+      {
+        "family": "Feng",
+        "given": "Lei"
+      },
+      {
+        "family": "Tao",
+        "given": "Zexin"
+      },
+      {
+        "family": "Yuan",
+        "given": "Xinyu"
+      },
+      {
+        "family": "Liu",
+        "given": "Guifang"
+      },
+      {
+        "family": "Xu",
+        "given": "Aiqiang"
+      },
+      {
+        "family": "Zhang",
+        "given": "Li"
+      }
+    ],
+    "container-title": "BMC Infectious Diseases",
+    "id": "zhang2025shandongserial",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "1404",
+    "title": "Correlation analysis between positivity rate of immunoglobulin g antibodies against pertussis toxin among community-based populations and reported pertussis incidence in shandong, china: A seven-year seroepidemiological study",
+    "title-short": "Correlation analysis between positivity rate of immunoglobulin g antibodies against pertussis toxin among community-based populations and reported pertussis incidence in shandong, china",
+    "type": "article-journal",
+    "volume": "25"
+  },
+  {
+    "DOI": "10.3390/vaccines10060872",
+    "PMID": "35746480",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Zhiyun"
+      },
+      {
+        "family": "Pang",
+        "given": "Jie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxiao"
+      },
+      {
+        "family": "Ding",
+        "given": "Yiwei"
+      },
+      {
+        "family": "Chen",
+        "given": "Ning"
+      },
+      {
+        "family": "Zhang",
+        "given": "Nan"
+      },
+      {
+        "family": "He",
+        "given": "Qiushui"
+      },
+      {
+        "family": "Berkowska",
+        "given": "Magdalena A."
+      }
+    ],
+    "container-title": "Vaccines",
+    "id": "chen2022beijingserial",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "page": "872",
+    "title": "Seroprevalence of pertussis in adults at childbearing age pre- and post- COVID-19 in beijing, china",
+    "type": "article-journal",
+    "volume": "10"
+  },
+  {
+    "URL": "https://www.sinomed.ac.cn/zh/detail.do?ui=2026293908",
+    "author": [
+      {
+        "literal": "许燕"
+      },
+      {
+        "literal": "陈强"
+      },
+      {
+        "literal": "秦思"
+      },
+      {
+        "literal": "吴昀"
+      },
+      {
+        "literal": "李梅"
+      },
+      {
+        "literal": "孙翔"
+      },
+      {
+        "literal": "汪志国"
+      }
+    ],
+    "container-title": "中国疫苗和免疫",
+    "id": "xu2026jiangsuserosurvey",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "64-70",
+    "title": "2023-2024年江苏省健康人群百日咳毒素IgG抗体水平调查",
+    "type": "article-journal",
+    "volume": "32"
+  },
+  {
+    "URL": "https://www.sinomed.ac.cn/zh/detail.do?ui=2026214959",
+    "author": [
+      {
+        "literal": "李晓梅"
+      },
+      {
+        "literal": "李娟"
+      },
+      {
+        "literal": "潘静彬"
+      },
+      {
+        "literal": "赵丹"
+      },
+      {
+        "literal": "周涛"
+      },
+      {
+        "literal": "李子昂"
+      },
+      {
+        "literal": "马莹"
+      },
+      {
+        "literal": "李平"
+      },
+      {
+        "literal": "魏来"
+      },
+      {
+        "literal": "索罗丹"
+      },
+      {
+        "literal": "王怡婷"
+      },
+      {
+        "literal": "董梅"
+      },
+      {
+        "literal": "卢莉"
+      }
+    ],
+    "container-title": "中国疫苗和免疫",
+    "id": "li2025beijingserosurvey",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "701-706",
+    "title": "2024年9月－2025年2月北京市健康人群百日咳毒素IgG抗体水平调查",
+    "type": "article-journal",
+    "volume": "31"
+  },
+  {
+    "DOI": "10.34874/PRSM.mjph-vol2iss1.27142",
+    "author": [
+      {
+        "family": "Zinoune",
+        "given": "Meryem"
+      },
+      {
+        "family": "Fellah",
+        "given": "Hassan"
+      },
+      {
+        "family": "Benlabsir",
+        "given": "Chaimaa"
+      },
+      {
+        "family": "Ben Abdelkrim Filali",
+        "given": "Chaimaa"
+      },
+      {
+        "family": "Katfy",
+        "given": "Khalid"
+      },
+      {
+        "family": "Maaloum",
+        "given": "Fakhereddine"
+      },
+      {
+        "family": "Zerouali",
+        "given": "Khalid"
+      }
+    ],
+    "container-title": "Moroccan Journal of Public Health",
+    "id": "zinoune2021casablanca",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "page": "66-73",
+    "title": "Seroprevalence of antibodies anti-pertussis toxins of bordetella pertussis in blood donors in casablanca, morocco",
+    "type": "article-journal",
+    "volume": "2"
+  },
+  {
+    "URL": "https://www.fhi.no/sm/smittevernhandboka/sykdommer-a-a/kikhoste-pertussis/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "Folkehelseinstituttet"
+      }
+    ],
+    "id": "fhi2024pertussishandbook",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          16
+        ]
+      ]
+    },
+    "note": "Forekomst i Norge and Meldings- og varslingsplikt for kikhoste: historical notification coverage and current notification criteria.",
+    "title": "Kikhoste (pertussis) – håndbok for helsepersonell",
+    "type": ""
+  },
+  {
+    "DOI": "10.1016/j.vaccine.2011.11.065",
+    "PMID": "22119924",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3246080/",
+    "author": [
+      {
+        "family": "Lavine",
+        "given": "Jennie S."
+      },
+      {
+        "family": "Bjørnstad",
+        "given": "Ottar N."
+      },
+      {
+        "dropping-particle": "de",
+        "family": "Blasio",
+        "given": "Birgitte Freiesleben"
+      },
+      {
+        "family": "Storsaeter",
+        "given": "Jann"
+      }
+    ],
+    "container-title": "Vaccine",
+    "id": "lavine2012pertussisimmunity",
+    "issue": "3",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "page": "544-551",
+    "title": "Short-lived immunity against pertussis, age-specific routes of transmission, and the utility of a teenage booster vaccine",
+    "type": "article-journal",
+    "volume": "30"
+  },
+  {
+    "URL": "https://dportal.kdca.go.kr/pot/ii/sttyInftnsds/sttyInftnsds.do?icdCd=NB0010",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "질병관리청"
+      }
+    ],
+    "id": "kdca2024pertussisdefinition",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "language": "korean",
+    "note": "Official pertussis reporting criteria, updated 2024-07-19; reportable classifications include confirmed and suspected cases.",
+    "title": "백일해: 진단 신고 기준",
+    "title-short": "백일해",
+    "type": ""
+  },
+  {
+    "URL": "https://www.ndcpa.gov.cn/jbkzzx/c100016/common/list.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "国家疾病预防控制局"
+      }
+    ],
+    "id": "ndcpa2026notificationportal",
+    "title": "疫情信息：全国法定传染病疫情概况",
+    "type": "webpage"
+  },
+  {
+    "URL": "https://www.chinacdc.cn/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          30
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "中国疾病预防控制中心"
+      }
+    ],
+    "id": "chinacdc2026dayinet",
+    "note": "全国分年龄年度汇总（2004—2024年）及全国和省级月度汇总（2000—2024年）；分年龄年度表由作者提供的年龄—年份汇总核定，版本日期2026-11-30。网址为发布机构主页",
+    "title": "国家传染病报告系统（大疫情网）百日咳监测汇总资料",
+    "type": ""
+  },
+  {
+    "URL": "https://id-info.jihs.go.jp/surveillance/idss/target-diseases/pertussis/index.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "国立健康危機管理研究機構"
+      }
+    ],
+    "id": "jihs2026pertussisportal",
+    "language": "ja-JP",
+    "title": "感染症発生動向調査で届け出られた百日咳の動向について",
+    "type": "webpage"
+  },
+  {
+    "URL": "https://www.gov.uk/government/collections/pertussis-guidance-data-and-analysis",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "UK Health Security Agency"
+      }
+    ],
+    "id": "ukhsa2026pertussisdata",
+    "title": "Pertussis: Guidance, data and analysis",
+    "title-short": "Pertussis",
+    "type": "webpage"
+  },
+  {
+    "URL": "https://www.ecdc.europa.eu/en/publications-and-data/monitoring/weekly-threats-reports",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "European Centre for Disease Prevention and Control"
+      }
+    ],
+    "id": "ecdc2026weeklythreats",
+    "title": "Weekly threats reports (CDTR) archive",
+    "type": "webpage"
+  },
+  {
+    "URL": "https://github.com/xmusphlkg/pertussis-genomic-transmission-public/tree/4a008eb",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          25
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "xmusphlkg"
+      }
+    ],
+    "id": "li2026globalfixedtree",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "Pertussis public archive accessibility: Data and reproducibility",
+    "title-short": "Pertussis public archive accessibility",
+    "type": "",
+    "version": "4a008eb"
+  },
+  {
+    "DOI": "10.1186/s40249-025-01355-z",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Kangguo"
+      },
+      {
+        "family": "Wu",
+        "given": "Jiadong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ruixin"
+      },
+      {
+        "family": "Xie",
+        "given": "Yulun"
+      },
+      {
+        "family": "Zhou",
+        "given": "Zecheng"
+      },
+      {
+        "family": "Yin",
+        "given": "Qi"
+      },
+      {
+        "family": "Chen",
+        "given": "Qi"
+      },
+      {
+        "family": "Rui",
+        "given": "Jia"
+      },
+      {
+        "family": "Guan",
+        "given": "Xuhua"
+      },
+      {
+        "family": "Zhao",
+        "given": "Zeyu"
+      },
+      {
+        "family": "Chen",
+        "given": "Tianmu"
+      }
+    ],
+    "container-title": "Infectious Diseases of Poverty",
+    "id": "li2025adultburden",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "page": "85",
+    "title": "Global, regional, and national burdens of pertussis among adults: A systematic analysis of age-specific trends using Global Burden of Diseases 2021 data",
+    "title-short": "Global, regional, and national burdens of pertussis among adults",
+    "type": "article-journal",
+    "volume": "14"
+  },
+  {
+    "DOI": "10.1016/j.jinf.2026.106747",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Kangguo"
+      },
+      {
+        "family": "Luo",
+        "given": "Kaiwei"
+      },
+      {
+        "family": "Chen",
+        "given": "Tianmu"
+      }
+    ],
+    "container-title": "Journal of Infection",
+    "id": "li2026discrepancies",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "page": "106747",
+    "title": "Discrepancies in incidence and age distribution of Bordetella pertussis: A comparison of Global Burden of Disease estimates and national surveillance data",
+    "title-short": "Discrepancies in incidence and age distribution of Bordetella pertussis",
+    "type": "article-journal",
+    "volume": "92"
+  },
+  {
+    "DOI": "10.1016/j.vaccine.2012.06.026",
+    "author": [
+      {
+        "family": "Rozenbaum",
+        "given": "Mark H."
+      },
+      {
+        "family": "De Cao",
+        "given": "Elisabetta"
+      },
+      {
+        "family": "Postma",
+        "given": "Maarten J."
+      }
+    ],
+    "container-title": "Vaccine",
+    "id": "rozenbaum2012booster",
+    "issue": "50",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "page": "7327-7331",
+    "title": "Cost-effectiveness of pertussis booster vaccination in the Netherlands",
+    "type": "article-journal",
+    "volume": "30"
+  },
+  {
+    "DOI": "10.1126/science.1194134",
+    "PMID": "21071671",
+    "author": [
+      {
+        "family": "Rohani",
+        "given": "Pejman"
+      },
+      {
+        "family": "Zhong",
+        "given": "Xue"
+      },
+      {
+        "family": "King",
+        "given": "Aaron A."
+      }
+    ],
+    "container-title": "Science",
+    "id": "rohani2010contact",
+    "issue": "6006",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "page": "982-985",
+    "title": "Contact network structure explains the changing epidemiology of pertussis",
+    "type": "article-journal",
+    "volume": "330"
+  },
+  {
+    "DOI": "10.2807/1560-7917.es.2026.31.15.2500919",
+    "author": [
+      {
+        "dropping-particle": "van",
+        "family": "Roon",
+        "given": "Annika"
+      },
+      {
+        "dropping-particle": "van",
+        "family": "Meijeren",
+        "given": "Dimphey"
+      },
+      {
+        "dropping-particle": "de",
+        "family": "Gier",
+        "given": "Brechje"
+      },
+      {
+        "dropping-particle": "te",
+        "family": "Wierik",
+        "given": "Margreet"
+      },
+      {
+        "dropping-particle": "de",
+        "family": "Melker",
+        "given": "Hester"
+      }
+    ],
+    "container-title": "Eurosurveillance",
+    "id": "van2026surveillance",
+    "issue": "15",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "PMID: 42141889",
+    "page": "2500919",
+    "title": "Surveillance and vaccine effectiveness of pertussis, the netherlands, 2012 to 2024, with an unprecedented surge in 2023 and 2024",
+    "type": "article-journal",
+    "volume": "31"
+  },
+  {
+    "DOI": "10.1186/s12879-019-4563-5",
+    "author": [
+      {
+        "dropping-particle": "van der",
+        "family": "Maas",
+        "given": "Nicoline A. T."
+      },
+      {
+        "family": "Sanders",
+        "given": "Elisabeth A. M."
+      },
+      {
+        "family": "Versteegh",
+        "given": "Florens G. A."
+      },
+      {
+        "family": "Baauw",
+        "given": "Albertine"
+      },
+      {
+        "family": "Westerhof",
+        "given": "Anneke"
+      },
+      {
+        "dropping-particle": "de",
+        "family": "Melker",
+        "given": "Hester E."
+      }
+    ],
+    "container-title": "BMC Infectious Diseases",
+    "id": "van2019hospitalizations",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "note": "PMID: 31664950",
+    "page": "919",
+    "title": "Pertussis hospitalizations among term and preterm infants: Clinical course and vaccine effectiveness",
+    "title-short": "Pertussis hospitalizations among term and preterm infants",
+    "type": "article-journal",
+    "volume": "19"
+  },
+  {
+    "DOI": "10.1017/S095026881400260X",
+    "author": [
+      {
+        "family": "Huang",
+        "given": "Haitao"
+      },
+      {
+        "family": "Zhu",
+        "given": "Tao"
+      },
+      {
+        "family": "Gao",
+        "given": "Chun"
+      },
+      {
+        "family": "Gao",
+        "given": "Zhigang"
+      },
+      {
+        "family": "Liu",
+        "given": "Yong"
+      },
+      {
+        "family": "Ding",
+        "given": "Yaxing"
+      },
+      {
+        "family": "Sun",
+        "given": "Jing"
+      },
+      {
+        "family": "Ha",
+        "given": "Liping"
+      },
+      {
+        "family": "Wang",
+        "given": "Wei"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ying"
+      }
+    ],
+    "container-title": "Epidemiology and Infection",
+    "id": "huang2015tianjin_active",
+    "issue": "9",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "note": "PMID: 25286969",
+    "page": "1950-1956",
+    "title": "Epidemiological features of pertussis resurgence based on community populations with high vaccination coverage in china",
+    "type": "article-journal",
+    "volume": "143"
+  },
+  {
+    "DOI": "10.2807/1560-7917.ES.2021.26.4.1900762",
+    "author": [
+      {
+        "family": "Merdrignac",
+        "given": "Léa"
+      },
+      {
+        "family": "Aı̈t El Belghiti",
+        "given": "Fatima"
+      },
+      {
+        "family": "Pandolfi",
+        "given": "Elisabetta"
+      },
+      {
+        "family": "Jané",
+        "given": "Mireia"
+      },
+      {
+        "family": "Murphy",
+        "given": "Joanne"
+      },
+      {
+        "family": "Fabiánová",
+        "given": "Katarı́na"
+      },
+      {
+        "family": "Jančoriene",
+        "given": "Ligita"
+      },
+      {
+        "literal": "PERTINENT Group"
+      },
+      {
+        "family": "Valenciano",
+        "given": "Marta"
+      },
+      {
+        "family": "Moren",
+        "given": "Alain"
+      }
+    ],
+    "container-title": "Eurosurveillance",
+    "id": "merdrignac2021pertinent",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "note": "PMID: 33509338",
+    "page": "1900762",
+    "title": "Incidence and severity of pertussis hospitalisations in infants aged less than 1 year in 37 hospitals of six EU/EEA countries, results of PERTINENT sentinel pilot surveillance system, December 2015 to December 2018",
+    "type": "article-journal",
+    "volume": "26"
+  },
+  {
+    "DOI": "10.1097/INF.0000000000001698",
+    "author": [
+      {
+        "family": "Schielke",
+        "given": "Anika"
+      },
+      {
+        "family": "Takla",
+        "given": "Anja"
+      },
+      {
+        "dropping-particle": "von",
+        "family": "Kries",
+        "given": "Rüdiger"
+      },
+      {
+        "family": "Wichmann",
+        "given": "Ole"
+      },
+      {
+        "family": "Hellenbrand",
+        "given": "Wiebke"
+      }
+    ],
+    "container-title": "The Pediatric Infectious Disease Journal",
+    "id": "schielke2018germany",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "page": "119-125",
+    "title": "Marked underreporting of pertussis requiring hospitalization in infants as estimated by capture–recapture methodology, Germany, 2013–2015",
+    "type": "article-journal",
+    "volume": "37"
+  },
+  {
+    "DOI": "10.1371/journal.pone.0195984",
+    "author": [
+      {
+        "family": "Crowcroft",
+        "given": "Natasha S."
+      },
+      {
+        "family": "Johnson",
+        "given": "Caitlin"
+      },
+      {
+        "family": "Chen",
+        "given": "Cynthia"
+      },
+      {
+        "family": "Li",
+        "given": "Ye"
+      },
+      {
+        "family": "Marchand-Austin",
+        "given": "Alex"
+      },
+      {
+        "family": "Bolotin",
+        "given": "Shelly"
+      },
+      {
+        "family": "Schwartz",
+        "given": "Kevin"
+      },
+      {
+        "family": "Deeks",
+        "given": "Shelley L."
+      },
+      {
+        "family": "Jamieson",
+        "given": "Frances B."
+      },
+      {
+        "family": "Drews",
+        "given": "Steven"
+      },
+      {
+        "family": "Kwong",
+        "given": "Jeffrey C."
+      }
+    ],
+    "container-title": "PLoS One",
+    "id": "crowcroft2018ontario",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "page": "e0195984",
+    "title": "Under-reporting of pertussis in Ontario: A Canadian Immunization Research Network (CIRN) study using capture–recapture",
+    "title-short": "Under-reporting of pertussis in Ontario",
+    "type": "article-journal",
+    "volume": "13"
+  },
+  {
+    "DOI": "10.1016/j.vaccine.2017.06.037",
+    "author": [
+      {
+        "dropping-particle": "van der",
+        "family": "Maas",
+        "given": "Nicoline A. T."
+      },
+      {
+        "family": "Hoes",
+        "given": "Joske"
+      },
+      {
+        "family": "Sanders",
+        "given": "Elisabeth A. M."
+      },
+      {
+        "dropping-particle": "de",
+        "family": "Melker",
+        "given": "Hester E."
+      }
+    ],
+    "container-title": "Vaccine",
+    "id": "vandermaas2017capturerecapture",
+    "issue": "33",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "page": "4162-4166",
+    "title": "Severe underestimation of pertussis related hospitalizations and deaths in the Netherlands: A capture–recapture analysis",
+    "title-short": "Severe underestimation of pertussis related hospitalizations and deaths in the Netherlands",
+    "type": "article-journal",
+    "volume": "35"
+  },
+  {
+    "DOI": "10.33321/cdi.2022.46.3",
+    "author": [
+      {
+        "family": "Marshall",
+        "given": "Katherine S."
+      },
+      {
+        "family": "Quinn",
+        "given": "Helen E."
+      },
+      {
+        "family": "Pillsbury",
+        "given": "Alexis J."
+      },
+      {
+        "family": "Maguire",
+        "given": "Jane E."
+      },
+      {
+        "family": "Lucas",
+        "given": "Robyn M."
+      },
+      {
+        "family": "Dey",
+        "given": "Aditi"
+      },
+      {
+        "family": "Beard",
+        "given": "Frank H."
+      },
+      {
+        "family": "Macartney",
+        "given": "Kristine K."
+      },
+      {
+        "family": "McIntyre",
+        "given": "Peter B."
+      }
+    ],
+    "container-title": "Communicable Diseases Intelligence",
+    "id": "marshall2022australia",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "title": "Australian vaccine preventable disease epidemiological review series: Pertussis, 2013–2018",
+    "title-short": "Australian vaccine preventable disease epidemiological review series",
+    "type": "article-journal",
+    "volume": "46"
+  },
+  {
+    "DOI": "10.3389/fpubh.2025.1663885",
+    "PMCID": "PMC12668215",
+    "PMID": "41334407",
+    "author": [
+      {
+        "family": "Zheng",
+        "given": "Shuhan"
+      },
+      {
+        "family": "Luo",
+        "given": "Feng"
+      },
+      {
+        "family": "Su",
+        "given": "Ying"
+      },
+      {
+        "family": "Liu",
+        "given": "Xinyu"
+      },
+      {
+        "family": "Dai",
+        "given": "Rongrong"
+      },
+      {
+        "family": "Deng",
+        "given": "Xuan"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yao"
+      },
+      {
+        "family": "Zhou",
+        "given": "Yang"
+      },
+      {
+        "family": "He",
+        "given": "Hanqing"
+      },
+      {
+        "family": "Hua",
+        "given": "Chunzhen"
+      },
+      {
+        "family": "Zhang",
+        "given": "Hangjie"
+      }
+    ],
+    "container-title": "Frontiers in Public Health",
+    "id": "zheng2025zhejiang_icu",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "language": "en-US",
+    "page": "1663885",
+    "title": "Clinical characteristics and mortality risk factors among hospitalized infants and children with pertussis in China: A retrospective study",
+    "title-short": "Clinical characteristics and mortality risk factors among hospitalized infants and children with pertussis in China",
+    "type": "article-journal",
+    "volume": "13"
+  },
+  {
+    "DOI": "10.1007/s10096-021-04336-w",
+    "PMID": "34401957",
+    "author": [
+      {
+        "family": "Kang",
+        "given": "Limin"
+      },
+      {
+        "family": "Cui",
+        "given": "Xiaodai"
+      },
+      {
+        "family": "Fu",
+        "given": "Jin"
+      },
+      {
+        "family": "Wang",
+        "given": "Wenpeng"
+      },
+      {
+        "family": "Li",
+        "given": "Li"
+      },
+      {
+        "family": "Li",
+        "given": "Tiegeng"
+      },
+      {
+        "family": "Wang",
+        "given": "Xiaoying"
+      },
+      {
+        "family": "Xiao",
+        "given": "Fei"
+      },
+      {
+        "family": "Jia",
+        "given": "Huixue"
+      },
+      {
+        "family": "Mi",
+        "given": "Rong"
+      },
+      {
+        "family": "Hou",
+        "given": "Xinlin"
+      }
+    ],
+    "container-title": "European Journal of Clinical Microbiology & Infectious Diseases",
+    "id": "kang2022beijing_pertussis",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "language": "en-US",
+    "page": "9-20",
+    "title": "Clinical characteristics of 967 children with pertussis: A single-center analysis over an 8-year period in Beijing, China",
+    "title-short": "Clinical characteristics of 967 children with pertussis",
+    "type": "article-journal",
+    "volume": "41"
+  },
+  {
+    "DOI": "10.1186/s12887-021-02507-4",
+    "PMCID": "PMC7863367",
+    "PMID": "33546645",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Caiying"
+      },
+      {
+        "family": "Zhang",
+        "given": "Huimin"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yanlan"
+      },
+      {
+        "family": "Xu",
+        "given": "Lin"
+      },
+      {
+        "family": "Miao",
+        "given": "Min"
+      },
+      {
+        "family": "Yang",
+        "given": "Hongling"
+      },
+      {
+        "family": "Liu",
+        "given": "Yuhuan"
+      },
+      {
+        "family": "He",
+        "given": "Shuxin"
+      },
+      {
+        "family": "Pang",
+        "given": "Lin"
+      }
+    ],
+    "container-title": "BMC Pediatrics",
+    "id": "wang2021beijing_severe",
+    "issue": "1",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "language": "en-US",
+    "page": "65",
+    "title": "Analysis of clinical characteristics of severe pertussis in infants and children: A retrospective study",
+    "title-short": "Analysis of clinical characteristics of severe pertussis in infants and children",
+    "type": "article-journal",
+    "volume": "21"
+  },
+  {
+    "DOI": "10.7499/j.issn.1008-8830.2008081",
+    "PMCID": "PMC7921537",
+    "PMID": "33627207",
+    "author": [
+      {
+        "literal": "唐琦钦"
+      },
+      {
+        "literal": "甘川"
+      },
+      {
+        "literal": "吴小英"
+      },
+      {
+        "literal": "许红梅"
+      },
+      {
+        "literal": "张祯祯"
+      }
+    ],
+    "container-title": "中国当代儿科杂志",
+    "id": "tang2021chongqing_vaccine",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "language": "chinese",
+    "page": "138-142",
+    "title": "百日咳疫苗接种对婴幼儿百日咳临床表现的影响",
+    "type": "article-journal",
+    "volume": "23"
+  }
+]
