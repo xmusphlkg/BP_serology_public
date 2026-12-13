@@ -2,7 +2,7 @@
 
 Public data, mechanistic modeling code, independent dual-engine verification scripts, and standardized analytical outputs accompanying the manuscript:
 
-> **Reconstructing non-equilibrium antibody dynamics resolves hidden pertussis waves and guides dual-marker serosurveillance**
+> **Epidemic waves and childhood boosters invert pertussis antibody surveillance signals**
 
 ---
 
@@ -15,16 +15,16 @@ This self-contained repository provides the complete empirical datasets, Numba-a
 1. **Bilingual PRISMA 2020 Systematic Synthesis & Multi-Cutoff Assay Architecture (`Fig. 1`)**:
    - 5,916 raw records $\rightarrow$ 2,845 deduplicated studies $\rightarrow$ 241 global reports and 60 deduplicated Chinese quantitative serosurveys (644 age-by-cutoff strata), with blinded dual-reviewer screening ($n = 324$, $\kappa = 0.970$) and dual full-text extraction ($n = 74$, $\kappa = 0.970$).
    - 20-country, 30-cohort same-sera multi-cutoff panel ($N = 21,780$) and three-level mixed-effects probit Shapley variance decomposition.
-2. **Non-Equilibrium Cohort Filtering, Dynamic PPV Decomposition & Blinded Simulation–Recovery (`Fig. 2`, `Table 1`, `Supp. Table 9`)**:
-   - Four-channel Aumann–Shapley attribution of $\ge 100$ IU/mL seropositivity and 20-replicate zero-oracle simulation–recovery across six estimators (`E1`–`E6`), including anti-inverse-crime triple structural misspecification (`E6`).
-3. **Joint Surveillance–Serology Calibration Across China, 2010–2025 (`Fig. 3`, `Table 2`, `Supp. Tables 1–4, 10–11`)**:
-   - 30-state, 8-age-group SVEIARS–SIRWS transmission model coupled to a 163-node daily Lagrangian birth-cohort antibody filter, calibrated jointly to 192 monthly national statutory notifications ($N = 689,412$) and 150 vaccine-screened ($\ge 3$ years) exact-integer strata across 22 WHO NIBSC 06/140 pure anti-PT IgG serosurveys in 12 Chinese provinces ($N = 54,407$), across a 240-cell 5D profile-likelihood grid, with strict Leave-One-Province-Out (LOPO) validation on the 8-year Shandong Provincial CDC same-laboratory Euroimmun cohort (2017–2024, 40 $\ge 3$-year strata, $N = 9,282$).
+2. **Non-Equilibrium Cohort Filtering, Dynamic PPV Decomposition & Blinded Simulation–Recovery (`Fig. 2`, `Supp. Table 9`)**:
+   - Four-channel Aumann–Shapley attribution of $\ge 100$ IU/mL seropositivity and 20-replicate blinded simulation–recovery across six incidence estimators, including triple structural misspecification.
+3. **Joint Surveillance–Serology Calibration Across China, 2010–2025 (`Fig. 3`, `Supp. Tables 1–4, 10–11`)**:
+   - 30-state, 8-age-group SVEIARS–SIRWS transmission model coupled to a 163-node daily Lagrangian birth-cohort antibody filter, calibrated jointly to 192 monthly national statutory notifications ($N = 689,412$) and 150 vaccine-screened ($\ge 3$ years) exact-integer strata across 22 WHO NIBSC 06/140 pure anti-PT IgG serosurveys in 12 Chinese provinces ($N = 54,407$), across a 240-cell 5D profile-likelihood grid, with strict leave-one-province-out (LOPO) validation on the 8-year Shandong Provincial CDC same-laboratory Euroimmun cohort (2017–2024, 40 $\ge 3$-year strata, $N = 9,282$).
 4. **Factorial Attribution of China's 2021–2025 Age Shift, Resurgence & Collapse (`Fig. 4`, `Supp. Tables 5–6`)**:
-   - Simultaneous three-stream joint likelihood comparison (`M0`–`M4`) integrating empirical *ptxP3*-MT28 (`L1_02.07`) macrolide-resistant lineage expansion, multicenter clinical PCR testing denominators ($N = 143,400$), and held-out 2024–2025 age-specific collapse ($-93.0\%$ overall, $-94.9\%$ in 5–9-year-olds).
-5. **Out-of-Country Mechanistic Transfer & Multi-Continent External Validation (`Fig. 5`, `Table 3`, `Supp. Tables 7–8, 13–14`)**:
+   - Simultaneous three-stream joint likelihood comparison across five factorial models integrating empirical *ptxP3*-MT28 (`L1_02.07`) macrolide-resistant lineage expansion, multicenter clinical PCR testing denominators ($N = 143,400$), and held-out 2024–2025 age-specific collapse ($-93.0\%$ overall, $-94.9\%$ in 5–9-year-olds).
+5. **Out-of-Country Mechanistic Transfer & Multi-Continent External Validation (`Fig. 5`, `Table 1`, `Supp. Tables 7–8, 13–14`)**:
    - Zero-serology-refit transfer of China's 9-cell 95% confidence ridge to the Netherlands (2010–2025 RIVM notifications, PIENTER-Corona 5-wave longitudinal incidence $N = 418$, October 2024 cross-sectional serology $N = 761$, PIENTER-3 baseline $N = 4,963$, and PiCo contact diaries), held-out Yiwu active community surveillance ($N = 1.86$ million), Vancouver paired adult sera, South Korea dual-platform serology ($N = 1,374$), Norway maternal–infant cohort ($N = 581$), 5-wave official Japan JIHS/NIID NESVPD serosurveys (FY2008–FY2025, $N = 6,630$) + 2026 Week 48 IDWR collapse, and 15-country WHO JRF trajectories.
-6. **Post-2025 Childhood Booster Paradox & Prospective Dual-Marker OSSEs (`Fig. 6`, `Table 4`, `Supp. Table 12`)**:
-   - Forward 2025–2032 evaluation of China's revised DTaP schedule (2, 4, 6, 18 months + 6-year booster) and 300-trial blinded Monte Carlo evaluation across six surveillance designs (`D1`–`D5`), sample sizes $N \in \{500, 1000, 2000, 5000\}$, and a 66-regime PT-IgA / Ttx-IgG operating-boundary sweep.
+6. **Post-2025 Childhood Booster Paradox & Prospective Dual-Marker Surveillance (`Fig. 6`, `Table 2`, `Supp. Table 12`)**:
+   - Forward 2025–2032 evaluation of China's revised DTaP schedule (2, 4, 6, 18 months + 6-year booster) and 300-trial blinded Monte Carlo evaluation across six surveillance designs, sample sizes $N \in \{500, 1000, 2000, 5000\}$, and a 66-regime PT-IgA / Ttx-IgG operating-boundary sweep.
 
 ---
 
@@ -70,16 +70,17 @@ BP_serology_public/
 │   │   ├── u04_compile_results_tables.py
 │   │   └── u05_external_validation.py
 │   ├── validation_r/               # Pure Base R independent dual-engine cross-verification (79 + 88 = 167 checks)
-│   └── figures_r/                  # Publication Figure 1–6 & Supp. Fig. 1–2 ggplot2 scripts + mm-collision QA
+│   └── figures_r/                  # Publication Figure 1–6 & Supp. Fig. 1–6 ggplot2 scripts + mm-collision QA
 ├── scripts/
-│   └── build_source_data_xlsx.py   # Compiles results/Source_Data.xlsx across all panels of Main Figures 1–6
+│   ├── prepare_nc_extended_panel_data.py # Deterministic extended multi-panel plotting tables from primary datasets
+│   └── build_source_data_xlsx.py   # Compiles results/Source_Data.xlsx across all panels of Main Figs 1–6 & Supp Figs 3–6
 ├── results/
-│   ├── Source_Data.xlsx            # Complete Nature Communications Source Data workbook (Main Figures 1–6)
+│   ├── Source_Data.xlsx            # Complete Nature Communications Source Data workbook (Main Figs 1–6 & Supp Figs 3–6)
 │   ├── nc_tables/                  # Standardized English Main Tables 1–6, Supp. Tables S1–S14 & figure QA TSVs
 │   ├── nc_upgrades/                # Complete u00–u05 numerical outputs & JSON summaries
 │   └── {fusion,expansion,dynamic_burden,multicenter_burden}/
 ├── figures/
-│   └── nc_plan_a/                  # Vector (.pdf) & 450-dpi (.png) Main Figures 1–6 and Supp. Figures S1–S2
+│   └── nc_plan_a/                  # Vector (.pdf) & 450-dpi (.png) Main Figures 1–6 and Supp. Figures S1–S6
 ├── references/
 │   ├── bp_serology.bib             # Complete BibTeX & CSL-JSON bibliography
 │   └── primary_archives/           # Redistributable open-access primary data/software archives (WHO JRF, Gaasbeek 2026 Source Data, ECDC seroincidence, PHSDC)
@@ -134,8 +135,8 @@ make lit-search      # Offline PRISMA deduplication & workbook build from cached
 make lit-reconcile   # Reconcile blinded Author 1 & Author 2 extractions (kappa = 0.970)
 make nc-curate       # Curate 22 WHO-calibrated exact-integer Chinese serosurveys (150 strata, N = 54,407)
 make nc-tables       # Compile Main Tables 1–6, Supp. Tables S1–S14 & Results Compendium
-make nc-figures      # Render Main Figs 1–6 & Supp. Figs S1–S2 (.pdf + 450-dpi .png) with physical-mm QA
-make source-data     # Compile results/Source_Data.xlsx covering every panel of Main Figures 1–6
+make nc-figures      # Render Main Figs 1–6 & Supp. Figs S1–S6 (.pdf + 450-dpi .png) with physical-mm QA
+make source-data     # Compile results/Source_Data.xlsx covering every panel of Main Figs 1–6 & Supp. Figs S3–S6
 ```
 
 ### C. Full End-to-End Mechanistic Re-Estimation

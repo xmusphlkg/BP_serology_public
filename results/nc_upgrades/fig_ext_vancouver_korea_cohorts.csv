@@ -1,0 +1,14 @@
+cohort,metric_type,stratum,n_tested,value,ci95_lo,ci95_hi,unit
+"Vancouver, Canada (Reicherz 2024)",xsec_gmc_iu_ml,2021,65,6.4,4.9,8.2,IU/mL
+"Vancouver, Canada (Reicherz 2024)",xsec_gmc_iu_ml,2022,65,4.8,3.8,5.9,IU/mL
+"Vancouver, Canada (Reicherz 2024)",xsec_gmc_iu_ml,2023,65,6.5,4.9,8.5,IU/mL
+"Vancouver, Canada (Reicherz 2024)",paired_seroconv_100py,2021–22,65,4.6,1.5,10.7,/100 py
+"Vancouver, Canada (Reicherz 2024)",paired_seroconv_100py,2022–23,65,14.9,7.6,25.8,/100 py
+South Korea (Suh 2026),kit_overall_pos_pct,In-house ELISA,1252,19.6,17.5,21.9,%
+South Korea (Suh 2026),kit_overall_pos_pct,WHO Euroimmun,1021,7.6,6.2,9.4,%
+South Korea (Suh 2026),euroimmun_age_pos_pct,1–5 y,142,19.0,13.4,26.2,%
+South Korea (Suh 2026),euroimmun_age_pos_pct,6–10 y,155,5.8,3.1,10.7,%
+South Korea (Suh 2026),euroimmun_age_pos_pct,11–20 y,168,0.0,0.0,2.2,%
+South Korea (Suh 2026),euroimmun_age_pos_pct,≥21 y,556,7.7,5.8,10.2,%
+Norway (Greve-Isdahl 2025),undetectable_lt5_pct,Infants (<3 m),215,71.6,65.3,77.2,% <5 IU/mL
+Norway (Greve-Isdahl 2025),undetectable_lt5_pct,Pregnant women,366,47.5,42.5,52.7,% <5 IU/mL

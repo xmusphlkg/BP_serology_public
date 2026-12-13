@@ -376,8 +376,38 @@ class TestAumannShapleyAndQuantitativeUpgrades(unittest.TestCase):
         qa_df = pd.read_csv(qa_p, sep="\t")
         self.assertEqual(len(qa_df), 6)
         self.assertTrue(
+            (qa_df["width_mm"] > qa_df["height_mm"] * 1.5).all(),
+            f"All main figures must be wide-format landscape (>1.5:1):\n{qa_df[['figure', 'width_mm', 'height_mm']]}",
+        )
+        self.assertTrue(
             (qa_df["n_out_of_bounds"] == 0).all(),
             f"Figure text clipping or collision detected:\n{qa_df[['figure', 'n_out_of_bounds', 'oob_detail']]}",
+        )
+
+        # Verify data-driven Supplementary Figures S3-S6 and their physical-mm QA audit
+        supp_stems = [
+            "SuppFig_S3_Antibody_Kernels_Booster_Calibration",
+            "SuppFig_S4_5D_Likelihood_Slices_Cohort_Audit",
+            "SuppFig_S5_AllAge_Dynamic_PPV_AgeMatrix_Residuals",
+            "SuppFig_S6_Netherlands_Platform_PiCo_IgA_ROC",
+        ]
+        for stem in supp_stems:
+            for ext in (".pdf", ".png"):
+                fp = fig_dir / f"{stem}{ext}"
+                self.assertTrue(fp.is_file(), f"Missing NC supplementary figure: {fp}")
+                self.assertGreater(fp.stat().st_size, 20_000, f"Suspiciously small supplementary figure: {fp}")
+
+        supp_qa_p = REPO_ROOT / "results/nc_tables/nc_supp_figures_qa.tsv"
+        self.assertTrue(supp_qa_p.is_file(), "Missing supplementary physical-mm figure QA audit table!")
+        supp_qa_df = pd.read_csv(supp_qa_p, sep="\t")
+        self.assertEqual(len(supp_qa_df), 4)
+        self.assertTrue(
+            (supp_qa_df["width_mm"] > supp_qa_df["height_mm"] * 1.5).all(),
+            f"All supplementary data figures must be wide-format landscape (>1.5:1):\n{supp_qa_df[['figure', 'width_mm', 'height_mm']]}",
+        )
+        self.assertTrue(
+            (supp_qa_df["n_out_of_bounds"] == 0).all(),
+            f"Supp figure text clipping or collision detected:\n{supp_qa_df[['figure', 'n_out_of_bounds', 'oob_detail']]}",
         )
 
 

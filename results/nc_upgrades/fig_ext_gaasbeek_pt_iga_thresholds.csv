@@ -1,0 +1,9 @@
+cohort_group,cutoff_label,cutoff_iu_ml,k_positive_or_tn,n_total,metric_pct,ci95_lo_pct,ci95_hi_pct
+Community 0–5 m (mild),Community ≥1.6 IU/mL,1.6,27,36,75.0,58.93,86.25
+Community 0–5 m (mild),Hospital ≥12 IU/mL,12.0,3,36,8.33,2.87,21.83
+Community 6–11 m (mild),Community ≥1.6 IU/mL,1.6,12,26,46.15,28.76,64.54
+Community 6–11 m (mild),Hospital ≥12 IU/mL,12.0,0,26,0.0,0.0,12.87
+Clinical convalescent,Community ≥1.6 IU/mL,1.6,65,66,98.48,91.9,99.73
+Clinical convalescent,Hospital ≥12 IU/mL,12.0,45,66,68.18,56.21,78.15
+Uninfected specificity,Community ≥1.6 IU/mL,1.6,45,54,83.33,71.26,90.98
+Uninfected specificity,Hospital ≥12 IU/mL,12.0,53,54,98.15,90.23,99.67

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or curated dataset in your research, please cite our study."
-title: "Reconstructing non-equilibrium antibody dynamics resolves hidden pertussis waves and guides dual-marker serosurveillance"
+title: "Epidemic waves and childhood boosters invert pertussis antibody surveillance signals"
 type: software
 authors:
   - family-names: Li

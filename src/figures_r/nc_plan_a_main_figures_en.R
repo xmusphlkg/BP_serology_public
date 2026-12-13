@@ -1,42 +1,86 @@
 #!/usr/bin/env Rscript
 # ==============================================================================
-# Master Entry Point: Nature Communications Editorial Main Figures 1–5 & Supp S1
-# Executes:
-#   1. `src/figures_r/nc_figs_1to3_en.R` (Fig 1, Fig 2, Fig 3)
-#   2. `src/figures_r/nc_figs_4to5_en.R` (Fig 4, Fig 5)
-#   3. `src/figures_r/nc_supp_fig_s1_en.R` (Supplementary Figure S1 schematic)
-# Combines physical-millimeter clipping & pairwise text-collision QA audits for
-# the 5 main figures into `results/nc_tables/nc_all_figures_qa.tsv`.
+# Master Figure Suite Runner (Nature Communications Wide-Format Mosaic Suite)
+# Loads shared `src/figures_r/nc_figure_init.R` ONCE, executes each standalone
+# per-figure script in an isolated child environment, and writes the combined
+# physical-millimeter clipping & text-collision QA audit tables.
+#
+# Usage:
+#   Rscript src/figures_r/nc_plan_a_main_figures_en.R             # build all 12
+#   Rscript src/figures_r/nc_plan_a_main_figures_en.R fig4 fig6   # build subset
 # ==============================================================================
 
-root <- normalizePath(getwd())
+init_env <- new.env(parent = globalenv())
+sys.source("src/figures_r/nc_figure_init.R", envir = init_env)
 
-cat("=== [1/3] Rendering Refactored Main Figures 1–3 ===\n")
-sys.source(file.path(root, "src/figures_r/nc_figs_1to3_en.R"), envir = new.env(parent = globalenv()))
+main_scripts <- c(
+  fig1 = "src/figures_r/fig1_sero_architecture.R",
+  fig2 = "src/figures_r/fig2_theory_simrecovery.R",
+  fig3 = "src/figures_r/fig3_identifiability_hysteresis.R",
+  fig4 = "src/figures_r/fig4_mrbp_age_surge_collapse.R",
+  fig6 = "src/figures_r/fig6_schedule_switch_osse.R",
+  fig5 = "src/figures_r/fig5_external_validation.R"
+)
 
-cat("=== [2/4] Rendering Refactored Main Figures 4–5 ===\n")
-sys.source(file.path(root, "src/figures_r/nc_figs_4to5_en.R"), envir = new.env(parent = globalenv()))
+supp_schematic_scripts <- c(
+  supp1 = "src/figures_r/supp_fig1_prisma.R",
+  supp2 = "src/figures_r/supp_fig2_model_architecture.R"
+)
 
-cat("=== [3/4] Rendering Main Figure 6 (Independent External Validation) ===\n")
-sys.source(file.path(root, "src/figures_r/nc_fig_6_external_validation_en.R"), envir = new.env(parent = globalenv()))
+supp_data_scripts <- c(
+  supp3 = "src/figures_r/supp_fig3_antibody_kernels.R",
+  supp4 = "src/figures_r/supp_fig4_likelihood_cohort_audit.R",
+  supp5 = "src/figures_r/supp_fig5_dynamic_ppv_residuals.R",
+  supp6 = "src/figures_r/supp_fig6_netherlands_pico_roc.R"
+)
 
-cat("=== [4/5] Rendering Supplementary Figure S1 (PRISMA 2020 Flow) ===\n")
-sys.source(file.path(root, "src/figures_r/nc_supp_fig_prisma_en.R"), envir = new.env(parent = globalenv()))
+all_scripts <- c(main_scripts, supp_schematic_scripts, supp_data_scripts)
+cli_args    <- commandArgs(trailingOnly = TRUE)
 
-cat("=== [5/5] Rendering Supplementary Figure S2 (Model Architecture) ===\n")
-sys.source(file.path(root, "src/figures_r/nc_supp_fig_s1_en.R"), envir = new.env(parent = globalenv()))
+run_one <- function(key, path) {
+  cat(sprintf("=== [%s] %s ===\n", key, basename(path)))
+  ev  <- new.env(parent = init_env)
+  res <- source(path, local = ev)$value
+  if (inherits(res, "data.frame")) res else NULL
+}
 
-suppressPackageStartupMessages({
-  library(readr)
-  library(dplyr)
-})
+patch_qa_tsv <- function(tsv_path, new_rows) {
+  if (is.null(new_rows) || nrow(new_rows) == 0L || !file.exists(tsv_path)) return(invisible(NULL))
+  old <- readr::read_tsv(tsv_path, show_col_types = FALSE)
+  upd <- dplyr::bind_rows(dplyr::filter(old, !(figure %in% new_rows$figure)), new_rows)
+  ord <- match(old$figure, upd$figure)
+  upd <- upd[ord[!is.na(ord)], , drop = FALSE]
+  readr::write_tsv(upd, tsv_path)
+}
 
-qa13 <- read_tsv(file.path(root, "results/nc_tables/nc_figs_1to3_qa.tsv"), show_col_types = FALSE)
-qa45 <- read_tsv(file.path(root, "results/nc_tables/nc_figs_4to5_qa.tsv"), show_col_types = FALSE)
-qa6  <- read_tsv(file.path(root, "results/nc_tables/nc_fig_6_qa.tsv"), show_col_types = FALSE)
-qa_all <- bind_rows(qa13, qa45, qa6)
-out_qa <- file.path(root, "results/nc_tables/nc_all_figures_qa.tsv")
-write_tsv(qa_all, out_qa)
+out_main <- file.path(init_env$nc_paths$res_tab, "nc_all_figures_qa.tsv")
+out_supp <- file.path(init_env$nc_paths$res_tab, "nc_supp_figures_qa.tsv")
 
-cat(sprintf("\n=== Combined Physical-mm Geometry & Text-Collision Audit (%s) ===\n", out_qa))
-print(as.data.frame(qa_all))
+if (length(cli_args) > 0L) {
+  bad <- setdiff(cli_args, names(all_scripts))
+  if (length(bad) > 0L) stop("Unknown figure key(s): ", paste(bad, collapse = ", "))
+  res_list <- Map(run_one, cli_args, unname(all_scripts[cli_args]))
+  qa_sub   <- dplyr::bind_rows(Filter(Negate(is.null), res_list))
+  patch_qa_tsv(out_main, dplyr::filter(qa_sub, !grepl("^SuppFig_", figure)))
+  patch_qa_tsv(out_supp, dplyr::filter(qa_sub,  grepl("^SuppFig_", figure)))
+  if (nrow(qa_sub) > 0L && any(qa_sub$n_out_of_bounds > 0)) {
+    stop("Physical-mm clipping or text collision detected!")
+  }
+  quit(save = "no", status = 0)
+}
+
+qa_main <- dplyr::bind_rows(Map(run_one, names(main_scripts), main_scripts))
+for (k in names(supp_schematic_scripts)) run_one(k, supp_schematic_scripts[[k]])
+qa_supp <- dplyr::bind_rows(Map(run_one, names(supp_data_scripts), supp_data_scripts))
+
+readr::write_tsv(qa_main, out_main)
+readr::write_tsv(qa_supp, out_supp)
+
+cat(sprintf("\n=== Main Figures Physical-mm QA Audit (%s) ===\n", out_main))
+print(as.data.frame(qa_main))
+cat(sprintf("\n=== Supplementary Data Figures S3–S6 QA Audit (%s) ===\n", out_supp))
+print(as.data.frame(qa_supp))
+
+if (any(qa_main$n_out_of_bounds > 0) || any(qa_supp$n_out_of_bounds > 0)) {
+  stop("Physical-mm clipping or text collision detected! Inspect QA tables above.")
+}

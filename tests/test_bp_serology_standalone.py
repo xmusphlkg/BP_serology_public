@@ -291,6 +291,10 @@ class TestDualEngineVerificationAndFigures(unittest.TestCase):
             "nc_plan_a/Fig6_Independent_External_Validation.png",
             "nc_plan_a/SuppFig_S1_PRISMA_Flow.png",
             "nc_plan_a/SuppFig_S2_Model_Architecture.png",
+            "nc_plan_a/SuppFig_S3_Antibody_Kernels_Booster_Calibration.png",
+            "nc_plan_a/SuppFig_S4_5D_Likelihood_Slices_Cohort_Audit.png",
+            "nc_plan_a/SuppFig_S5_AllAge_Dynamic_PPV_AgeMatrix_Residuals.png",
+            "nc_plan_a/SuppFig_S6_Netherlands_Platform_PiCo_IgA_ROC.png",
         ]
         expected_pngs = list(nc_expected_pngs)
         if (paths.ROOT / "src/figures_r/ch4_sero_fusion_figures_cn.R").is_file():

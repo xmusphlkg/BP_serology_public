@@ -18,8 +18,8 @@ help:
 	@echo "  make nc-pilot      Run fast pilot verification of simulation-recovery, grid scan & OSSE"
 	@echo "  make nc-full       Run full 240-cell 5D profile scan, MRBPxPCR factorial, 300-trial OSSE & external validation"
 	@echo "  make nc-tables     Compile standardized English Main Tables 1-6, Supp Tables S1-S14 & Results Compendium"
-	@echo "  make nc-figures    Render Main Figures 1-6 & Supplementary Figures S1-S2 (.pdf & 450-dpi .png) + physical-mm QA"
-	@echo "  make source-data   Build Nature Communications Source_Data.xlsx (results/Source_Data.xlsx) for Main Figures 1-6"
+	@echo "  make nc-figures    Render Main Figures 1-6 & Supplementary Figures S1-S6 (.pdf & 450-dpi .png) + physical-mm QA"
+	@echo "  make source-data   Build Nature Communications Source_Data.xlsx (results/Source_Data.xlsx) for Main Figures 1-6 & Supp Figs S3-S6"
 	@echo "  make all           Run surveillance + core + crossverify + nc-full + nc-figures + source-data + test"
 
 test:
@@ -68,9 +68,11 @@ nc-tables:
 	$(PYTHON) src/nc_upgrades/u04_compile_results_tables.py
 
 nc-figures:
+	$(PYTHON) scripts/prepare_nc_extended_panel_data.py
 	$(RSCRIPT) src/figures_r/nc_plan_a_main_figures_en.R
 
 source-data:
+	$(PYTHON) scripts/prepare_nc_extended_panel_data.py
 	$(PYTHON) scripts/build_source_data_xlsx.py
 
 all: core crossverify nc-full nc-figures source-data test
