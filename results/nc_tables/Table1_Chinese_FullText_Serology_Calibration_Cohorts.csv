@@ -6,11 +6,11 @@ Chen2022_BJ_Serial,Chen et al. Vaccines 2022 (Beijing serial adults),Beijing,201
 Chen2022_JSA,Chen et al. Front Public Health 2022 (Jiangsu),Jiangsu,2018-2021,Pre-COVID baseline (2015–2019),Virion/Serion anti-PT IgG (WHO 06/140),100,>=15y (15–85y),3,29,1000,2.9,False
 He2022_ZJ_COVID,He et al. Vaccine 2022 (Zhejiang 11 cities),Zhejiang,2020,PHSM suppression trough (2020–2022),Wuhan Inst anti-PT IgG (WHO 06/140),100,>=5y (5–59y),7,11,2912,0.38,False
 Sun2024_JS,Sun et al. Hum Vaccin Immunother 2024 (Jiangsu),Jiangsu,2019-06/2022-12,PHSM suppression trough (2020–2022),Quantitative ELISA anti-PT IgG (WHO 06/140),80,>=5y (5–85y),3,67,1234,5.43,False
-Liu2024_HZ,"Liu et al. 2024 (Huzhou, Zhejiang)",Zhejiang,2023,Early post-PHSM transition (2022–2023),Virion/Serion anti-PT IgG (WHO 06/140),100,>=5y (5–85y),5,9,630,1.43,False
+Liu2024_HZ,"Liu et al. 2024 (Huzhou, Zhejiang)",Zhejiang,2023,Early post-PHSM transition (2022–2023),Euroimmun anti-PT IgG (WHO 06/140),100,>=5y (5–85y),5,9,630,1.43,False
 Zhang2025_SD_Serial,Zhang et al. BMC Infect Dis 2025 (Shandong serial),Shandong,2017–2023,"Early post-PHSM transition (2022–2023), PHSM suppression trough (2020–2022), Pre-COVID baseline (2015–2019)",Euroimmun anti-PT IgG (WHO 06/140),100,>=3y (3–81y),35,183,7702,2.38,True
 Zhang2026_SD6,Zhang et al. Chin J Prev Med 2026 (Shandong 6 cities),Shandong,2024-11/2024-12,Post-pandemic resurgence peak (2023–2024),Euroimmun anti-PT IgG (WHO 06/140),100,>=3y (3–85y),5,66,1580,4.18,True
 Xu2026_JS6,Xu et al. Chin J Vaccines Immun 2026 (Jiangsu 6 cities),Jiangsu,2023-2024,Post-pandemic resurgence peak (2023–2024),Zhengzhou Ete anti-PT IgG (WHO 06/140),80,>=3y (3–85y),9,130,2192,5.93,False
-Yuan2026_WJ,"Yuan et al. 2026 (Wujin, Jiangsu)",Jiangsu,2024,Post-pandemic resurgence peak (2023–2024),Quantitative ELISA anti-PT IgG (WHO 06/140),80,>=6y (6–85y),5,10,360,2.78,False
+Yuan2026_WJ,"Yuan et al. 2026 (Wujin, Jiangsu)",Jiangsu,2024,Post-pandemic resurgence peak (2023–2024),Zhengzhou Yite anti-PT IgG (WHO 06/140),80,>=6y (6–85y),5,10,360,2.78,False
 Li2025_BJ8,Li et al. Chin J Vaccines Immun 2025 (Beijing 8 districts),Beijing,2024-09/2025-02,Post-pandemic resurgence peak (2023–2024),Euroimmun anti-PT IgG (WHO 06/140),100,>=5y (5–85y),8,23,1608,1.43,False
 Liu2026_HN,Liu et al. Chin J Prev Med 2026 (Henan 16 cities),Henan,2024,Post-pandemic resurgence peak (2023–2024),Zhengzhou Ete anti-PT IgG (WHO 06/140),40,>=3y (3–79y),4,615,7776,7.91,False
 Zhang2025_SX_Ped,"Zhang et al. Chin J Microbiol Immunol 2025 (Shaanxi 10 cities, 5-14y)",Shaanxi,2017,Pre-COVID baseline (2015–2019),Virion/Serion anti-PT IgG (WHO 06/140),100,>=5y (5–14y),2,14,1314,1.07,False

@@ -259,7 +259,7 @@ class TestAumannShapleyAndQuantitativeUpgrades(unittest.TestCase):
             (pwr["sample_size_N"] == 1000)
             & (pwr["target_stratum"] == "policy_effect_5_9y_2027_2032")
         ].set_index("design")
-        self.assertAlmostEqual(float(p_1000.loc["D1_single_cutoff_100_xsec", "true_reduction_pct"]), 7.27, delta=0.2)
+        self.assertAlmostEqual(float(p_1000.loc["D1_single_cutoff_100_xsec", "true_reduction_pct"]), 4.05, delta=0.2)
         self.assertGreater(float(p_1000.loc["D1_single_cutoff_100_xsec", "sign_reversal_rr_gt1_pct"]), 55.0)
         self.assertLessEqual(float(p_1000.loc["D4_paired_12m_dual_marker", "null_type1_error_pct"]), 10.0)
 
@@ -362,8 +362,8 @@ class TestAumannShapleyAndQuantitativeUpgrades(unittest.TestCase):
             "Fig2_NonEquilibrium_Theory_SimRecovery",
             "Fig3_China_5D_Identifiability_Hysteresis",
             "Fig4_MRBP_Age_Surge_Collapse_2021_2025",
-            "Fig5_Schedule_Switch_ZeroOracle_OSSE",
-            "Fig6_Independent_External_Validation",
+            "Fig5_Independent_External_Validation",
+            "Fig6_Schedule_Switch_ZeroOracle_OSSE",
         ]
         for stem in expected_stems:
             for ext in (".pdf", ".png"):
@@ -384,12 +384,16 @@ class TestAumannShapleyAndQuantitativeUpgrades(unittest.TestCase):
             f"Figure text clipping or collision detected:\n{qa_df[['figure', 'n_out_of_bounds', 'oob_detail']]}",
         )
 
-        # Verify data-driven Supplementary Figures S3-S6 and their physical-mm QA audit
+        # Verify data-driven Supplementary Figures S2 & S4-S10 and their physical-mm QA audit
         supp_stems = [
-            "SuppFig_S3_Antibody_Kernels_Booster_Calibration",
-            "SuppFig_S4_5D_Likelihood_Slices_Cohort_Audit",
-            "SuppFig_S5_AllAge_Dynamic_PPV_AgeMatrix_Residuals",
-            "SuppFig_S6_Netherlands_Platform_PiCo_IgA_ROC",
+            "SuppFig_S2_Global_Evidence_Quality_Sensitivity",
+            "SuppFig_S4_Antibody_Kernels_Booster_Calibration",
+            "SuppFig_S5_5D_Likelihood_Slices_Cohort_Audit",
+            "SuppFig_S6_AllAge_Dynamic_PPV_AgeMatrix_Residuals",
+            "SuppFig_S7_Netherlands_Platform_PiCo_IgA_ROC",
+            "SuppFig_S8_Russia_Sep2025_PostCollapse_Hangover",
+            "SuppFig_S9_Robustness_EmpiricalPPV_CoPurifiedOSSE",
+            "SuppFig_S10_Zhejiang_Individual_Serology_Audit",
         ]
         for stem in supp_stems:
             for ext in (".pdf", ".png"):
@@ -400,7 +404,7 @@ class TestAumannShapleyAndQuantitativeUpgrades(unittest.TestCase):
         supp_qa_p = REPO_ROOT / "results/nc_tables/nc_supp_figures_qa.tsv"
         self.assertTrue(supp_qa_p.is_file(), "Missing supplementary physical-mm figure QA audit table!")
         supp_qa_df = pd.read_csv(supp_qa_p, sep="\t")
-        self.assertEqual(len(supp_qa_df), 4)
+        self.assertEqual(len(supp_qa_df), 8)
         self.assertTrue(
             (supp_qa_df["width_mm"] > supp_qa_df["height_mm"] * 1.5).all(),
             f"All supplementary data figures must be wide-format landscape (>1.5:1):\n{supp_qa_df[['figure', 'width_mm', 'height_mm']]}",
@@ -486,6 +490,416 @@ class TestIndependentExternalValidationSuite(unittest.TestCase):
         self.assertTrue((resurg_14["change_2025_vs_23_24_peak_pct"] < -50.0).all())
         jpn = who_df[who_df["iso3"] == "JPN"].iloc[0]
         self.assertGreater(float(jpn["change_2025_vs_23_24_peak_pct"]), 1500.0)
+
+    def test_u06_russia_sep2025_hangover_and_copurified_booster(self) -> None:
+        hng = pd.read_csv(REPO_ROOT / "results/nc_upgrades/u06_russia_spb_2025_hangover.csv")
+        strata = hng[hng["record_type"] == "stratum"]
+        self.assertEqual(len(strata), 18)
+        self.assertEqual(int(strata["n_tot"].sum()), 3525)
+        self.assertTrue((strata["k_ge100"] + strata["k_40_100"] == strata["k_ge40"]).all())
+
+        pooled = hng[(hng["record_type"] == "pooled") & (hng["region"] == "Pooled (SPb + LenReg)")].set_index("age_group")
+        self.assertEqual(int(pooled.loc[">=6y (screened)", "n_tot"]), 3492)
+        self.assertAlmostEqual(float(pooled.loc["6-17y (unboosted)", "pct_ge100"]), 4.14, delta=0.05)
+        self.assertAlmostEqual(float(pooled.loc[">=18y (adults)", "pct_ge100"]), 1.06, delta=0.05)
+        self.assertAlmostEqual(float(pooled.loc["6-17y (unboosted)", "pct_ge40"]), 15.47, delta=0.05)
+        self.assertAlmostEqual(float(pooled.loc[">=6y (screened)", "intermed_share_of_ge40_pct"]), 82.4, delta=0.2)
+
+        cmp = pd.read_csv(REPO_ROOT / "results/nc_upgrades/u06_copurified_vs_component_booster.csv")
+        self.assertEqual(len(cmp), 2)
+        self.assertTrue((cmp["true_inf_change_pct"] < -3.0).all())
+        self.assertTrue((cmp["p100_raw_change_vs_s0_pct"] > 5.0).all())
+        self.assertTrue((cmp["p40_raw_change_vs_s0_pct"] > 15.0).all())
+        copur = cmp[cmp["formulation"].str.contains("co-purified", case=False)].iloc[0]
+        self.assertAlmostEqual(float(copur["day28_gmc_iu_ml"]), 51.95, delta=0.05)
+        self.assertAlmostEqual(float(copur["day28_pred_ge20_pct"]), 85.8, delta=0.3)
+        self.assertAlmostEqual(float(copur["p100_raw_change_vs_s0_pct"]), 9.21, delta=0.15)
+        self.assertAlmostEqual(float(copur["p40_raw_change_vs_s0_pct"]), 17.03, delta=0.15)
+
+
+class TestPeerReviewExtensionsU07(unittest.TestCase):
+    """Verify all u07a-u07e peer-review robustness, dynamic comparator, empirical PPV, OSSE & Rank 1 Fig 6 invariants."""
+
+    EXPECTED_U07_CSVS = (
+        "u07a_continuous_profiles.csv",
+        "u07a_unequal_rw_split.csv",
+        "u07a_global_fixed_param_sensitivity.csv",
+        "u07a_etab0_age_reporting_counterfactual.csv",
+        "u07a_assay_offset_profile_ci.csv",
+        "u07a_within_cutoff_and_free_tail.csv",
+        "u07b_dynamic_comparator_benchmark.csv",
+        "u07b_expanded_misspec_e7_e8.csv",
+        "u07c_strict_shandong_lopo.csv",
+        "u07c_strict_shandong_lopo_annual.csv",
+        "u07c_shandong_baseline_comparison.csv",
+        "u07c_pienter_empirical_ppv.csv",
+        "u07c_pienter_fig4_exact_cis.csv",
+        "u07c_pcr_volume_constrained_mrbp.csv",
+        "u07c_testing_fatigue_2025_counterfactual.csv",
+        "u07c_metareg_fixed_cutoff_year.csv",
+        "u07d_copurified_osse_accuracy.csv",
+        "u07d_copurified_osse_power.csv",
+        "u07d_rank1_component_osse_accuracy.csv",
+        "u07d_rank1_component_osse_power.csv",
+        "u07d_ridge9_schedule_and_inversion.csv",
+        "u07d_booster_mechanism_sensitivity.csv",
+        "u07e_rank1_forward_2025_2032_trajectories.csv",
+        "u07e_rank1_yearly_estimates_N1000.csv",
+        "u07e_rank1_iga_prior_sensitivity_sweep.csv",
+    )
+    EXPECTED_U07_JSONS = (
+        "u07a_summary.json",
+        "u07b_summary.json",
+        "u07c_summary.json",
+        "u07d_summary.json",
+        "u07e_summary.json",
+    )
+
+    def test_u07_all_deliverables_exist_and_zero_nan_inf(self) -> None:
+        nc_dir = REPO_ROOT / "results/nc_upgrades"
+        for fname in self.EXPECTED_U07_CSVS:
+            fp = nc_dir / fname
+            self.assertTrue(fp.is_file(), f"Missing u07 CSV deliverable: {fp}")
+            df = pd.read_csv(fp)
+            self.assertGreater(len(df), 0, f"Empty u07 CSV: {fp}")
+            num = df.select_dtypes(include=[np.number])
+            if num.shape[1] > 0:
+                self.assertEqual(int(num.isna().sum().sum()), 0, f"NaN detected in {fname}")
+                self.assertEqual(int(np.isinf(num.to_numpy()).sum()), 0, f"Inf detected in {fname}")
+
+        for fname in self.EXPECTED_U07_JSONS:
+            fp = nc_dir / fname
+            self.assertTrue(fp.is_file(), f"Missing u07 JSON summary: {fp}")
+            data = json.loads(fp.read_text(encoding="utf-8"))
+            self.assertIsInstance(data, dict)
+            self.assertGreater(len(data), 0)
+
+    def test_u07a_continuous_profiles_and_global_sensitivity(self) -> None:
+        nc_dir = REPO_ROOT / "results/nc_upgrades"
+        s7a = json.loads((nc_dir / "u07a_summary.json").read_text(encoding="utf-8"))
+        a1 = s7a["analysis_1_continuous_profiles"]
+
+        ci_10 = a1["D_R_profile_psi_le_1p0_bounds"]["ci95_1d_delta192"]
+        ci_12 = a1["D_R_profile_psi_le_1p2_bounds"]["ci95_1d_delta192"]
+        self.assertFalse(ci_10["lower_at_grid_edge"])
+        self.assertFalse(ci_10["upper_at_grid_edge"])
+        self.assertFalse(ci_12["lower_at_grid_edge"])
+        self.assertFalse(ci_12["upper_at_grid_edge"])
+        self.assertAlmostEqual(float(ci_10["lower"]), 44.43, delta=0.2)
+        self.assertAlmostEqual(float(ci_10["upper"]), 88.79, delta=0.2)
+        self.assertAlmostEqual(float(ci_12["lower"]), 48.96, delta=0.2)
+        self.assertAlmostEqual(float(ci_12["upper"]), 102.92, delta=0.2)
+        self.assertLess(float(a1["exact_lrt_eta_b_eq_0"]["vs_psi_le_1p2_mle"]["p_1df"]), 1e-4)
+
+        sens = pd.read_csv(nc_dir / "u07a_global_fixed_param_sensitivity.csv")
+        self.assertEqual(len(sens), 20)
+        self.assertTrue((sens["hysteresis_D_2021"] > 2.5).all())
+        self.assertTrue((sens["hysteresis_D_2024"] < 0.55).all())
+        self.assertTrue((sens["hysteresis_D_2025"] > 5.0).all())
+        self.assertTrue((sens["ppv_18_39y_fold_swing"] > 10.0).all())
+        self.assertTrue((sens["collapse_2025_pct"] > 90.0).all())
+
+    def test_u07b_tvfoi_comparators_and_e7_e8_misspec_hierarchy(self) -> None:
+        nc_dir = REPO_ROOT / "results/nc_upgrades"
+        base = pd.read_csv(nc_dir / "u07b_dynamic_comparator_benchmark.csv")
+        base_aa = base[base["stratum"] == "all_ages"].groupby("estimator")["rel_rmse_pct"].mean()
+
+        for sero_only in (
+            "E1_static_serocatalytic",
+            "E2_steady_state_ppv_domenech2025",
+            "E_tvFoI_100",
+            "E_tvFoI_100_ppv",
+            "E_tvFoI_multi",
+            "E_tvFoI_multi_ppv",
+        ):
+            self.assertGreater(float(base_aa[sero_only]), 100.0, f"{sero_only} unexpectedly <= 100% rRMSE")
+        self.assertAlmostEqual(float(base_aa["E_tvFoI_multi_ppv"]), 103.32, delta=0.5)
+        self.assertLess(float(base_aa["E5_lagrangian_blind_epistemic"]), 25.0)
+
+        e78 = pd.read_csv(nc_dir / "u07b_expanded_misspec_e7_e8.csv")
+        e78_aa = e78[e78["stratum"] == "all_ages"].groupby(["scenario", "estimator"])["rel_rmse_pct"].mean()
+        for scen in ("E7_breakthrough_fast_decay", "E8_spatial_12prov_metapop"):
+            self.assertGreater(float(e78_aa[(scen, "E1_static_serocatalytic")]), 200.0)
+            self.assertGreater(float(e78_aa[(scen, "E2_steady_state_ppv_domenech2025")]), 120.0)
+            self.assertGreater(float(e78_aa[(scen, "E_tvFoI_100_ppv")]), 100.0)
+            self.assertLess(float(e78_aa[(scen, "E5_lagrangian_blind_epistemic")]), 25.0)
+
+    def test_u07c_pienter_empirical_ppv_shandong_lopo_and_fixed_cutoff_metareg(self) -> None:
+        nc_dir = REPO_ROOT / "results/nc_upgrades"
+
+        # 1. Empirical PIENTER-Corona 6-month longitudinal PPV surge (Apr 2024 vs Apr 2023, >=6y)
+        ppv = pd.read_csv(nc_dir / "u07c_pienter_empirical_ppv.csv")
+        sub = ppv[
+            (ppv["age_stratum"] == "Excl_2_5y_ge6y")
+            & (ppv["lookback_window"] == "6m_prev_wave")
+            & (ppv["fold_criterion"] == ">=4x")
+            & (ppv["wave"] == "April 2024")
+        ].set_index("cutoff_iu_ml")
+        self.assertLess(float(sub.loc[50, "fisher_p_vs_ref"]), 0.01)
+        self.assertLess(float(sub.loc[100, "fisher_p_vs_ref"]), 0.01)
+        self.assertGreater(float(sub.loc[50, "emp_ppv_pct"]), 45.0)
+        self.assertGreater(float(sub.loc[100, "emp_ppv_pct"]), 75.0)
+
+        # 2. Strict Shandong LOPO (excluding both SD serology & SD notifications) beats all baselines on annual MAE
+        sd_cmp = pd.read_csv(nc_dir / "u07c_shandong_baseline_comparison.csv")
+        baselines = (
+            "Baseline1_Constant_NonSD_Pooled",
+            "Baseline2_AgeSpecific_NonSD_Overlap",
+            "Baseline2b_AgeSpecific_NonSD_Midpoint",
+            "Baseline3_LastYear_Persistence",
+        )
+        for scope in (
+            "annual_crude_8yr_2017_2024",
+            "annual_crude_7yr_2018_2024",
+            "annual_agestd_8yr_2017_2024",
+            "annual_agestd_7yr_2018_2024",
+        ):
+            sc_df = sd_cmp[sd_cmp["eval_scope"] == scope].set_index("model_id")
+            strict_mae = float(sc_df.loc["Strict_LOPO_NoSDNotif_Rank1", "mae_pct"])
+            for bl in baselines:
+                if bl in sc_df.index:
+                    self.assertLess(
+                        strict_mae,
+                        float(sc_df.loc[bl, "mae_pct"]),
+                        f"Strict LOPO did not beat {bl} on {scope} MAE!",
+                    )
+
+        # 3. Fixed-cutoff >=100 IU/mL meta-regression: assay antigen specificity share > 70%
+        mr = pd.read_csv(nc_dir / "u07c_metareg_fixed_cutoff_year.csv")
+        for spec_id in ("spec1_fixed_cutoff_100iu_4era", "spec1b_fixed_cutoff_100iu_cont_year"):
+            row = mr[(mr["spec_id"] == spec_id) & (mr["block_key"] == "target")].iloc[0]
+            self.assertGreater(float(row["shapley_pct_of_r2_m"]), 70.0)
+
+    def test_u07d_copurified_and_component_rank1_osse_and_ridge9(self) -> None:
+        nc_dir = REPO_ROOT / "results/nc_upgrades"
+
+        # Verify 2025 schedule ODE invariants (no 0-2m double-counting, no premature >=1y coverage jump)
+        self.assertEqual(float(core.VAX_COV_S1[0]), 0.0)
+        np.testing.assert_allclose(core.VAX_COV_S1[2:], core.VAX_COV_S0[2:], atol=1e-12)
+        np.testing.assert_allclose(core.TGT_DIST_S1[2:], core.TGT_DIST_S0[2:], atol=1e-12)
+
+        r9 = pd.read_csv(nc_dir / "u07d_ridge9_schedule_and_inversion.csv")
+        self.assertEqual(len(r9), 9)
+        self.assertTrue((r9["inf_5_9y_2027_2032_chg_pct"] < -1.0).all())
+        self.assertTrue((r9["copur_p100_raw_chg_pct"] > 5.0).all())
+        self.assertTrue((r9["comp_p100_raw_chg_pct"] > 40.0).all())
+
+        cop = pd.read_csv(nc_dir / "u07d_copurified_osse_power.csv")
+        cmp = pd.read_csv(nc_dir / "u07d_rank1_component_osse_power.csv")
+
+        r1_cop = cop[
+            (cop["param_set"] == "Rank1_Global_MLE_dr80_eta0.95_psi1.00")
+            & (cop["target_stratum"] == "policy_effect_5_9y_2027_2032")
+        ]
+        r1_cmp = cmp[
+            (cmp["param_set"] == "Rank1_Global_MLE_dr80_eta0.95_psi1.00")
+            & (cmp["target_stratum"] == "policy_effect_5_9y_2027_2032")
+        ]
+
+        self.assertTrue(
+            (r1_cop[r1_cop["design"] == "D1_single_cutoff_100_xsec"]["sign_reversal_rr_gt1_pct"] > 60.0).all()
+        )
+        self.assertTrue(
+            (r1_cop[r1_cop["design"] == "D1_ge40_single_cutoff_40_xsec"]["sign_reversal_rr_gt1_pct"] > 80.0).all()
+        )
+        self.assertTrue(
+            (r1_cmp[r1_cmp["design"] == "D1_single_cutoff_100_xsec"]["sign_reversal_rr_gt1_pct"] >= 95.0).all()
+        )
+        self.assertTrue(
+            (
+                r1_cmp[
+                    (r1_cmp["design"] == "D1_single_cutoff_100_xsec") & (r1_cmp["sample_size_N"] >= 1000)
+                ]["false_alarm_significant_increase_pct"]
+                > 50.0
+            ).all()
+        )
+        self.assertTrue(
+            (r1_cop[r1_cop["design"] == "D4_paired_12m_dual_marker"]["false_alarm_significant_increase_pct"] < 2.5).all()
+        )
+        self.assertTrue(
+            (r1_cmp[r1_cmp["design"] == "D4_paired_12m_dual_marker"]["false_alarm_significant_increase_pct"] < 2.5).all()
+        )
+
+    def test_u07e_rank1_fig6_unification_invariants(self) -> None:
+        nc_dir = REPO_ROOT / "results/nc_upgrades"
+
+        fwd = pd.read_csv(nc_dir / "u07e_rank1_forward_2025_2032_trajectories.csv")
+        r9_r1 = pd.read_csv(nc_dir / "u07d_ridge9_schedule_and_inversion.csv").iloc[0]
+        self.assertEqual(sorted(fwd["year"].unique().tolist()), list(range(2025, 2033)))
+        s0_59 = fwd[(fwd["schedule_arm"] == "S0_old_3_4_5_18m") & (fwd["age_key"] == "child_5_9y") & (fwd["year"] >= 2027)]
+        s1_59 = fwd[(fwd["schedule_arm"] == "S1_new_2_4_6_18m_plus_6y_booster") & (fwd["age_key"] == "child_5_9y") & (fwd["year"] >= 2027)]
+        self.assertAlmostEqual(float(s0_59["p100_copurified_raw_pct"].mean()), float(r9_r1["copur_p100_s0_raw_pct"]), delta=1e-6)
+        self.assertAlmostEqual(float(s1_59["p100_copurified_raw_pct"].mean()), float(r9_r1["copur_p100_s1_raw_pct"]), delta=1e-6)
+        self.assertAlmostEqual(float(s1_59["p100_raw_with_vax_pct"].mean()), float(r9_r1["comp_p100_s1_raw_pct"]), delta=1e-6)
+
+        yr = pd.read_csv(nc_dir / "u07e_rank1_yearly_estimates_N1000.csv")
+        self.assertEqual(
+            set(yr["booster_formulation"].unique()),
+            {"component_purified_DTaP", "copurified_DTaP_Tang2025"},
+        )
+        for req_des in (
+            "D1_single_cutoff_100_xsec",
+            "D1_single_cutoff_40_xsec",
+            "D3_repeat_xsec_lagrangian_deconv",
+            "D4_paired_12m_dual_marker",
+        ):
+            self.assertIn(req_des, set(yr["design"].unique()))
+
+        u03_iga = pd.read_csv(nc_dir / "u03_iga_prior_sensitivity_sweep.csv")
+        u07e_iga = pd.read_csv(nc_dir / "u07e_rank1_iga_prior_sensitivity_sweep.csv")
+        self.assertEqual(list(u07e_iga.columns), list(u03_iga.columns))
+        self.assertEqual(len(u07e_iga), 66)
+        self.assertEqual(int(u07e_iga.isna().sum().sum()), 0)
+        non_d1 = u07e_iga[u07e_iga["design"] != "D1_single_cutoff_100_xsec"]
+        self.assertEqual(len(non_d1), 64)
+        self.assertTrue(non_d1["beats_d1_5_9y_bias_and_rmse"].all())
+
+        s7e = json.loads((nc_dir / "u07e_summary.json").read_text(encoding="utf-8"))
+        self.assertLess(float(s7e["verification"]["ridge9_row1_inversion_max_abs_diff"]), 1e-10)
+        self.assertLess(float(s7e["verification"]["u07d_n1000_yearly_vs_accuracy_max_abs_diff"]), 1e-9)
+
+    def test_u08_zhejiang_individual_audit_zero_pii_and_invariants(self) -> None:
+        nc_dir = REPO_ROOT / "results/nc_upgrades"
+        u08_csvs = (
+            "u08_zj2020_multicutoff_tail.csv",
+            "u08_zj2020_multiantigen_coelevation.csv",
+            "u08_zj2020_city_overdispersion.csv",
+            "u08_zj2020_age_waning_discontinuity.csv",
+        )
+        forbidden_pii = {"name", "birthday", "id", "phone", "address"}
+
+        dfs = {}
+        for fname in u08_csvs:
+            fp = nc_dir / fname
+            self.assertTrue(fp.is_file(), f"Missing u08 CSV deliverable: {fp}")
+            df = pd.read_csv(fp)
+            self.assertGreater(len(df), 0, f"Empty u08 CSV: {fp}")
+            dfs[fname] = df
+
+            # Zero PII columns (exact or underscore-delimited token)
+            for col in df.columns:
+                col_l = str(col).lower()
+                tokens = set(col_l.split("_"))
+                self.assertNotIn(col_l, forbidden_pii, f"PII column {col!r} leaked in {fname}!")
+                self.assertFalse(
+                    tokens & forbidden_pii,
+                    f"PII column token {tokens & forbidden_pii} leaked in {fname} ({col!r})!",
+                )
+
+            # Zero Infs across all numeric columns; zero NaNs across all non-optional columns
+            num = df.select_dtypes(include=[np.number])
+            if num.shape[1] > 0:
+                self.assertEqual(
+                    int(np.isinf(num.to_numpy(dtype=float)).sum()),
+                    0,
+                    f"Inf detected in {fname}",
+                )
+            if fname == "u08_zj2020_multicutoff_tail.csv":
+                eq_cols = {"ecdc_eq_ratio_vs_100", "serion_eq_ratio_vs_100"}
+                core_cols = [c for c in df.columns if c not in eq_cols]
+                self.assertEqual(int(df[core_cols].isna().sum().sum()), 0, f"NaN in core cols of {fname}")
+                eq_sub = df[df["cutoff_iu_ml"].isin([5.0, 40.0, 80.0, 100.0])]
+                self.assertEqual(int(eq_sub[list(eq_cols)].isna().sum().sum()), 0, f"Missing kernel ratio in {fname}")
+            else:
+                self.assertEqual(int(df.isna().sum().sum()), 0, f"NaN detected in {fname}")
+
+        sum_p = nc_dir / "u08_zj2020_audit_summary.json"
+        self.assertTrue(sum_p.is_file(), f"Missing u08 summary JSON: {sum_p}")
+        s8 = json.loads(sum_p.read_text(encoding="utf-8"))
+        self.assertIsInstance(s8, dict)
+
+        def _check_no_pii_keys(obj: object) -> None:
+            if isinstance(obj, dict):
+                for k, v in obj.items():
+                    self.assertNotIn(str(k).lower(), forbidden_pii, f"PII key {k!r} leaked in u08 JSON!")
+                    _check_no_pii_keys(v)
+            elif isinstance(obj, list):
+                for item in obj:
+                    _check_no_pii_keys(item)
+
+        _check_no_pii_keys(s8)
+
+        # Exact quantitative invariants
+        self.assertEqual(int(s8["n_total"]), 4459)
+        self.assertEqual(int(s8["n_ge5y"]), 2912)
+        self.assertEqual(int(s8["n_lt5y"]), 1547)
+
+        mc_s = s8["multicutoff_ge5y"]
+        self.assertAlmostEqual(float(mc_s["ratio_40_100"]), 4.45, places=2)
+        self.assertEqual([round(float(x), 2) for x in mc_s["ratio_40_100_ci95"]], [2.87, 8.83])
+
+        mc_df = dfs["u08_zj2020_multicutoff_tail.csv"]
+        r40 = mc_df[mc_df["cutoff_iu_ml"] == 40.0].iloc[0]
+        self.assertAlmostEqual(float(r40["ratio_vs_100"]), 4.45, delta=0.01)
+        self.assertAlmostEqual(float(r40["ratio_ci_lo"]), 2.87, delta=0.01)
+        self.assertAlmostEqual(float(r40["ratio_ci_hi"]), 8.83, delta=0.01)
+
+        self.assertAlmostEqual(float(s8["within_lt5y_waning"]["half_life_yr"]), 1.87, places=2)
+        m_bb_ge40 = float(s8["spatial_11cities_ge5y"]["betabinom_by_cutoff"]["ge40"]["M_bb"])
+        self.assertAlmostEqual(m_bb_ge40, 208.0, delta=1.0)
+
+        city_df = dfs["u08_zj2020_city_overdispersion.csv"]
+        self.assertEqual(len(city_df), 11)
+        self.assertEqual(int(city_df["n_tot"].sum()), 2912)
+        ma_df = dfs["u08_zj2020_multiantigen_coelevation.csv"]
+        self.assertEqual(len(ma_df), 5)
+        self.assertEqual(int(ma_df["n_tot"].sum()), 2912)
+
+        # Welch log10 GMCR 95% CIs present and finite
+        ma_s = s8["multiantigen_ge5y"]
+        for val_k, ci_k, expect_gt1 in (
+            ("fha_gmcr_40_79_vs_lt20", "fha_gmcr_40_79_vs_lt20_ci95", True),
+            ("prn_gmcr_40_79_vs_lt20", "prn_gmcr_40_79_vs_lt20_ci95", True),
+            ("fha_gmcr_ge100_vs_lt20", "fha_gmcr_ge100_vs_lt20_ci95", True),
+            ("prn_gmcr_ge100_vs_lt20", "prn_gmcr_ge100_vs_lt20_ci95", False),
+        ):
+            self.assertIn(val_k, ma_s)
+            self.assertIn(ci_k, ma_s)
+            val = float(ma_s[val_k])
+            lo, hi = float(ma_s[ci_k][0]), float(ma_s[ci_k][1])
+            self.assertLess(lo, val)
+            self.assertLess(val, hi)
+            if expect_gt1:
+                self.assertGreater(lo, 1.0)
+
+    def test_u10_formal_epidemiological_ratios_and_typing(self) -> None:
+        nc_dir = REPO_ROOT / "results/nc_upgrades"
+        csv_p = nc_dir / "u10_formal_epidemiological_ratios.csv"
+        json_p = nc_dir / "u10_formal_epidemiological_ratios.json"
+        self.assertTrue(csv_p.is_file(), f"Missing u10 CSV: {csv_p}")
+        self.assertTrue(json_p.is_file(), f"Missing u10 JSON: {json_p}")
+
+        df = pd.read_csv(csv_p)
+        s10 = json.loads(json_p.read_text(encoding="utf-8"))
+        m = s10["metrics_by_id"]
+
+        # Strict separation between epidemiological_ratio, calibration_bias_metric, operational_ratio
+        self.assertEqual(
+            set(df["construct_class"].unique()),
+            {"epidemiological_ratio", "calibration_bias_metric", "operational_ratio"},
+        )
+        # Calibration metrics must never be typed as IRR/RR/PR/OR
+        cal = df[df["construct_class"] == "calibration_bias_metric"]
+        self.assertTrue(set(cal["metric_type"]).issubset({"distortion_ratio_D", "predicted_to_observed_ratio"}))
+        # Operational ratios must never be typed as IRR/RR/PR/OR
+        ops = df[df["construct_class"] == "operational_ratio"]
+        self.assertTrue(set(ops["metric_type"]).issubset({"test_volume_ratio", "case_count_ratio"}))
+
+        # Exact verified quantitative benchmarks
+        self.assertAlmostEqual(float(m["CHN_5_9y_NOTIF_IRR_2024_vs_2021"]["estimate"]), 89.08, delta=0.05)
+        self.assertAlmostEqual(float(m["EU18_TTX_TOP5_VS_LT95_PT100_PR"]["estimate"]), 1.970, delta=0.005)
+        self.assertAlmostEqual(float(m["EU18_TTX_TOP5_VS_LT95_PT100_PR"]["ci95_lo"]), 1.495, delta=0.02)
+        self.assertAlmostEqual(float(m["EU18_TTX_TOP5_VS_LT95_PT100_PR"]["ci95_hi"]), 2.578, delta=0.02)
+        self.assertAlmostEqual(float(m["RUS_SEP2025_6_17y_VS_ADULT_GE100_PR"]["estimate"]), 3.923, delta=0.01)
+        self.assertAlmostEqual(float(m["NLD_PIENTER_GE6y_PPV_RATIO_GE50_APR24_VS_APR23"]["estimate"]), 4.703, delta=0.01)
+        self.assertGreater(float(m["NLD_PIENTER_GE6y_PPV_RATIO_GE100_APR24_VS_APR23"]["ci95_lo"]), 1.0)
+        self.assertAlmostEqual(float(m["META60_WHOLECELL_VS_PT_OR"]["estimate"]), 4.773, delta=0.02)
+        self.assertAlmostEqual(float(m["U02_CHINA_STATIC_DISTORTION_D_2021_TROUGH"]["estimate"]), 3.541, delta=0.01)
+        self.assertAlmostEqual(float(m["U02_CHINA_STATIC_DISTORTION_D_2025_POSTWAVE"]["estimate"]), 9.202, delta=0.01)
+        # Paired marginal PRs must not have spurious independent CIs
+        self.assertIsNone(m["SHAANXI_WHO_RECALIBRATED_VS_NOMINAL_PR"]["ci95_lo"])
+        self.assertAlmostEqual(float(m["SHAANXI_WHO_RECALIBRATED_VS_NOMINAL_PR"]["estimate"]), 3.190, delta=0.005)
+        self.assertIsNone(m["KOREA_INHOUSE_VS_WHO_MARGINAL_PR"]["ci95_lo"])
 
 
 if __name__ == "__main__":

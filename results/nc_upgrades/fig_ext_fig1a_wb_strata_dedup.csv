@@ -1,0 +1,8 @@
+stratum_key,stratum_label,is_subset,n_countries,n_unique_reports,n_who_iu_reports,n_non_who_reports,who_pct,share_of_214_mapped_pct,share_of_241_global_pct
+High-income,High-income (31),False,31,103,23,80,22.33,48.13,42.74
+China,China (12 WHO prov.),False,1,45,34,11,75.56,21.03,18.67
+Other upper-middle,Other upper-middle (10),False,10,42,13,29,30.95,19.63,17.43
+Low & lower-middle,Low & lower-middle (17),False,17,21,6,15,28.57,9.81,8.71
+Multi-country,Multi-country (24),False,24,3,2,1,66.67,1.4,1.24
+Sub-Saharan Africa,Sub-Saharan Africa* (9),True,9,10,2,8,20.0,4.67,4.15
+Unmapped,Unmapped (no country ISO),True,0,27,5,22,18.52,,11.2

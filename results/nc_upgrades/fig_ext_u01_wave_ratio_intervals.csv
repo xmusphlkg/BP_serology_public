@@ -1,0 +1,7 @@
+estimator_id,true_ratio_2024_vs_2019,est_ratio_2024_vs_2019,q025_2024_vs_2019,q975_2024_vs_2019,true_ratio_2025_vs_2024,est_ratio_2025_vs_2024,q025_2025_vs_2024,q975_2025_vs_2024
+E1_static_serocatalytic,2.763,1.22,0.8111,2.0204,0.078,1.101,0.6302,1.7647
+E2_steady_state_ppv_domenech2025,2.763,1.18,0.8733,2.0223,0.078,1.04,0.6446,1.6682
+E3_eulerian_fixed_age_deconv,2.763,3.3,2.8258,4.3825,0.078,0.093,0.076,0.1145
+E4_lagrangian_sveiars_sirws,2.763,2.741,2.5214,2.9258,0.078,0.08,0.0673,0.1011
+E5_lagrangian_blind_epistemic,2.763,2.727,2.4128,2.9492,0.078,0.08,0.0654,0.1291
+E6_lagrangian_structural_misspec,2.717,3.04,2.517,3.507,0.083,0.083,0.071,0.11

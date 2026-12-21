@@ -1305,11 +1305,11 @@ def run_module_4c_china65_heterogeneity() -> Dict[str, object]:
             "probit_se_crve": round(sep_c, 4),
             "probit_ci95_lo_crve": round(bp - t_crit * sep_c, 4),
             "probit_ci95_hi_crve": round(bp + t_crit * sep_c, 4),
-            "probit_p_crve": round(pp_c, 6),
+            "probit_p_crve": float(f"{pp_c:.4e}") if pp_c < 1e-4 else round(pp_c, 6),
             "logit_beta": round(bl, 4),
             "logit_se_crve": round(sel_c, 4),
             "logit_or": round(math.exp(bl), 3) if j > 0 else np.nan,
-            "logit_p_crve": round(pl_c, 6),
+            "logit_p_crve": float(f"{pl_c:.4e}") if pl_c < 1e-4 else round(pl_c, 6),
         })
     coef_df = pd.DataFrame(coef_rows)
     coef_df.to_csv(OUT_DIR / "ch4_ext2_china65_meta_coefs.csv", index=False)

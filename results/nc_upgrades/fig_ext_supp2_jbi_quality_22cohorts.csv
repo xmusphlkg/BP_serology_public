@@ -1,0 +1,155 @@
+study_order,study_id,study_label,province,sampling_period,cutoff_iu_ml,n_tested_exact,domain_order,domain,rating,rationale
+1,Yao2017_CQ,"Yao 2017, Chongqing",Chongqing,2015,100,719,1,Frame,Low,Community healthy residents across 6 Chongqing districts (ages 5–85 y)
+1,Yao2017_CQ,"Yao 2017, Chongqing",Chongqing,2015,100,719,2,Sampling,Low,Stratified random sampling across 6 districts/counties
+1,Yao2017_CQ,"Yao 2017, Chongqing",Chongqing,2015,100,719,3,Sample N,Low,Screened N = 719 (>=500)
+1,Yao2017_CQ,"Yao 2017, Chongqing",Chongqing,2015,100,719,4,Age span,Low,Screened ages >=5y (5–85y)
+1,Yao2017_CQ,"Yao 2017, Chongqing",Chongqing,2015,100,719,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+1,Yao2017_CQ,"Yao 2017, Chongqing",Chongqing,2015,100,719,6,Vax screen,Moderate/Unclear,Age-based screening (>=3–5 y post-18m DTaP) without individual EPI linkage
+1,Yao2017_CQ,"Yao 2017, Chongqing",Chongqing,2015,100,719,7,Exact k/n,Low,Primary full-text verified integer counts (4 strata) & IRB deduplication
+2,Zhang2022_SX,"Zhang 2022, Shaanxi",Shaanxi,2017-10/2017-12,100,4307,1,Frame,Low,Provincial HBV serosurvey healthy residents across 30 sites (adults 18–59 y only)
+2,Zhang2022_SX,"Zhang 2022, Shaanxi",Shaanxi,2017-10/2017-12,100,4307,2,Sampling,Low,Multistage stratified cluster random sampling across 10 cities
+2,Zhang2022_SX,"Zhang 2022, Shaanxi",Shaanxi,2017-10/2017-12,100,4307,3,Sample N,Low,"Screened N = 4,307 (>=500)"
+2,Zhang2022_SX,"Zhang 2022, Shaanxi",Shaanxi,2017-10/2017-12,100,4307,4,Age span,Moderate/Unclear,Screened ages >=18y (18–59y)
+2,Zhang2022_SX,"Zhang 2022, Shaanxi",Shaanxi,2017-10/2017-12,100,4307,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+2,Zhang2022_SX,"Zhang 2022, Shaanxi",Shaanxi,2017-10/2017-12,100,4307,6,Vax screen,Low,Explicit <=1 y vaccination exclusion or adult booster-free cohort
+2,Zhang2022_SX,"Zhang 2022, Shaanxi",Shaanxi,2017-10/2017-12,100,4307,7,Exact k/n,Low,Primary full-text verified integer counts (4 strata) & IRB deduplication
+3,Zhang2025_SX_Ped,"Zhang 2025, Shaanxi (ped.)",Shaanxi,2017,100,1314,1,Frame,Low,Provincial HBV serosurvey healthy children across 30 sites (ages 5–14 y only)
+3,Zhang2025_SX_Ped,"Zhang 2025, Shaanxi (ped.)",Shaanxi,2017,100,1314,2,Sampling,Low,Two-stage stratified cluster random sampling across 10 cities
+3,Zhang2025_SX_Ped,"Zhang 2025, Shaanxi (ped.)",Shaanxi,2017,100,1314,3,Sample N,Low,"Screened N = 1,314 (>=500)"
+3,Zhang2025_SX_Ped,"Zhang 2025, Shaanxi (ped.)",Shaanxi,2017,100,1314,4,Age span,Moderate/Unclear,Screened ages >=5y (5–14y)
+3,Zhang2025_SX_Ped,"Zhang 2025, Shaanxi (ped.)",Shaanxi,2017,100,1314,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+3,Zhang2025_SX_Ped,"Zhang 2025, Shaanxi (ped.)",Shaanxi,2017,100,1314,6,Vax screen,Low,Explicit <=1 y vaccination exclusion or adult booster-free cohort
+3,Zhang2025_SX_Ped,"Zhang 2025, Shaanxi (ped.)",Shaanxi,2017,100,1314,7,Exact k/n,Low,Primary full-text verified integer counts (2 strata) & IRB deduplication
+4,Liang2024_GX,"Liang 2024, Guangxi",Guangxi,2018-08/2018-11,100,7924,1,Frame,Low,Community healthy residents across 14 Guangxi cities (ages 4–89 y)
+4,Liang2024_GX,"Liang 2024, Guangxi",Guangxi,2018-08/2018-11,100,7924,2,Sampling,Low,Multistage stratified random sampling
+4,Liang2024_GX,"Liang 2024, Guangxi",Guangxi,2018-08/2018-11,100,7924,3,Sample N,Low,"Screened N = 7,924 (>=500)"
+4,Liang2024_GX,"Liang 2024, Guangxi",Guangxi,2018-08/2018-11,100,7924,4,Age span,Low,Screened ages >=4y (4–89y)
+4,Liang2024_GX,"Liang 2024, Guangxi",Guangxi,2018-08/2018-11,100,7924,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+4,Liang2024_GX,"Liang 2024, Guangxi",Guangxi,2018-08/2018-11,100,7924,6,Vax screen,Low,Explicit <=1 y vaccination exclusion or adult booster-free cohort
+4,Liang2024_GX,"Liang 2024, Guangxi",Guangxi,2018-08/2018-11,100,7924,7,Exact k/n,Low,Primary full-text verified integer counts (9 strata) & IRB deduplication
+5,Lan2025_XJ6,"Lan 2025, Xinjiang",Xinjiang,2018,40,383,1,Frame,Low,Healthy children across 6 Xinjiang prefectures (12 counties; ages 5–6 y screened)
+5,Lan2025_XJ6,"Lan 2025, Xinjiang",Xinjiang,2018,40,383,2,Sampling,Moderate/Unclear,Cross-sectional community recruitment without explicit randomization mechanism
+5,Lan2025_XJ6,"Lan 2025, Xinjiang",Xinjiang,2018,40,383,3,Sample N,Moderate/Unclear,Modest screened N = 383 (200–499)
+5,Lan2025_XJ6,"Lan 2025, Xinjiang",Xinjiang,2018,40,383,4,Age span,Moderate/Unclear,Screened ages >=5y (5–6y)
+5,Lan2025_XJ6,"Lan 2025, Xinjiang",Xinjiang,2018,40,383,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 40 IU/mL)
+5,Lan2025_XJ6,"Lan 2025, Xinjiang",Xinjiang,2018,40,383,6,Vax screen,Moderate/Unclear,Age-based screening (>=3–5 y post-18m DTaP) without individual EPI linkage
+5,Lan2025_XJ6,"Lan 2025, Xinjiang",Xinjiang,2018,40,383,7,Exact k/n,Low,Primary full-text verified integer counts (2 strata) & IRB deduplication
+6,Chen2022_BJ_Serial,"Chen 2022, Beijing",Beijing,2018–2020,100,2021,1,Frame,Moderate/Unclear,Annual health-examination leftover sera at one Beijing hospital (adults 20–39 y only)
+6,Chen2022_BJ_Serial,"Chen 2022, Beijing",Beijing,2018–2020,100,2021,2,Sampling,High,Hospital health-examination residual sera (non-probability)
+6,Chen2022_BJ_Serial,"Chen 2022, Beijing",Beijing,2018–2020,100,2021,3,Sample N,Low,"Screened N = 2,021 (>=500)"
+6,Chen2022_BJ_Serial,"Chen 2022, Beijing",Beijing,2018–2020,100,2021,4,Age span,Moderate/Unclear,Screened ages >=20y (20–39y)
+6,Chen2022_BJ_Serial,"Chen 2022, Beijing",Beijing,2018–2020,100,2021,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+6,Chen2022_BJ_Serial,"Chen 2022, Beijing",Beijing,2018–2020,100,2021,6,Vax screen,Low,Explicit <=1 y vaccination exclusion or adult booster-free cohort
+6,Chen2022_BJ_Serial,"Chen 2022, Beijing",Beijing,2018–2020,100,2021,7,Exact k/n,Low,Primary full-text verified integer counts (6 strata) & IRB deduplication
+7,Chen2022_JSA,"Chen 2022, Jiangsu",Jiangsu,2018-2021,100,1000,1,Frame,Low,Jiangsu annual healthy-population antibody monitoring cohort (ages >=15 y only)
+7,Chen2022_JSA,"Chen 2022, Jiangsu",Jiangsu,2018-2021,100,1000,2,Sampling,Moderate/Unclear,Routine surveillance cohort without explicit randomization mechanism
+7,Chen2022_JSA,"Chen 2022, Jiangsu",Jiangsu,2018-2021,100,1000,3,Sample N,Low,"Screened N = 1,000 (>=500)"
+7,Chen2022_JSA,"Chen 2022, Jiangsu",Jiangsu,2018-2021,100,1000,4,Age span,Moderate/Unclear,Screened ages >=15y (15–85y)
+7,Chen2022_JSA,"Chen 2022, Jiangsu",Jiangsu,2018-2021,100,1000,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+7,Chen2022_JSA,"Chen 2022, Jiangsu",Jiangsu,2018-2021,100,1000,6,Vax screen,Low,Explicit <=1 y vaccination exclusion or adult booster-free cohort
+7,Chen2022_JSA,"Chen 2022, Jiangsu",Jiangsu,2018-2021,100,1000,7,Exact k/n,Low,Primary full-text verified integer counts (3 strata) & IRB deduplication
+8,He2022_ZJ_COVID,"He 2022, Zhejiang",Zhejiang,2020,100,2912,1,Frame,Low,Provincial healthy residents across 11 Zhejiang cities (ages 5–59 y)
+8,He2022_ZJ_COVID,"He 2022, Zhejiang",Zhejiang,2020,100,2912,2,Sampling,Low,Age-stratified random selection across 11 cities
+8,He2022_ZJ_COVID,"He 2022, Zhejiang",Zhejiang,2020,100,2912,3,Sample N,Low,"Screened N = 2,912 (>=500)"
+8,He2022_ZJ_COVID,"He 2022, Zhejiang",Zhejiang,2020,100,2912,4,Age span,Low,Screened ages >=5y (5–59y)
+8,He2022_ZJ_COVID,"He 2022, Zhejiang",Zhejiang,2020,100,2912,5,WHO PT,Low,Wuhan Inst anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+8,He2022_ZJ_COVID,"He 2022, Zhejiang",Zhejiang,2020,100,2912,6,Vax screen,Moderate/Unclear,Age-based screening (>=3–5 y post-18m DTaP) without individual EPI linkage
+8,He2022_ZJ_COVID,"He 2022, Zhejiang",Zhejiang,2020,100,2912,7,Exact k/n,Low,Primary full-text verified integer counts (7 strata) & IRB deduplication
+9,Wang2025_GD_GZ,"Wang 2025, Guangzhou",Guangdong,2020-2022,100,167,1,Frame,Moderate/Unclear,Healthy checkup attendees recruited via Zengcheng sentinel hospital (ages 5–87 y)
+9,Wang2025_GD_GZ,"Wang 2025, Guangzhou",Guangdong,2020-2022,100,167,2,Sampling,Low,Random annual selection across age groups (N = 167 screened >=5 y)
+9,Wang2025_GD_GZ,"Wang 2025, Guangzhou",Guangdong,2020-2022,100,167,3,Sample N,High,Small screened N = 167 (<200)
+9,Wang2025_GD_GZ,"Wang 2025, Guangzhou",Guangdong,2020-2022,100,167,4,Age span,Low,Screened ages >=5y (5–87y)
+9,Wang2025_GD_GZ,"Wang 2025, Guangzhou",Guangdong,2020-2022,100,167,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+9,Wang2025_GD_GZ,"Wang 2025, Guangzhou",Guangdong,2020-2022,100,167,6,Vax screen,Moderate/Unclear,Age-based screening (>=3–5 y post-18m DTaP) without individual EPI linkage
+9,Wang2025_GD_GZ,"Wang 2025, Guangzhou",Guangdong,2020-2022,100,167,7,Exact k/n,Low,Primary full-text verified integer counts (5 strata) & IRB deduplication
+10,Kong2026_GD_ZQ,"Kong 2026, Zhaoqing",Guangdong,2020-2023,100,351,1,Frame,Moderate/Unclear,Healthy physical-checkup attendees at 4 county/district hospitals (ages 4–88 y)
+10,Kong2026_GD_ZQ,"Kong 2026, Zhaoqing",Guangdong,2020-2023,100,351,2,Sampling,Low,Stratified random sampling across 4 counties/districts
+10,Kong2026_GD_ZQ,"Kong 2026, Zhaoqing",Guangdong,2020-2023,100,351,3,Sample N,Moderate/Unclear,Modest screened N = 351 (200–499)
+10,Kong2026_GD_ZQ,"Kong 2026, Zhaoqing",Guangdong,2020-2023,100,351,4,Age span,Low,Screened ages >=4y (4–88y)
+10,Kong2026_GD_ZQ,"Kong 2026, Zhaoqing",Guangdong,2020-2023,100,351,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+10,Kong2026_GD_ZQ,"Kong 2026, Zhaoqing",Guangdong,2020-2023,100,351,6,Vax screen,Moderate/Unclear,Age-based screening (>=3–5 y post-18m DTaP) without individual EPI linkage
+10,Kong2026_GD_ZQ,"Kong 2026, Zhaoqing",Guangdong,2020-2023,100,351,7,Exact k/n,Low,Primary full-text verified integer counts (6 strata) & IRB deduplication
+11,Sun2024_JS,"Sun 2024, Jiangsu",Jiangsu,2019-06/2022-12,80,1234,1,Frame,Low,Community healthy residents across 6 Jiangsu counties (ages 5–85 y)
+11,Sun2024_JS,"Sun 2024, Jiangsu",Jiangsu,2019-06/2022-12,80,1234,2,Sampling,Low,Stratified random sampling across 6 counties
+11,Sun2024_JS,"Sun 2024, Jiangsu",Jiangsu,2019-06/2022-12,80,1234,3,Sample N,Low,"Screened N = 1,234 (>=500)"
+11,Sun2024_JS,"Sun 2024, Jiangsu",Jiangsu,2019-06/2022-12,80,1234,4,Age span,Low,Screened ages >=5y (5–85y)
+11,Sun2024_JS,"Sun 2024, Jiangsu",Jiangsu,2019-06/2022-12,80,1234,5,WHO PT,Low,Quantitative ELISA anti-PT IgG (WHO 06/140) (cutoff 80 IU/mL)
+11,Sun2024_JS,"Sun 2024, Jiangsu",Jiangsu,2019-06/2022-12,80,1234,6,Vax screen,Low,Explicit <=1 y vaccination exclusion or adult booster-free cohort
+11,Sun2024_JS,"Sun 2024, Jiangsu",Jiangsu,2019-06/2022-12,80,1234,7,Exact k/n,Low,Primary full-text verified integer counts (3 strata) & IRB deduplication
+12,Wang2025_XJ_KLMY,"Wang 2025, Karamay",Xinjiang,2022-06 to 2023-10,80,3024,1,Frame,Low,Permanent healthy residents across 4 Karamay districts (ages 5–87 y)
+12,Wang2025_XJ_KLMY,"Wang 2025, Karamay",Xinjiang,2022-06 to 2023-10,80,3024,2,Sampling,High,Explicit convenience sampling across 4 districts
+12,Wang2025_XJ_KLMY,"Wang 2025, Karamay",Xinjiang,2022-06 to 2023-10,80,3024,3,Sample N,Low,"Screened N = 3,024 (>=500)"
+12,Wang2025_XJ_KLMY,"Wang 2025, Karamay",Xinjiang,2022-06 to 2023-10,80,3024,4,Age span,Low,Screened ages >=5y (5–87y)
+12,Wang2025_XJ_KLMY,"Wang 2025, Karamay",Xinjiang,2022-06 to 2023-10,80,3024,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 80 IU/mL)
+12,Wang2025_XJ_KLMY,"Wang 2025, Karamay",Xinjiang,2022-06 to 2023-10,80,3024,6,Vax screen,Moderate/Unclear,Age-based screening (>=3–5 y post-18m DTaP) without individual EPI linkage
+12,Wang2025_XJ_KLMY,"Wang 2025, Karamay",Xinjiang,2022-06 to 2023-10,80,3024,7,Exact k/n,Low,Primary full-text verified integer counts (8 strata) & IRB deduplication
+13,Liu2026_Hunan,"Liu 2026, Hunan",Hunan,2023-03,100,3009,1,Frame,Low,Provincial healthy-resident serum bank across 7 Hunan cities (ages 3–88 y)
+13,Liu2026_Hunan,"Liu 2026, Hunan",Hunan,2023-03,100,3009,2,Sampling,Low,Multistage random sampling across 7 cities and townships
+13,Liu2026_Hunan,"Liu 2026, Hunan",Hunan,2023-03,100,3009,3,Sample N,Low,"Screened N = 3,009 (>=500)"
+13,Liu2026_Hunan,"Liu 2026, Hunan",Hunan,2023-03,100,3009,4,Age span,Low,Screened ages >=3y (3–88y)
+13,Liu2026_Hunan,"Liu 2026, Hunan",Hunan,2023-03,100,3009,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+13,Liu2026_Hunan,"Liu 2026, Hunan",Hunan,2023-03,100,3009,6,Vax screen,Moderate/Unclear,Age-based screening (>=3–5 y post-18m DTaP) without individual EPI linkage
+13,Liu2026_Hunan,"Liu 2026, Hunan",Hunan,2023-03,100,3009,7,Exact k/n,Low,Primary full-text verified integer counts (9 strata) & IRB deduplication
+14,Duan2026_GD_SZ,"Duan 2026, Shenzhen",Guangdong,2023,100,2211,1,Frame,Low,Community permanent residents in Shenzhen Futian & Nanshan (ages 4–92 y)
+14,Duan2026_GD_SZ,"Duan 2026, Shenzhen",Guangdong,2023,100,2211,2,Sampling,Low,Multistage stratified random community sampling
+14,Duan2026_GD_SZ,"Duan 2026, Shenzhen",Guangdong,2023,100,2211,3,Sample N,Low,"Screened N = 2,211 (>=500)"
+14,Duan2026_GD_SZ,"Duan 2026, Shenzhen",Guangdong,2023,100,2211,4,Age span,Low,Screened ages >=4y (4–92y)
+14,Duan2026_GD_SZ,"Duan 2026, Shenzhen",Guangdong,2023,100,2211,5,WHO PT,Low,Virion/Serion anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+14,Duan2026_GD_SZ,"Duan 2026, Shenzhen",Guangdong,2023,100,2211,6,Vax screen,Moderate/Unclear,Age-based screening (>=3–5 y post-18m DTaP) without individual EPI linkage
+14,Duan2026_GD_SZ,"Duan 2026, Shenzhen",Guangdong,2023,100,2211,7,Exact k/n,Low,Primary full-text verified integer counts (8 strata) & IRB deduplication
+15,Liu2024_HZ,"Liu 2024, Huzhou",Zhejiang,2023,100,630,1,Frame,Low,"Community healthy residents in Huzhou, Zhejiang (ages 5–85 y)"
+15,Liu2024_HZ,"Liu 2024, Huzhou",Zhejiang,2023,100,630,2,Sampling,Low,Multistage stratified random community sampling
+15,Liu2024_HZ,"Liu 2024, Huzhou",Zhejiang,2023,100,630,3,Sample N,Low,Screened N = 630 (>=500)
+15,Liu2024_HZ,"Liu 2024, Huzhou",Zhejiang,2023,100,630,4,Age span,Low,Screened ages >=5y (5–85y)
+15,Liu2024_HZ,"Liu 2024, Huzhou",Zhejiang,2023,100,630,5,WHO PT,Low,Euroimmun anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+15,Liu2024_HZ,"Liu 2024, Huzhou",Zhejiang,2023,100,630,6,Vax screen,Moderate/Unclear,Age-based screening (>=3–5 y post-18m DTaP) without individual EPI linkage
+15,Liu2024_HZ,"Liu 2024, Huzhou",Zhejiang,2023,100,630,7,Exact k/n,Low,Primary full-text verified integer counts (5 strata) & IRB deduplication
+16,Zhang2025_SD_Serial,"Zhang 2025, Shandong",Shandong,2017–2023,100,7702,1,Frame,Low,Community healthy residents across Shandong 2017–2023 (ages 3–81 y)
+16,Zhang2025_SD_Serial,"Zhang 2025, Shandong",Shandong,2017–2023,100,7702,2,Sampling,Low,Multistage stratified random annual surveillance sampling
+16,Zhang2025_SD_Serial,"Zhang 2025, Shandong",Shandong,2017–2023,100,7702,3,Sample N,Low,"Screened N = 7,702 (>=500)"
+16,Zhang2025_SD_Serial,"Zhang 2025, Shandong",Shandong,2017–2023,100,7702,4,Age span,Low,Screened ages >=3y (3–81y)
+16,Zhang2025_SD_Serial,"Zhang 2025, Shandong",Shandong,2017–2023,100,7702,5,WHO PT,Low,Euroimmun anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+16,Zhang2025_SD_Serial,"Zhang 2025, Shandong",Shandong,2017–2023,100,7702,6,Vax screen,Low,Explicit <=1 y vaccination exclusion or adult booster-free cohort
+16,Zhang2025_SD_Serial,"Zhang 2025, Shandong",Shandong,2017–2023,100,7702,7,Exact k/n,Low,Primary full-text verified integer counts (35 strata) & IRB deduplication
+17,Zhang2026_SD6,"Zhang 2026, Shandong",Shandong,2024-11/2024-12,100,1580,1,Frame,Low,Community permanent residents across 6 Shandong cities in 2024 (ages 3–85 y)
+17,Zhang2026_SD6,"Zhang 2026, Shandong",Shandong,2024-11/2024-12,100,1580,2,Sampling,Low,"Stratified random sampling across eastern, central, and western regions"
+17,Zhang2026_SD6,"Zhang 2026, Shandong",Shandong,2024-11/2024-12,100,1580,3,Sample N,Low,"Screened N = 1,580 (>=500)"
+17,Zhang2026_SD6,"Zhang 2026, Shandong",Shandong,2024-11/2024-12,100,1580,4,Age span,Low,Screened ages >=3y (3–85y)
+17,Zhang2026_SD6,"Zhang 2026, Shandong",Shandong,2024-11/2024-12,100,1580,5,WHO PT,Low,Euroimmun anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+17,Zhang2026_SD6,"Zhang 2026, Shandong",Shandong,2024-11/2024-12,100,1580,6,Vax screen,Low,Explicit <=1 y vaccination exclusion or adult booster-free cohort
+17,Zhang2026_SD6,"Zhang 2026, Shandong",Shandong,2024-11/2024-12,100,1580,7,Exact k/n,Low,Primary full-text verified integer counts (5 strata) & IRB deduplication
+18,Xu2026_JS6,"Xu 2026, Jiangsu",Jiangsu,2023-2024,80,2192,1,Frame,Low,Healthy community residents across 6 Jiangsu cities (ages 3–85 y)
+18,Xu2026_JS6,"Xu 2026, Jiangsu",Jiangsu,2023-2024,80,2192,2,Sampling,Low,Stratified random sampling across 10 age groups
+18,Xu2026_JS6,"Xu 2026, Jiangsu",Jiangsu,2023-2024,80,2192,3,Sample N,Low,"Screened N = 2,192 (>=500)"
+18,Xu2026_JS6,"Xu 2026, Jiangsu",Jiangsu,2023-2024,80,2192,4,Age span,Low,Screened ages >=3y (3–85y)
+18,Xu2026_JS6,"Xu 2026, Jiangsu",Jiangsu,2023-2024,80,2192,5,WHO PT,Low,Zhengzhou Ete anti-PT IgG (WHO 06/140) (cutoff 80 IU/mL)
+18,Xu2026_JS6,"Xu 2026, Jiangsu",Jiangsu,2023-2024,80,2192,6,Vax screen,Low,Explicit <=1 y vaccination exclusion or adult booster-free cohort
+18,Xu2026_JS6,"Xu 2026, Jiangsu",Jiangsu,2023-2024,80,2192,7,Exact k/n,Low,Primary full-text verified integer counts (9 strata) & IRB deduplication
+19,Yuan2026_WJ,"Yuan 2026, Wujin",Jiangsu,2024,80,360,1,Frame,Low,"Healthy community residents in Wujin District, Changzhou (ages 6–85 y)"
+19,Yuan2026_WJ,"Yuan 2026, Wujin",Jiangsu,2024,80,360,2,Sampling,Moderate/Unclear,Age-stratified cross-sectional recruitment without explicit randomization details
+19,Yuan2026_WJ,"Yuan 2026, Wujin",Jiangsu,2024,80,360,3,Sample N,Moderate/Unclear,Modest screened N = 360 (200–499)
+19,Yuan2026_WJ,"Yuan 2026, Wujin",Jiangsu,2024,80,360,4,Age span,Low,Screened ages >=6y (6–85y)
+19,Yuan2026_WJ,"Yuan 2026, Wujin",Jiangsu,2024,80,360,5,WHO PT,Low,Zhengzhou Yite anti-PT IgG (WHO 06/140) (cutoff 80 IU/mL)
+19,Yuan2026_WJ,"Yuan 2026, Wujin",Jiangsu,2024,80,360,6,Vax screen,Low,Explicit <=1 y vaccination exclusion or adult booster-free cohort
+19,Yuan2026_WJ,"Yuan 2026, Wujin",Jiangsu,2024,80,360,7,Exact k/n,Low,Primary full-text verified integer counts (5 strata) & IRB deduplication
+20,Fu2026_Jilin,"Fu 2026, Jilin",Jilin,2024,40,1983,1,Frame,Low,Healthy permanent residents across 9 Jilin prefectures/cities (ages 5–69 y)
+20,Fu2026_Jilin,"Fu 2026, Jilin",Jilin,2024,40,1983,2,Sampling,Low,Multistage stratified cluster random sampling across 9 prefectures
+20,Fu2026_Jilin,"Fu 2026, Jilin",Jilin,2024,40,1983,3,Sample N,Low,"Screened N = 1,983 (>=500)"
+20,Fu2026_Jilin,"Fu 2026, Jilin",Jilin,2024,40,1983,4,Age span,Low,Screened ages >=5y (5–69y)
+20,Fu2026_Jilin,"Fu 2026, Jilin",Jilin,2024,40,1983,5,WHO PT,Low,Euroimmun anti-PT IgG (WHO 06/140) (cutoff 40 IU/mL)
+20,Fu2026_Jilin,"Fu 2026, Jilin",Jilin,2024,40,1983,6,Vax screen,Moderate/Unclear,Age-based screening (>=3–5 y post-18m DTaP) without individual EPI linkage
+20,Fu2026_Jilin,"Fu 2026, Jilin",Jilin,2024,40,1983,7,Exact k/n,Low,Primary full-text verified integer counts (3 strata) & IRB deduplication
+21,Li2025_BJ8,"Li 2025, Beijing",Beijing,2024-09/2025-02,100,1608,1,Frame,Low,Community healthy residents across 80 committees in 8 Beijing districts (ages 5–85 y)
+21,Li2025_BJ8,"Li 2025, Beijing",Beijing,2024-09/2025-02,100,1608,2,Sampling,Low,Multistage stratified random sampling across 8 districts
+21,Li2025_BJ8,"Li 2025, Beijing",Beijing,2024-09/2025-02,100,1608,3,Sample N,Low,"Screened N = 1,608 (>=500)"
+21,Li2025_BJ8,"Li 2025, Beijing",Beijing,2024-09/2025-02,100,1608,4,Age span,Low,Screened ages >=5y (5–85y)
+21,Li2025_BJ8,"Li 2025, Beijing",Beijing,2024-09/2025-02,100,1608,5,WHO PT,Low,Euroimmun anti-PT IgG (WHO 06/140) (cutoff 100 IU/mL)
+21,Li2025_BJ8,"Li 2025, Beijing",Beijing,2024-09/2025-02,100,1608,6,Vax screen,Moderate/Unclear,Age-based screening (>=3–5 y post-18m DTaP) without individual EPI linkage
+21,Li2025_BJ8,"Li 2025, Beijing",Beijing,2024-09/2025-02,100,1608,7,Exact k/n,Low,Primary full-text verified integer counts (8 strata) & IRB deduplication
+22,Liu2026_HN,"Liu 2026, Henan",Henan,2024,40,7776,1,Frame,Low,Permanent healthy residents across 16 Henan cities (31 townships; ages 3–79 y)
+22,Liu2026_HN,"Liu 2026, Henan",Henan,2024,40,7776,2,Sampling,Low,Multistage simple random sampling across 16 cities
+22,Liu2026_HN,"Liu 2026, Henan",Henan,2024,40,7776,3,Sample N,Low,"Screened N = 7,776 (>=500)"
+22,Liu2026_HN,"Liu 2026, Henan",Henan,2024,40,7776,4,Age span,Low,Screened ages >=3y (3–79y)
+22,Liu2026_HN,"Liu 2026, Henan",Henan,2024,40,7776,5,WHO PT,Low,Zhengzhou Ete anti-PT IgG (WHO 06/140) (cutoff 40 IU/mL)
+22,Liu2026_HN,"Liu 2026, Henan",Henan,2024,40,7776,6,Vax screen,Low,Explicit <=1 y vaccination exclusion or adult booster-free cohort
+22,Liu2026_HN,"Liu 2026, Henan",Henan,2024,40,7776,7,Exact k/n,Low,Primary full-text verified integer counts (4 strata) & IRB deduplication

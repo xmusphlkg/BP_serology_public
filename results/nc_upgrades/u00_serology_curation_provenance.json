@@ -191,7 +191,7 @@
       "study_id": "Liu2024_HZ",
       "province": "Zhejiang",
       "era": "early_rebound_2022_2023",
-      "assay_family": "Virion_Serion",
+      "assay_family": "Euroimmun",
       "cutoff_iu_ml": 100,
       "n_strata": 5,
       "k_sum": 9,

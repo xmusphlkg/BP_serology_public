@@ -1,5 +1,9 @@
 figure	width_mm	height_mm	n_text_grobs	n_out_of_bounds	oob_detail
-SuppFig_S3_Antibody_Kernels_Booster_Calibration	228	122	75	0	PASS (0 clipped, 0 overlaps)
-SuppFig_S4_5D_Likelihood_Slices_Cohort_Audit	228	126	107	0	PASS (0 clipped, 0 overlaps)
-SuppFig_S5_AllAge_Dynamic_PPV_AgeMatrix_Residuals	228	124	73	0	PASS (0 clipped, 0 overlaps)
-SuppFig_S6_Netherlands_Platform_PiCo_IgA_ROC	228	124	74	0	PASS (0 clipped, 0 overlaps)
+SuppFig_S2_Global_Evidence_Quality_Sensitivity	228	144	93	0	PASS (0 clipped, 0 overlaps)
+SuppFig_S4_Antibody_Kernels_Booster_Calibration	228	136	84	0	PASS (0 clipped, 0 overlaps)
+SuppFig_S5_5D_Likelihood_Slices_Cohort_Audit	228	140	95	0	PASS (0 clipped, 0 overlaps)
+SuppFig_S6_AllAge_Dynamic_PPV_AgeMatrix_Residuals	228	138	73	0	PASS (0 clipped, 0 overlaps)
+SuppFig_S7_Netherlands_Platform_PiCo_IgA_ROC	228	138	74	0	PASS (0 clipped, 0 overlaps)
+SuppFig_S8_Russia_Sep2025_PostCollapse_Hangover	228	104	72	0	PASS (0 clipped, 0 overlaps)
+SuppFig_S9_Robustness_EmpiricalPPV_CoPurifiedOSSE	228	140	101	0	PASS (0 clipped, 0 overlaps)
+SuppFig_S10_Zhejiang_Individual_Serology_Audit	228	148	93	0	PASS (0 clipped, 0 overlaps)

@@ -44,7 +44,7 @@ nc_read_json <- function(dir_key, filename) {
 # --- Typography & Colorblind-Safe Mineral Palette -----------------------------
 nc_font     <- "Arial"
 nc_width_mm <- 236
-nc_sizes    <- c(title = 7.2, tick = 6.3, key = 5.9, annot = 5.6, tag = 9.2)
+nc_sizes    <- c(title = 8.4, tick = 7.4, key = 7.4, annot = 6.6, tag = 10.6)
 
 nc_pal <- c(
   ink       = "#1C252C",
@@ -65,6 +65,30 @@ nc_pal <- c(
   tint_warm = "#FDF6E8",
   rule      = "#C4CDD4",
   grid_soft = "#E1E7EC"
+)
+
+# --- Cross-Figure Semantic Color Registry (Identical Metric = Identical Color) -
+nc_sem <- c(
+  true_inf      = "#1F6391",
+  nb2_fit       = "#B8731A",
+  obs_pts       = "#1C252C",
+  notif_bar     = "#8D99A4",
+  est_static    = "#C84B31",
+  est_fppv      = "#9C6B1E",
+  est_euler     = "#76549A",
+  est_lagr_kn   = "#1B7F6E",
+  est_lagr_bl   = "#1B4F72",
+  est_lagr_ms   = "#4E8A3C",
+  kit_serion    = "#2C3E6B",
+  kit_euroimmun = "#D96B27",
+  kit_domestic  = "#2A8277",
+  age_5_9       = "#D1495B",
+  age_10_17     = "#2E6F52",
+  age_18_39     = "#6A51A3",
+  ch_recent     = "#B23A48",
+  ch_residual   = "#D49A35",
+  ch_boost      = "#5A9BD5",
+  ch_bg         = "#BAC4CC"
 )
 
 # --- Core Editorial Theme & Legend Helpers ------------------------------------
@@ -98,12 +122,12 @@ nc_theme <- function(base_size = nc_sizes[["title"]]) {
     )
 }
 
-nc_bot_leg <- function(key_w = 2.6, txt_sz = 4.9, title_sz = 5.0, sp_x = 0.75, box = "horizontal") {
+nc_bot_leg <- function(key_w = 2.8, txt_sz = nc_sizes[["tick"]], title_sz = nc_sizes[["tick"]], sp_x = 0.75, box = "horizontal") {
   theme(
     legend.position      = "bottom",
     legend.box           = box,
-    legend.margin        = margin(t = 0.3, b = 0),
-    legend.key.size      = grid::unit(2.2, "mm"),
+    legend.margin        = margin(t = 0.4, b = 0),
+    legend.key.size      = grid::unit(2.4, "mm"),
     legend.key.width     = grid::unit(key_w, "mm"),
     legend.key.spacing.x = grid::unit(sp_x, "mm"),
     legend.title         = element_text(size = title_sz, face = "bold", colour = nc_pal[["ink"]]),
@@ -111,11 +135,11 @@ nc_bot_leg <- function(key_w = 2.6, txt_sz = 4.9, title_sz = 5.0, sp_x = 0.75, b
   )
 }
 
-nc_bot_bar <- function(bar_w = 22.0, bar_h = 1.8, txt_sz = 4.8, title_sz = 4.9) {
+nc_bot_bar <- function(bar_w = 22.0, bar_h = 2.0, txt_sz = nc_sizes[["tick"]], title_sz = nc_sizes[["tick"]]) {
   # ggplot2 guide_colorbar defaults barwidth to 5 * legend.key.width
   theme(
     legend.position   = "bottom",
-    legend.margin     = margin(t = 0.3, b = 0),
+    legend.margin     = margin(t = 0.4, b = 0),
     legend.key.width  = grid::unit(bar_w / 5, "mm"),
     legend.key.height = grid::unit(bar_h, "mm"),
     legend.title      = element_text(size = title_sz, face = "bold", colour = nc_pal[["ink"]]),

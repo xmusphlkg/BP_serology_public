@@ -287,14 +287,15 @@ class TestDualEngineVerificationAndFigures(unittest.TestCase):
             "nc_plan_a/Fig2_NonEquilibrium_Theory_SimRecovery.png",
             "nc_plan_a/Fig3_China_5D_Identifiability_Hysteresis.png",
             "nc_plan_a/Fig4_MRBP_Age_Surge_Collapse_2021_2025.png",
-            "nc_plan_a/Fig5_Schedule_Switch_ZeroOracle_OSSE.png",
-            "nc_plan_a/Fig6_Independent_External_Validation.png",
+            "nc_plan_a/Fig5_Independent_External_Validation.png",
+            "nc_plan_a/Fig6_Schedule_Switch_ZeroOracle_OSSE.png",
             "nc_plan_a/SuppFig_S1_PRISMA_Flow.png",
-            "nc_plan_a/SuppFig_S2_Model_Architecture.png",
-            "nc_plan_a/SuppFig_S3_Antibody_Kernels_Booster_Calibration.png",
-            "nc_plan_a/SuppFig_S4_5D_Likelihood_Slices_Cohort_Audit.png",
-            "nc_plan_a/SuppFig_S5_AllAge_Dynamic_PPV_AgeMatrix_Residuals.png",
-            "nc_plan_a/SuppFig_S6_Netherlands_Platform_PiCo_IgA_ROC.png",
+            "nc_plan_a/SuppFig_S2_Global_Evidence_Quality_Sensitivity.png",
+            "nc_plan_a/SuppFig_S3_Model_Architecture.png",
+            "nc_plan_a/SuppFig_S4_Antibody_Kernels_Booster_Calibration.png",
+            "nc_plan_a/SuppFig_S5_5D_Likelihood_Slices_Cohort_Audit.png",
+            "nc_plan_a/SuppFig_S6_AllAge_Dynamic_PPV_AgeMatrix_Residuals.png",
+            "nc_plan_a/SuppFig_S7_Netherlands_Platform_PiCo_IgA_ROC.png",
         ]
         expected_pngs = list(nc_expected_pngs)
         if (paths.ROOT / "src/figures_r/ch4_sero_fusion_figures_cn.R").is_file():

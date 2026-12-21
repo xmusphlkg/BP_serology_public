@@ -6,7 +6,7 @@
 # physical-millimeter clipping & text-collision QA audit tables.
 #
 # Usage:
-#   Rscript src/figures_r/nc_plan_a_main_figures_en.R             # build all 12
+#   Rscript src/figures_r/nc_plan_a_main_figures_en.R             # build all 16
 #   Rscript src/figures_r/nc_plan_a_main_figures_en.R fig4 fig6   # build subset
 # ==============================================================================
 
@@ -24,14 +24,18 @@ main_scripts <- c(
 
 supp_schematic_scripts <- c(
   supp1 = "src/figures_r/supp_fig1_prisma.R",
-  supp2 = "src/figures_r/supp_fig2_model_architecture.R"
+  supp3 = "src/figures_r/supp_fig3_model_architecture.R"
 )
 
 supp_data_scripts <- c(
-  supp3 = "src/figures_r/supp_fig3_antibody_kernels.R",
-  supp4 = "src/figures_r/supp_fig4_likelihood_cohort_audit.R",
-  supp5 = "src/figures_r/supp_fig5_dynamic_ppv_residuals.R",
-  supp6 = "src/figures_r/supp_fig6_netherlands_pico_roc.R"
+  supp2 = "src/figures_r/supp_fig2_global_quality_sensitivity.R",
+  supp4 = "src/figures_r/supp_fig4_antibody_kernels.R",
+  supp5 = "src/figures_r/supp_fig5_likelihood_cohort_audit.R",
+  supp6 = "src/figures_r/supp_fig6_dynamic_ppv_residuals.R",
+  supp7 = "src/figures_r/supp_fig7_netherlands_pico_roc.R",
+  supp8 = "src/figures_r/supp_fig8_russia_sep2025_hangover.R",
+  supp9  = "src/figures_r/supp_fig9_robustness_empirical_ppv.R",
+  supp10 = "src/figures_r/supp_fig10_zhejiang_individual_audit.R"
 )
 
 all_scripts <- c(main_scripts, supp_schematic_scripts, supp_data_scripts)
@@ -48,7 +52,7 @@ patch_qa_tsv <- function(tsv_path, new_rows) {
   if (is.null(new_rows) || nrow(new_rows) == 0L || !file.exists(tsv_path)) return(invisible(NULL))
   old <- readr::read_tsv(tsv_path, show_col_types = FALSE)
   upd <- dplyr::bind_rows(dplyr::filter(old, !(figure %in% new_rows$figure)), new_rows)
-  ord <- match(old$figure, upd$figure)
+  ord <- match(c(old$figure, setdiff(new_rows$figure, old$figure)), upd$figure)
   upd <- upd[ord[!is.na(ord)], , drop = FALSE]
   readr::write_tsv(upd, tsv_path)
 }
@@ -78,7 +82,7 @@ readr::write_tsv(qa_supp, out_supp)
 
 cat(sprintf("\n=== Main Figures Physical-mm QA Audit (%s) ===\n", out_main))
 print(as.data.frame(qa_main))
-cat(sprintf("\n=== Supplementary Data Figures S3–S6 QA Audit (%s) ===\n", out_supp))
+cat(sprintf("\n=== Supplementary Data Figures S2 & S4–S10 QA Audit (%s) ===\n", out_supp))
 print(as.data.frame(qa_supp))
 
 if (any(qa_main$n_out_of_bounds > 0) || any(qa_supp$n_out_of_bounds > 0)) {

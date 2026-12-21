@@ -1,21 +1,21 @@
 area,province,coverage_tier,who_studies,who_strata,who_n_tested,who_k_pos,quant60_studies,quant60_strata,centroid_x,centroid_y
 CN-AH,Anhui,No published serosurvey,0,0,0,0,0,0,0.73956,0.4981
-CN-BJ,Beijing,WHO 06/140 pure PT-IgG calibration,2,14,3629,27,0,0,0.70514,0.67217
-CN-CQ,Chongqing,WHO 06/140 pure PT-IgG calibration,1,4,719,10,0,0,0.57101,0.43514
+CN-BJ,Beijing,WHO 06/140 pure anti-PT IgG calibration,2,14,3629,27,0,0,0.70514,0.67217
+CN-CQ,Chongqing,WHO 06/140 pure anti-PT IgG calibration,1,4,719,10,0,0,0.57101,0.43514
 CN-FJ,Fujian,Non-WHO / mixed-antigen survey only,0,0,0,0,0,0,0.77904,0.36914
-CN-GD,Guangdong,WHO 06/140 pure PT-IgG calibration,3,19,2729,49,0,0,0.68233,0.29443
+CN-GD,Guangdong,WHO 06/140 pure anti-PT IgG calibration,3,19,2729,49,0,0,0.68233,0.29443
 CN-GS,Gansu,Non-WHO / mixed-antigen survey only,0,0,0,0,0,0,0.47876,0.5804
-CN-GX,Guangxi,WHO 06/140 pure PT-IgG calibration,1,9,7924,204,0,0,0.58963,0.3066
+CN-GX,Guangxi,WHO 06/140 pure anti-PT IgG calibration,1,9,7924,204,0,0,0.58963,0.3066
 CN-GZ,Guizhou,Non-WHO / mixed-antigen survey only,0,0,0,0,0,0,0.55679,0.37213
-CN-HA,Henan,WHO 06/140 pure PT-IgG calibration,1,4,7776,615,0,0,0.67958,0.53124
+CN-HA,Henan,WHO 06/140 pure anti-PT IgG calibration,1,4,7776,615,0,0,0.67958,0.53124
 CN-HB,Hubei,Non-WHO / mixed-antigen survey only,0,0,0,0,0,0,0.64793,0.46336
 CN-HE,Hebei,Non-WHO / mixed-antigen survey only,0,0,0,0,0,0,0.70399,0.66319
 CN-HI,Hainan,No published serosurvey,0,0,0,0,0,0,0.61994,0.20688
 CN-HK,Hong Kong,No published serosurvey,0,0,0,0,0,0,0.7044,0.28194
 CN-HL,Heilongjiang,No published serosurvey,0,0,0,0,0,0,0.84,0.87275
-CN-HN,Hunan,WHO 06/140 pure PT-IgG calibration,1,9,3009,21,0,0,0.64412,0.38352
-CN-JL,Jilin,WHO 06/140 pure PT-IgG calibration,1,3,1983,182,0,0,0.85336,0.77188
-CN-JS,Jiangsu,WHO 06/140 pure PT-IgG calibration,4,20,4786,236,1,15,0.76721,0.52442
+CN-HN,Hunan,WHO 06/140 pure anti-PT IgG calibration,1,9,3009,21,0,0,0.64412,0.38352
+CN-JL,Jilin,WHO 06/140 pure anti-PT IgG calibration,1,3,1983,182,0,0,0.85336,0.77188
+CN-JS,Jiangsu,WHO 06/140 pure anti-PT IgG calibration,4,20,4786,236,1,15,0.76721,0.52442
 CN-JX,Jiangxi,No published serosurvey,0,0,0,0,0,0,0.72298,0.39105
 CN-LN,Liaoning,No published serosurvey,0,0,0,0,0,0,0.79418,0.70648
 CN-MO,Macau,No published serosurvey,0,0,0,0,0,0,0.69234,0.27482
@@ -25,11 +25,11 @@ CN-QH,Qinghai,Non-WHO / mixed-antigen survey only,0,0,0,0,0,0,0.37059,0.55853
 CN-SC,Sichuan,Non-WHO / mixed-antigen survey only,0,0,0,0,0,0,0.47943,0.45484
 CN-SD,Shandong,WHO 06/140 + 8-yr serial (Shandong),2,40,9282,249,0,0,0.74985,0.59224
 CN-SH,Shanghai,Non-WHO / mixed-antigen survey only,0,0,0,0,0,0,0.81583,0.48689
-CN-SN,Shaanxi,WHO 06/140 pure PT-IgG calibration,2,6,5621,67,0,0,0.58203,0.5572
+CN-SN,Shaanxi,WHO 06/140 pure anti-PT IgG calibration,2,6,5621,67,0,0,0.58203,0.5572
 CN-SX,Shanxi,Non-WHO / mixed-antigen survey only,0,0,0,0,0,0,0.64618,0.61303
 CN-TJ,Tianjin,Non-WHO / mixed-antigen survey only,0,0,0,0,0,0,0.7228,0.65668
 CN-TW,Taiwan,No published serosurvey,0,0,0,0,0,0,0.83722,0.32833
-CN-XJ,Xinjiang,WHO 06/140 pure PT-IgG calibration,2,10,3407,114,0,0,0.16447,0.7145
+CN-XJ,Xinjiang,WHO 06/140 pure anti-PT IgG calibration,2,10,3407,114,0,0,0.16447,0.7145
 CN-XZ,Tibet,No published serosurvey,0,0,0,0,0,0,0.22999,0.49523
 CN-YN,Yunnan,Non-WHO / mixed-antigen survey only,0,0,0,0,0,0,0.45478,0.34016
-CN-ZJ,Zhejiang,WHO 06/140 pure PT-IgG calibration,2,12,3542,20,0,0,0.80634,0.44029
+CN-ZJ,Zhejiang,WHO 06/140 pure anti-PT IgG calibration,2,12,3542,20,0,0,0.80634,0.44029

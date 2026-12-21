@@ -6,7 +6,7 @@
     "E5_lagrangian_blind_epistemic draws misspecified (D_R, eta_b, psi_boost, b0) blindly from wide Uniform priors [20..65y, 0.35..0.90, 0.40..1.00, 0.001..0.005].",
     "E6_lagrangian_structural_misspec runs the unperturbed uniform-eta_b Lagrangian inverter with standard serion_2008_scaled kernel and blind Uniform priors on structurally perturbed synthetic data (age-varying eta_b, 1.22x faster decay kernel, b0=0.0040, AR(1) reporting drift)."
   ],
-  "runtime_sec": 1223.44,
+  "runtime_sec": 732.01,
   "n_replicates": 20,
   "mathematical_definition_dynamic_ppv": "Exact Aumann-Shapley competing-hazard decomposition of Lagrangian birth-cohort seroprevalence p(x,t;c) = 1 - exp(-(Lambda_inf_<1y + Lambda_inf_1_10y + Lambda_boost + Lambda_b0)) with Lambda_b0 = -ln(1 - b0), yielding p_k = p * Lambda_k / Lambda_all and PPV_recent(a,t;c) = (W_a @ p_inf_<1y) / (W_a @ p_tot).",
   "ground_truth_config": {

@@ -101,16 +101,17 @@ TGT_DIST_S0[6, 5], TGT_DIST_S0[6, 6] = 0.05, 0.95
 TGT_DIST_S0[7, 5], TGT_DIST_S0[7, 6] = 0.03, 0.97
 
 # Post-2025 Schedule S1: 2-4-6-18m DTaP + 6y DTaP booster (effective Jan 1, 2025)
-#   - Dose 1 moved from 3m to 2m: [2, 3)m third of 0-2m bin achieves ~90% Dose-1 coverage -> vcov[0]=0.30 in V1_rec
-#   - 3-11m timeliness & 6m Dose-3 completion -> vcov[1]=0.90, (0.15 V1_rec, 0.35 V2_rec, 0.50 V3_rec)
-#   - 6y DTaP booster in 5-9y bin (replacing DT): 92% school-entry booster uptake restores waned vaccinees to V3_rec
-VAX_COV_S1 = np.array([0.30, 0.9000, 0.9200, 0.9400, 0.7200, 0.20, 0.12, 0.08], dtype=np.float64)
+#   - 0-2m (a=0): VAX_COV_S1[0]=0.0 (no target-relaxation double-counting); Dose-1 advancement
+#     from 3m to 2m is driven solely by explicit fl_2m with a 14-day post-Dose-1 immune lag
+#     (protected fraction 0.92 * 16/90 = 0.1636 of 0-2m person-time).
+#   - 3-11m (a=1): modest 2-4-6m timeliness gain (vcov=0.88; 0.15 V1_rec, 0.35 V2_rec, 0.50 V3_rec).
+#   - Ages >=1y (a>=2): identical to S0 so 6y booster protection enters solely via explicit
+#     age-6 cohort flow in 5-9y (a=3) into temporary V_bster (idx 30, 2.18y -> V3_wan) and V3_rec,
+#     propagating naturally into 10-17y via demographic cohort aging (zero premature leakage).
+VAX_COV_S1 = VAX_COV_S0.copy()
+VAX_COV_S1[1] = 0.8800
 TGT_DIST_S1 = TGT_DIST_S0.copy()
-TGT_DIST_S1[0, 1] = 1.00
 TGT_DIST_S1[1, 1], TGT_DIST_S1[1, 3], TGT_DIST_S1[1, 5] = 0.15, 0.35, 0.50
-TGT_DIST_S1[2, 5], TGT_DIST_S1[2, 6] = 0.70, 0.30
-TGT_DIST_S1[3, 5], TGT_DIST_S1[3, 6] = 0.82, 0.18
-TGT_DIST_S1[4, 5], TGT_DIST_S1[4, 6] = 0.42, 0.58
 
 SEAS_AMP = 0.2993511246984506
 SEAS_PHASE = 155.33919112558587
@@ -780,11 +781,11 @@ def _rhs_sveiars_nb(
     vcov = vcov_s1 if use_new else vcov_s0
     tdist = tdist_s1 if use_new else tdist_s0
 
-    dY = np.zeros((8, 30), dtype=np.float64)
+    dY = np.zeros((8, 31), dtype=np.float64)
     N = np.zeros(8, dtype=np.float64)
     for a in range(8):
         s = 0.0
-        for j in range(30):
+        for j in range(31):
             v = st[a, j]
             if v > 0.0:
                 s += v
@@ -884,6 +885,15 @@ def _rhs_sveiars_nb(
         dY[a, 29] += alpha_r * rv - alpha_w * wv - bsf - bkf
         dY[a, 0] += alpha_w * wv
 
+        # Temporary infection-blocking booster compartment V_bster (idx 30):
+        # wanes at acellular vaccine rate W_VAX (mean 2.18 yr) into V3_rec (idx 5, retaining clinical
+        # protection before waning to V3_wan -> S0), avoiding artificial 40-yr natural immunity R.
+        vb = st[a, 30] if st[a, 30] > 0.0 else 0.0
+        if vb > 0.0:
+            fvb = W_VAX * vb
+            dY[a, 30] -= fvb
+            dY[a, 5] += fvb
+
         if vcov[a] > 0.0:
             td = 0.0
             defs = np.zeros(7, dtype=np.float64)
@@ -891,6 +901,8 @@ def _rhs_sveiars_nb(
                 if tdist[a, o] > 0.0:
                     des = N[a] * vcov[a] * tdist[a, o]
                     cur = st[a, o] if st[a, o] > 0.0 else 0.0
+                    if o == 5 and vb > 0.0:
+                        cur += vb
                     if des > cur:
                         defs[o] = des - cur
                         td += defs[o]
@@ -922,12 +934,13 @@ def _rhs_sveiars_nb(
             vax_pt_inc[2] += N[2] * r_18m
 
         # Explicit 2-month-old Dose-1 advancement in 0-2m (a == 0) under 2025 Schedule S1:
-        # Moving Dose 1 from 3m to 2m immunizes ~92% of infants entering month 2 (the final third of 0-2m),
-        # conferring V1_rec clinical/hospitalization protection during the critical [2, 3) month window.
+        # Moving Dose 1 from 3m to 2m (day 60) with 92% coverage and a 14-day post-Dose-1 immune lag
+        # protects days 74-90 (16/90 of 0-2m person-time): f_prot = 0.92 * 16/90 = 0.16356 ->
+        # exact exponential-bin transfer rate r_eff = f_prot / (1 - f_prot) * aging_rate[0] = 0.19554 * aging_rate[0].
         if use_new and a == 0:
             ramp_2m = min(1.0, max(0.0, (cal_yr - switch_year) / 0.25))
             s0_inf = st[0, 0] if st[0, 0] > 0.0 else 0.0
-            fl_2m = ramp_2m * 0.92 * aging_rate[0] * 0.45 * s0_inf
+            fl_2m = ramp_2m * 0.19554 * aging_rate[0] * s0_inf
             if fl_2m > 0.05 * s0_inf:
                 fl_2m = 0.05 * s0_inf
             dY[0, 0] -= fl_2m
@@ -937,18 +950,18 @@ def _rhs_sveiars_nb(
         # Explicit 6-year-old school-entry 5th-dose DTaP booster in 5-9y (a == 3) under 2025 Schedule S1:
         # 1/5 of the 5-9y bin crosses age 6y per year; booster_6y_cov (~0.92) boosts children whose
         # infant DTaP protection waned into V_wan (2, 4, 6), S_0 (0), or waned memory W (29), conferring
-        # high initial infection-blocking & disease protection (McGirr & Fisman Pediatrics 2015: ~85% Yr-1 VE)
-        # while eliciting an acute DTaP anti-PT IgG antibody pulse across all boosted 6-year-olds.
+        # temporary anamnestic infection-blocking protection V_bster (idx 30, waning at W_VAX = 2.18 yr -> V3_wan)
+        # and leaky V3_rec protection (idx 5) while eliciting an acute DTaP anti-PT IgG antibody pulse.
         if use_new and a == 3 and booster_6y_cov > 0.0:
             ramp_b = min(1.0, max(0.0, (cal_yr - switch_year) / 0.5))
             rate_6y = ramp_b * booster_6y_cov / (5.0 * 365.25)
-            f_ster_5th = 0.55  # temporary anamnestic mucosal/systemic infection-blocking fraction
+            f_ster_5th = 0.55  # temporary anamnestic mucosal/systemic infection-blocking fraction (2.18 yr -> V3_wan)
             for wo in (0, 2, 4, 6):
                 vwo = st[3, wo] if st[3, wo] > 0.0 else 0.0
                 if vwo > 0.0:
                     fl_b = rate_6y * vwo
                     dY[3, wo] -= fl_b
-                    dY[3, 28] += f_ster_5th * fl_b
+                    dY[3, 30] += f_ster_5th * fl_b
                     dY[3, 5] += (1.0 - f_ster_5th) * fl_b
             vw_nat = st[3, 29] if st[3, 29] > 0.0 else 0.0
             if vw_nat > 0.0:
@@ -979,18 +992,18 @@ def _rhs_sveiars_nb(
 
     for a in range(7):
         ar = aging_rate[a]
-        for j in range(30):
+        for j in range(31):
             fl = ar * (st[a, j] if st[a, j] > 0.0 else 0.0)
             dY[a, j] -= fl
             dY[a + 1, j] += fl
     dY[0, 0] += by / 365.25
     ar7 = aging_rate[7]
-    for j in range(30):
+    for j in range(31):
         dY[7, j] -= ar7 * (st[7, j] if st[7, j] > 0.0 else 0.0)
 
     for a in range(8):
         ndg = (pt[a] - N[a]) / (30.0 * N[a])
-        for j in range(30):
+        for j in range(31):
             val = st[a, j] if st[a, j] > 0.0 else 0.0
             dY[a, j] += ndg * val
 
@@ -1033,7 +1046,7 @@ def _integrate_sveiars_nb(
     aging_rate: np.ndarray,
     imp_age_w: np.ndarray,
 ):
-    Y = np.zeros((8, 30), dtype=np.float64)
+    Y = np.zeros((8, 31), dtype=np.float64)
     ir = np.array([0.0, 0.02, 0.05, 0.12, 0.25, 0.45, 0.52, 0.58])
     iw = np.array([0.0, 0.01, 0.02, 0.08, 0.15, 0.25, 0.28, 0.28])
     for a in range(8):
@@ -1133,7 +1146,7 @@ def _integrate_sveiars_nb(
         )
         Y = Y + (dt_days / 6.0) * (k1 + 2.0 * k2 + 2.0 * k3 + k4)
         for a in range(8):
-            for j in range(30):
+            for j in range(31):
                 if Y[a, j] < 0.0:
                     Y[a, j] = 0.0
         cur_t = te

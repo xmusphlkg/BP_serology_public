@@ -1,0 +1,7 @@
+cohort,age_band,n_tot,pct_ge100,pct_40_100,pct_ge40,intermed_share_pct
+St. Petersburg & LenReg (Sep 2025),School/Adolescent (6–17 y),459,4.14,11.33,15.47,73.2
+St. Petersburg & LenReg (Sep 2025),Adults (>=18 y),3033,1.06,6.17,7.22,85.4
+Beijing (Sep 2024–Feb 2025),School/Adolescent (5–14 y),378,2.65,12.43,15.08,82.5
+Beijing (Sep 2024–Feb 2025),Adults (>=20 y),1026,0.97,6.14,7.12,86.3
+China unboosted model (2025),School/Adolescent (5–17 y),0,4.32,5.74,10.06,57.0
+China unboosted model (2025),Adults (>=18 y),0,2.28,2.76,5.05,54.8

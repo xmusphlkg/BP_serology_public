@@ -336,25 +336,25 @@
     },
     "post2025_schedule_switch_impact_2025_2032": {
       "child_5_9y_cum_infections_S0_millions": 12.473,
-      "child_5_9y_cum_infections_S1_millions": 11.318,
-      "child_5_9y_infection_reduction_pct": 9.26,
-      "child_5_9y_symptomatic_reduction_pct": 18.45,
-      "infant_0_2m_infection_reduction_pct": 9.15,
-      "infant_0_2m_cum_hosp_averted": 6182.0,
-      "infant_0_2m_hosp_reduction_pct": 16.97,
-      "infant_lt1y_cum_hosp_averted": 17236.0,
-      "infant_lt1y_hosp_reduction_pct": 13.53,
+      "child_5_9y_cum_infections_S1_millions": 11.758,
+      "child_5_9y_infection_reduction_pct": 5.73,
+      "child_5_9y_symptomatic_reduction_pct": 12.86,
+      "infant_0_2m_infection_reduction_pct": 6.19,
+      "infant_0_2m_cum_hosp_averted": 3564.0,
+      "infant_0_2m_hosp_reduction_pct": 9.79,
+      "infant_lt1y_cum_hosp_averted": 12474.0,
+      "infant_lt1y_hosp_reduction_pct": 9.8,
       "all_ages_cum_infections_S0_millions": 143.505,
-      "all_ages_cum_infections_S1_millions": 141.225,
-      "all_ages_infection_reduction_pct": 1.59
+      "all_ages_cum_infections_S1_millions": 142.672,
+      "all_ages_infection_reduction_pct": 0.58
     },
     "post2025_vaccine_confounding_paradox_5_9y_2027_2032": {
       "true_inf_rate_100k_S0": 3931.2,
-      "true_inf_rate_100k_S1": 3645.4,
+      "true_inf_rate_100k_S1": 3772.2,
       "raw_p100_with_vax_S0_pct": 5.14,
-      "raw_p100_with_vax_S1_pct": 7.66,
+      "raw_p100_with_vax_S1_pct": 7.63,
       "nat_only_p100_S0_pct": 4.7,
-      "nat_only_p100_S1_pct": 4.32
+      "nat_only_p100_S1_pct": 4.41
     },
     "u03_iga_and_ttx_operating_boundaries": {
       "N1000": {
@@ -401,7 +401,7 @@
         },
         "D4b_paired_12m_equal_assay_cost": {
           "well_calibrated": {
-            "max_pi_bst0_with_abs_bias_lt20pct": 0.45,
+            "max_pi_bst0_with_abs_bias_lt20pct": 0.15,
             "max_pi_bst0_with_abs_bias_lt30pct": 0.45,
             "pi_bst0_beating_D1_bias_and_rmse": [
               0.15,
@@ -425,7 +425,7 @@
             "breakdown_pi_bst0_cells": []
           },
           "prior_overest_40pct": {
-            "max_pi_bst0_with_abs_bias_lt20pct": null,
+            "max_pi_bst0_with_abs_bias_lt20pct": 0.15,
             "max_pi_bst0_with_abs_bias_lt30pct": 0.15,
             "pi_bst0_beating_D1_bias_and_rmse": [
               0.15,
@@ -485,7 +485,7 @@
         },
         "D4b_paired_12m_equal_assay_cost": {
           "well_calibrated": {
-            "max_pi_bst0_with_abs_bias_lt20pct": 0.45,
+            "max_pi_bst0_with_abs_bias_lt20pct": 0.3,
             "max_pi_bst0_with_abs_bias_lt30pct": 0.45,
             "pi_bst0_beating_D1_bias_and_rmse": [
               0.15,

@@ -1603,8 +1603,8 @@ def main() -> None:
     ann_ppv_df.to_csv(core.NC_OUT_DIR / "u02_china_dynamic_ppv_annual_2010_2025.csv", index=False)
     era_ppv_df.to_csv(core.NC_OUT_DIR / "u02_china_dynamic_ppv_era_comparison.csv", index=False)
 
-    # Export monthly, 150-stratum serology, and Shandong 8-year serial fit diagnostics for primary regime R1
-    r1 = polished_cells[0]
+    # Export monthly, 150-stratum serology, and Shandong 8-year serial fit diagnostics for Rank 1 Global MLE
+    r1 = top1_row
     sim_r1 = core.run_sveiars_model(
         r1["beta0"], r1["pre_scale"], r1["r20"], r1["r21"], r1["r23"],
         demo, dr_yr=r1["dr_yr"], eta_b=r1["eta"],

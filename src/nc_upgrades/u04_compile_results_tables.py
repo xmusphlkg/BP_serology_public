@@ -575,6 +575,11 @@ def main() -> None:
     best_dr20 = u02_grid[u02_grid["dr_yr"] == 20.0].sort_values("rank_profiled").iloc[0]
     psi_gt1 = u02_sum.get("psi_gt1_sensitivity_check", {})
 
+    recon_df = pd.read_csv(REPO_ROOT / "data" / "surveillance" / "unified" / "china_pertussis_surveillance_reconciliation_2004_2025.csv")
+    recon_10 = recon_df[recon_df["year"] >= 2010]
+    n_finalized_annual = int(recon_10["caliber_a_finalized_annual_cases"].sum())
+    n_public_monthly = int(recon_10["caliber_b_public_monthly_sum_cases"].sum())
+
     md = [
         "# Quantitative Results Compendium & Standardized Table Book (*Nature Communications* Plan A)",
         "",
@@ -590,7 +595,7 @@ def main() -> None:
         "| **20-country same-sera multi-cutoff RCDC panel** | 18 EU countries (Berbers 2021, `n=10,302`), Morocco, & 11 Chinese multi-cutoff cohorts (`n=11,387`) | **30 cohorts, `N = 21,780`** | [`ch4_m1_multicutoff_30cohorts.csv`](../results/fusion/ch4_m1_multicutoff_30cohorts.csv) |",
         f"| **Full-text exact-integer calibration serology** | {n_cal_studies} WHO `06/140` pure anti-PT IgG Chinese studies across {n_cal_provinces} provinces (2015–2024), strictly vaccine-screened `>=3y` integers | **{n_cal_strata} strata, `N = {n_cal_subjects:,}` (`k = {n_cal_pos:,}`)** | [`Table1_Chinese_FullText_Serology_Calibration_Cohorts.csv`](../results/nc_tables/Table1_Chinese_FullText_Serology_Calibration_Cohorts.csv) |",
         "| **Same-laboratory 8-year serial benchmark** | Shandong Provincial CDC, identical Euroimmun anti-PT IgG kit, annual consecutive waves (2017–2024) | **40 `>=3y` cells, `N = 9,282` (48 total)** | [`SuppTable_S2_Shandong_8Yr_SameLab_Euroimmun_2017_2024.csv`](../results/nc_tables/SuppTable_S2_Shandong_8Yr_SameLab_Euroimmun_2017_2024.csv) |",
-        "| **National statutory notifications (2010–2025)** | 192 monthly totals + 16-year × 8-age-group reconciled NNDRS matrix (`476,690` in 2024 → `33,364` in 2025) | **`N = 689,412` notified cases** | [`china_pertussis_age_year_2004_2025_19groups.csv`](../data/surveillance/unified/china_pertussis_age_year_2004_2025_19groups.csv) |",
+        f"| **National statutory notifications (2010–2025)** | 192 provisional public monthly totals (`{n_public_monthly:,}` cases; 494,321 in 2024 → 35,679 in 2025) + 16-year × 8-age-group finalized NNDRS matrix (`{n_finalized_annual:,}` cases; `476,690` in 2024 → `33,364` in 2025) | **`N = {n_finalized_annual:,}` finalized annual / `N = {n_public_monthly:,}` provisional monthly** | [`china_pertussis_surveillance_reconciliation_2004_2025.csv`](../data/surveillance/unified/china_pertussis_surveillance_reconciliation_2004_2025.csv) |",
         "| **Multicenter hospital PCR & clinical severity** | 6 clinical/community PCR & T-NGS testing networks + 5-center pediatric clinical severity cohort | **`N = 143,400` tests; `N = 14,874` cases** | [`Table4_Multicenter_PCR_Denominators_and_Clinical_Severity.csv`](../results/nc_tables/Table4_Multicenter_PCR_Denominators_and_Clinical_Severity.csv) |",
         "| **Out-of-country & held-out external validation** | Netherlands PIENTER-3/PIENTER-Corona (Prem 2021 `NLD` matrix), Yiwu active surveillance, 15-country WHO JRF, Canada, Korea, Japan, Norway | **7 international/held-out streams** | [`Table6_Independent_External_Validation_Benchmarks.csv`](../results/nc_tables/Table6_Independent_External_Validation_Benchmarks.csv) |",
         "",

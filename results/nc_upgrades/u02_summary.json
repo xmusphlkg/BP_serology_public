@@ -1,7 +1,7 @@
 {
   "module": "u02_orthogonal_grid_scan",
   "mode": "full",
-  "runtime_sec": 626.02,
+  "runtime_sec": 472.56,
   "n_grid_cells": 240,
   "grid_axes": {
     "dr_yr": [

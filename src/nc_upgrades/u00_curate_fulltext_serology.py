@@ -68,6 +68,9 @@ NAT_RECON_CSV = (
 OUT_FULLTEXT_CSV = (
     REPO_ROOT / "data" / "tables" / "nc_china_fulltext_serology_2015_2025.csv"
 )
+OUT_PROVENANCE_CROSSWALK_CSV = (
+    REPO_ROOT / "data" / "tables" / "nc_china_150strata_provenance_crosswalk.csv"
+)
 OUT_SHANDONG_SERIAL_CSV = (
     REPO_ROOT / "data" / "tables" / "nc_china_shandong_serial_2017_2024.csv"
 )
@@ -554,8 +557,8 @@ def build_raw_records() -> Tuple[List[Dict], List[Dict], List[Dict]]:
             sampling_window="2023",
             mid_year=2023.50,
             era="early_rebound_2022_2023",
-            assay_kit="Virion/Serion anti-PT IgG (WHO 06/140)",
-            assay_family="Virion_Serion",
+            assay_kit="Euroimmun anti-PT IgG (WHO 06/140)",
+            assay_family="Euroimmun",
             cutoff_iu_ml=100,
             vaccine_screen_rule="age>=5y_no_recent_booster",
             age_label=lbl,
@@ -851,7 +854,7 @@ def build_raw_records() -> Tuple[List[Dict], List[Dict], List[Dict]]:
             sampling_window="2024",
             mid_year=2024.55,
             era="resurgence_2024",
-            assay_kit="Quantitative ELISA anti-PT IgG (WHO 06/140)",
+            assay_kit="Zhengzhou Yite anti-PT IgG (WHO 06/140)",
             assay_family="Domestic_WHO_IU",
             cutoff_iu_ml=80,
             vaccine_screen_rule="age>=6y_no_past1y_vax",
@@ -860,7 +863,7 @@ def build_raw_records() -> Tuple[List[Dict], List[Dict], List[Dict]]:
             age_hi=ahi,
             k_pos=k,
             n_tot=n,
-            locator="Table 2 (>=80 IU/mL & no vax in preceding year)",
+            locator="Table 2 (composite >=80 IU/mL & no vax in preceding year; 10/360 >=6y)",
         )
 
     # -------------------------------------------------------------------------
@@ -1331,6 +1334,68 @@ def main() -> None:
     df_nat.to_csv(OUT_FULLTEXT_CSV, index=False)
     df_sd.to_csv(OUT_SHANDONG_SERIAL_CSV, index=False)
     df_vax.to_csv(OUT_VAX_AUDIT_CSV, index=False)
+
+    # Machine-readable end-to-end provenance crosswalk across all 22 studies / 150 strata
+    study_meta: Dict[str, Tuple[str, str, str, str, str]] = {
+        # study_id: (study_uid, kit_manufacturer, who_06140_traceability, endpoint_type, dual_review_source)
+        "Yao2017_CQ": ("PMID:29408190", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "master_deduplicated_ledger + primary_archive_pdf"),
+        "Zhang2022_SX": ("PMID:36255248", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + primary_archive_pdf"),
+        "Liang2024_GX": ("PMID:38988113", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "master_deduplicated_ledger + primary_archive_pdf"),
+        "Chen2022_BJ_Serial": ("PMID:35746480", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + primary_archive_pdf"),
+        "Chen2022_JSA": ("PMID:36530663", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "master_deduplicated_ledger + primary_archive_pdf"),
+        "He2022_ZJ_COVID": ("PMID:36283895", "Wuhan Institute of Biological Products Co., Ltd. (China)", "explicit_in_article_06140", "unconditional_anti_pt_igg", "master_deduplicated_ledger + primary_archive_pdf"),
+        "Sun2024_JS": ("PMID:38517269", "Zhengzhou Yite Biotechnology Co., Ltd. (China)", "explicit_in_article_06140", "unconditional_anti_pt_igg", "master_deduplicated_ledger + primary_archive_pdf"),
+        "Liu2024_HZ": ("PMID:38768133", "EUROIMMUN Medizinische Labordiagnostika AG (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "master_deduplicated_ledger + primary_archive_pdf"),
+        "Zhang2025_SD_Serial": ("PMID:41136990", "EUROIMMUN Medizinische Labordiagnostika AG (Germany)", "explicit_in_article_06140", "unconditional_anti_pt_igg", "consensus_dual_review + primary_archive_pdf"),
+        "Zhang2026_SD6": ("PMID:41856630", "EUROIMMUN Medizinische Labordiagnostika AG (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + primary_archive_pdf"),
+        "Xu2026_JS6": ("SINOMED:2026293908", "Zhengzhou Yite Biotechnology Co., Ltd. (China)", "manufacturer_kit_spec_06140", "vaccine_screened_ge80_past1y_unvax", "consensus_dual_review + primary_archive_pdf"),
+        "Yuan2026_WJ": ("PMID:41680669", "Zhengzhou Yite Biotechnology Co., Ltd. (China)", "manufacturer_kit_spec_06140", "composite_ge80_past1y_unvax", "consensus_dual_review + ch4_wujin_pertussis_2024.csv"),
+        "Li2025_BJ8": ("SINOMED:2026214959", "EUROIMMUN Medizinische Labordiagnostika AG (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + primary_archive_pdf"),
+        "Liu2026_HN": ("PMID:41743025", "Zhengzhou Yite Biotechnology Co., Ltd. (China)", "manufacturer_kit_spec_06140", "vaccine_screened_ge40_past1y_unvax", "consensus_dual_review + primary_archive_pdf"),
+        "Zhang2025_SX_Ped": ("SINOMED:2026168738", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + manual_pdfs"),
+        "Lan2025_XJ6": ("SINOMED:2025294138", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + manual_pdfs"),
+        "Wang2025_GD_GZ": ("SINOMED:2026156862", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + manual_pdfs"),
+        "Kong2026_GD_ZQ": ("SINOMED:2026314187", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + manual_pdfs"),
+        "Wang2025_XJ_KLMY": ("SINOMED:2025464368", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + manual_pdfs"),
+        "Liu2026_Hunan": ("PMID:43122987", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + manual_pdfs"),
+        "Duan2026_GD_SZ": ("SINOMED:2026254968", "Institut Virion/Serion GmbH (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + manual_pdfs"),
+        "Fu2026_Jilin": ("SINOMED:2026427097", "EUROIMMUN Medizinische Labordiagnostika AG (Germany)", "manufacturer_kit_spec_06140", "unconditional_anti_pt_igg", "consensus_dual_review + manual_pdfs"),
+    }
+    xwalk_rows = []
+    for _, row in df_nat.iterrows():
+        sid = str(row["study_id"])
+        ap = str(row["archive_pdf"])
+        if ap.startswith("manual_pdfs/"):
+            rel_path = f"data/serology/literature_search/fulltexts/{ap}"
+        elif ap.endswith(".csv"):
+            rel_path = f"data/tables/{ap}"
+        else:
+            rel_path = f"references/primary_archives/{ap}"
+        assert (REPO_ROOT / rel_path).is_file(), f"Missing provenance source file: {rel_path}"
+        uid, mfr, who_tr, ep_type, dr_src = study_meta[sid]
+        xwalk_rows.append({
+            "obs_id": row["obs_id"],
+            "study_id": sid,
+            "study_uid": uid,
+            "province": row["province"],
+            "sampling_window": row["sampling_window"],
+            "mid_year": row["mid_year"],
+            "age_label_raw": row["age_label_raw"],
+            "cutoff_iu_ml": int(row["cutoff_iu_ml"]),
+            "k_pos": int(row["k_pos"]),
+            "n_tot": int(row["n_tot"]),
+            "obs_pos_pct": row["obs_pos_pct"],
+            "assay_family": row["assay_family"],
+            "kit_manufacturer": mfr,
+            "who_06140_traceability": who_tr,
+            "endpoint_type": ep_type,
+            "vaccine_screen_rule": row["vaccine_screen_rule"],
+            "locator": row["locator"],
+            "dual_review_source": dr_src,
+            "verified_repo_source_path": rel_path,
+            "source_file_exists": True,
+        })
+    pd.DataFrame(xwalk_rows).to_csv(OUT_PROVENANCE_CROSSWALK_CSV, index=False)
 
     # Summary statistics for provenance JSON
     by_study = (

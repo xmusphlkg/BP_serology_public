@@ -1,0 +1,208 @@
+{
+  "dataset": "Zhejiang 2020 11-city serosurvey (He et al., Vaccine 2022)",
+  "n_total": 4459,
+  "n_ge5y": 2912,
+  "n_lt5y": 1547,
+  "date_min": "2020-03-03",
+  "date_max": "2020-11-26",
+  "multicutoff_ge5y": {
+    "k_ge100": 11,
+    "pct_ge100": 0.378,
+    "k_ge80": 15,
+    "pct_ge80": 0.515,
+    "k_ge40": 49,
+    "pct_ge40": 1.683,
+    "ratio_40_100": 4.45,
+    "ratio_40_100_ci95": [
+      2.87,
+      8.83
+    ],
+    "ecdc_eq_ratio_40_100": 2.34,
+    "ratio_80_100": 1.36,
+    "ratio_80_100_ci95": [
+      1.07,
+      2.0
+    ],
+    "ecdc_eq_ratio_80_100": 1.25
+  },
+  "multiantigen_ge5y": {
+    "spearman_pt_fha": 0.503,
+    "spearman_pt_prn": 0.12,
+    "fha_gmc_lt20": 12.01,
+    "fha_gmc_40_79": 68.44,
+    "fha_gmc_ge100": 49.62,
+    "fha_gmcr_40_79_vs_lt20": 5.7,
+    "fha_gmcr_40_79_vs_lt20_ci95": [
+      4.11,
+      7.9
+    ],
+    "prn_gmcr_40_79_vs_lt20": 2.52,
+    "prn_gmcr_40_79_vs_lt20_ci95": [
+      1.23,
+      5.16
+    ],
+    "fha_gmcr_ge100_vs_lt20": 4.13,
+    "fha_gmcr_ge100_vs_lt20_ci95": [
+      2.21,
+      7.72
+    ],
+    "prn_gmcr_ge100_vs_lt20": 2.73,
+    "prn_gmcr_ge100_vs_lt20_ci95": [
+      0.65,
+      11.48
+    ]
+  },
+  "spatial_11cities_ge5y": {
+    "kruskal_wallis_H": 191.96,
+    "kruskal_wallis_p": 7.649591529004716e-36,
+    "max_city_gmc": {
+      "city": "Quzhou",
+      "gmc": 6.36
+    },
+    "min_city_gmc": {
+      "city": "Zhoushan",
+      "gmc": 3.07
+    },
+    "betabinom_by_cutoff": {
+      "ge20": {
+        "pooled_pct": 6.627747252747253,
+        "p_bb_pct": 6.294303404784377,
+        "M_bb": 340.98718808521687,
+        "rho_bb": 0.0029240861495396678,
+        "ll_bin": -34.39750872737598,
+        "ll_bb": -32.27396028312262,
+        "lrt": 4.247096888506718,
+        "p_lrt": 0.0196587438649739
+      },
+      "ge40": {
+        "pooled_pct": 1.6826923076923077,
+        "p_bb_pct": 1.5241667527061078,
+        "M_bb": 207.89002783666407,
+        "rho_bb": 0.00478720794073484,
+        "ll_bin": -28.014351754972296,
+        "ll_bb": -25.469673912237567,
+        "lrt": 5.089355685469457,
+        "p_lrt": 0.0120365670243828
+      },
+      "ge80": {
+        "pooled_pct": 0.5151098901098901,
+        "p_bb_pct": 0.4870864565599303,
+        "M_bb": 1264.6994455079926,
+        "rho_bb": 0.0007900769835595897,
+        "ll_bin": -15.34192477568554,
+        "ll_bb": -15.182918419763269,
+        "lrt": 0.31801271184454194,
+        "p_lrt": 0.2864021934979124
+      },
+      "ge100": {
+        "pooled_pct": 0.37774725274725274,
+        "p_bb_pct": 0.37432334295501063,
+        "M_bb": 10083.760103610783,
+        "rho_bb": 9.915952285686564e-05,
+        "ll_bin": -12.950754268369842,
+        "ll_bb": -12.948227351944979,
+        "lrt": 0.0050538328497253815,
+        "p_lrt": 0.47166293819356525
+      }
+    }
+  },
+  "within_lt5y_waning": {
+    "n_4dose_1p75_to_5y": 999,
+    "half_life_yr": 1.87,
+    "half_life_ci95": [
+      1.56,
+      2.32
+    ],
+    "r": -0.304,
+    "p": 9.719936368764926e-23
+  },
+  "age5_protocol_discontinuity": {
+    "birth_cohort": "2015Q2-Q3",
+    "n_lt5": 69,
+    "n_ge5": 68,
+    "pt_gmc_lt5": 22.69,
+    "pt_gmc_ge5": 4.27,
+    "pt_ratio": 5.31,
+    "pt_gmcr_ci95": [
+      3.7,
+      7.61
+    ],
+    "pt_mw_p": 7.778671701650284e-14,
+    "fha_ratio": 6.13,
+    "fha_gmcr_ci95": [
+      3.75,
+      10.02
+    ],
+    "fha_mw_p": 1.3715782488129304e-10,
+    "odd_tenth_pct_lt5": 48.9,
+    "odd_tenth_pct_ge5": 1.7
+  },
+  "model_consistency_audit": {
+    "zj2020_obs_ge100_pct": 0.378,
+    "model_pred_national_pct": 2.983,
+    "model_pred_prov_offset_pct": 2.837,
+    "model_overprediction_ratio": 7.51,
+    "covid_trough_2020_comparison": [
+      {
+        "study_id": "Chen2022_BJ_Serial",
+        "province": "Beijing",
+        "assay_family": "Virion_Serion",
+        "cutoff": 100,
+        "n_tot": 783.0,
+        "k_pos": 1.0,
+        "obs_pct": 0.1277139208173691,
+        "pred_prov_pct": 1.3124542648568172
+      },
+      {
+        "study_id": "He2022_ZJ_COVID",
+        "province": "Zhejiang",
+        "assay_family": "Domestic_WHO_IU",
+        "cutoff": 100,
+        "n_tot": 2912.0,
+        "k_pos": 11.0,
+        "obs_pct": 0.37774725274725274,
+        "pred_prov_pct": 2.8373082371592493
+      },
+      {
+        "study_id": "Kong2026_GD_ZQ",
+        "province": "Guangdong",
+        "assay_family": "Virion_Serion",
+        "cutoff": 100,
+        "n_tot": 351.0,
+        "k_pos": 1.0,
+        "obs_pct": 0.2849002849002849,
+        "pred_prov_pct": 2.424406008958568
+      },
+      {
+        "study_id": "Sun2024_JS",
+        "province": "Jiangsu",
+        "assay_family": "Domestic_WHO_IU",
+        "cutoff": 80,
+        "n_tot": 1234.0,
+        "k_pos": 67.0,
+        "obs_pct": 5.429497568881685,
+        "pred_prov_pct": 2.3771795789039762
+      },
+      {
+        "study_id": "Wang2025_GD_GZ",
+        "province": "Guangdong",
+        "assay_family": "Virion_Serion",
+        "cutoff": 100,
+        "n_tot": 167.0,
+        "k_pos": 4.0,
+        "obs_pct": 2.3952095808383236,
+        "pred_prov_pct": 2.6721118062885902
+      },
+      {
+        "study_id": "Zhang2025_SD_Serial",
+        "province": "Shandong",
+        "assay_family": "Euroimmun",
+        "cutoff": 100,
+        "n_tot": 2271.0,
+        "k_pos": 31.0,
+        "obs_pct": 1.3650374284456186,
+        "pred_prov_pct": 2.6145847361264978
+      }
+    ]
+  }
+}

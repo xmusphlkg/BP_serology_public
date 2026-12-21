@@ -1,167 +1,330 @@
 record_type,cohort_label,lag_days,lag_years,gmc_iu_ml,iqr_lo_iu_ml,iqr_hi_iu_ml
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1,0.0027,42.226,23.801,74.916
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),3,0.0082,100.25,56.506,177.859
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),5,0.0137,134.262,75.676,238.201
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),7,0.0192,153.142,86.318,271.699
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),9,0.0246,162.45,91.565,288.212
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),11,0.0301,165.714,93.404,294.003
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),13,0.0356,165.201,93.115,293.092
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),15,0.0411,162.374,91.522,288.076
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),17,0.0465,158.183,89.159,280.641
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),19,0.052,153.243,86.375,271.877
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),21,0.0575,147.952,83.393,262.489
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),23,0.063,142.562,80.355,252.927
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),25,0.0684,137.232,77.351,243.472
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),27,0.0739,132.059,74.435,234.294
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),29,0.0794,127.097,71.638,225.491
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),31,0.0849,122.375,68.977,217.113
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),33,0.0903,117.904,66.457,209.181
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),35,0.0958,113.684,64.078,201.693
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),37,0.1013,109.708,61.836,194.638
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),39,0.1068,105.965,59.727,187.998
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),41,0.1123,102.442,57.741,181.748
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),43,0.1177,99.126,55.872,175.865
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),45,0.1232,96.003,54.112,170.325
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),47,0.1287,93.06,52.453,165.102
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),49,0.1342,90.282,50.887,160.175
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),51,0.1396,87.659,49.409,155.521
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),53,0.1451,85.178,48.011,151.12
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),55,0.1506,82.83,46.687,146.954
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),57,0.1561,80.605,45.433,143.005
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),59,0.1615,78.493,44.242,139.258
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),61,0.167,76.486,43.111,135.699
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),63,0.1725,74.578,42.036,132.313
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),65,0.178,72.761,41.012,129.089
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),67,0.1834,71.029,40.035,126.016
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),69,0.1889,69.376,39.104,123.084
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),71,0.1944,67.798,38.214,120.283
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),73,0.1999,66.288,37.363,117.606
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),75,0.2053,64.844,36.549,115.043
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),77,0.2108,63.46,35.769,112.588
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),79,0.2163,62.134,35.021,110.235
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),81,0.2218,60.861,34.304,107.976
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),83,0.2272,59.638,33.615,105.808
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),85,0.2327,58.463,32.953,103.723
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),87,0.2382,57.333,32.316,101.719
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),89,0.2437,56.246,31.703,99.789
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),90,0.2464,55.717,31.405,98.851
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),105,0.2875,48.822,27.519,86.618
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),120,0.3285,43.432,24.48,77.055
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),135,0.3696,39.103,22.04,69.375
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),150,0.4107,35.551,20.039,63.074
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),165,0.4517,32.586,18.367,57.812
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),180,0.4928,30.072,16.95,53.352
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),195,0.5339,27.915,15.734,49.525
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),210,0.5749,26.043,14.679,46.205
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),225,0.616,24.405,13.756,43.297
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),240,0.6571,22.958,12.94,40.731
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),255,0.6982,21.671,12.215,38.448
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),270,0.7392,20.52,11.566,36.406
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),285,0.7803,19.484,10.982,34.567
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),300,0.8214,18.546,10.453,32.903
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),315,0.8624,17.693,9.973,31.391
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),330,0.9035,16.915,9.534,30.009
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),345,0.9446,16.201,9.132,28.743
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),360,0.9856,15.545,8.762,27.579
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),375,1.0267,14.939,8.42,26.504
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),390,1.0678,14.378,8.104,25.509
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),405,1.1088,13.857,7.811,24.585
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),420,1.1499,13.373,7.537,23.725
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),435,1.191,12.92,7.283,22.923
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),450,1.232,12.497,7.044,22.172
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),465,1.2731,12.101,6.821,21.469
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),480,1.3142,11.728,6.611,20.808
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),495,1.3552,11.378,6.413,20.186
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),510,1.3963,11.048,6.227,19.6
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),525,1.4374,10.736,6.051,19.047
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),540,1.4784,10.441,5.885,18.524
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),555,1.5195,10.162,5.728,18.028
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),570,1.5606,9.897,5.578,17.558
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),585,1.6016,9.645,5.436,17.112
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),600,1.6427,9.406,5.301,16.687
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),615,1.6838,9.178,5.173,16.283
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),630,1.7248,8.961,5.051,15.898
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),645,1.7659,8.753,4.934,15.53
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),660,1.807,8.555,4.822,15.179
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),675,1.848,8.366,4.716,14.843
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),690,1.8891,8.185,4.613,14.521
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),705,1.9302,8.011,4.516,14.213
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),720,1.9713,7.845,4.422,13.918
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),735,2.0123,7.685,4.332,13.634
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),750,2.0534,7.531,4.245,13.362
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),765,2.0945,7.384,4.162,13.1
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),780,2.1355,7.242,4.082,12.849
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),795,2.1766,7.105,4.005,12.606
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),810,2.2177,6.974,3.931,12.373
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),825,2.2587,6.847,3.859,12.147
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),840,2.2998,6.724,3.79,11.93
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),855,2.3409,6.606,3.724,11.721
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),870,2.3819,6.492,3.659,11.518
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),885,2.423,6.382,3.597,11.322
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),900,2.4641,6.275,3.537,11.133
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),915,2.5051,6.172,3.479,10.95
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),930,2.5462,6.072,3.423,10.773
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),945,2.5873,5.975,3.368,10.601
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),960,2.6283,5.882,3.315,10.435
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),975,2.6694,5.791,3.264,10.274
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),990,2.7105,5.703,3.214,10.117
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1005,2.7515,5.617,3.166,9.966
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1020,2.7926,5.534,3.119,9.818
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1035,2.8337,5.453,3.074,9.675
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1050,2.8747,5.375,3.03,9.536
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1065,2.9158,5.299,2.987,9.401
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1080,2.9569,5.225,2.945,9.27
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1095,2.9979,5.153,2.904,9.142
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1110,3.039,5.083,2.865,9.018
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1125,3.0801,5.015,2.826,8.897
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1140,3.1211,4.948,2.789,8.779
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1155,3.1622,4.883,2.752,8.664
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1170,3.2033,4.82,2.717,8.552
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1185,3.2444,4.759,2.682,8.443
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1200,3.2854,4.699,2.648,8.336
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1215,3.3265,4.64,2.616,8.233
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1230,3.3676,4.583,2.583,8.131
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1245,3.4086,4.528,2.552,8.033
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1260,3.4497,4.473,2.521,7.936
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1275,3.4908,4.42,2.491,7.842
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1290,3.5318,4.368,2.462,7.75
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1305,3.5729,4.318,2.434,7.66
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1320,3.614,4.268,2.406,7.572
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1335,3.655,4.22,2.378,7.486
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1350,3.6961,4.172,2.352,7.402
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1365,3.7372,4.126,2.326,7.32
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1380,3.7782,4.081,2.3,7.24
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1395,3.8193,4.036,2.275,7.161
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1410,3.8604,3.993,2.251,7.084
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1425,3.9014,3.951,2.227,7.009
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1440,3.9425,3.909,2.203,6.935
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1455,3.9836,3.868,2.18,6.863
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1470,4.0246,3.828,2.158,6.792
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1485,4.0657,3.789,2.136,6.723
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1500,4.1068,3.751,2.114,6.655
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1515,4.1478,3.713,2.093,6.588
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1530,4.1889,3.677,2.072,6.523
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1545,4.23,3.64,2.052,6.459
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1560,4.271,3.605,2.032,6.396
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1575,4.3121,3.57,2.012,6.334
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1590,4.3532,3.536,1.993,6.274
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1605,4.3943,3.503,1.974,6.214
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1620,4.4353,3.47,1.956,6.156
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1635,4.4764,3.438,1.938,6.099
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1650,4.5175,3.406,1.92,6.043
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1665,4.5585,3.375,1.902,5.988
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1680,4.5996,3.344,1.885,5.934
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1695,4.6407,3.315,1.868,5.88
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1710,4.6817,3.285,1.852,5.828
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1725,4.7228,3.256,1.835,5.777
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1740,4.7639,3.228,1.819,5.726
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1755,4.8049,3.2,1.804,5.677
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1770,4.846,3.172,1.788,5.628
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1785,4.8871,3.145,1.773,5.58
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1800,4.9281,3.119,1.758,5.533
-model_curve,Empirical DTaP booster power-law kernel (Eq. S7),1815,4.9692,3.093,1.743,5.487
+model_curve,Empirical component-purified booster kernel (Eq. S7),1,0.0027,42.226,23.801,74.916
+model_curve,Empirical component-purified booster kernel (Eq. S7),3,0.0082,100.25,56.506,177.859
+model_curve,Empirical component-purified booster kernel (Eq. S7),5,0.0137,134.262,75.676,238.201
+model_curve,Empirical component-purified booster kernel (Eq. S7),7,0.0192,153.142,86.318,271.699
+model_curve,Empirical component-purified booster kernel (Eq. S7),9,0.0246,162.45,91.565,288.212
+model_curve,Empirical component-purified booster kernel (Eq. S7),11,0.0301,165.714,93.404,294.003
+model_curve,Empirical component-purified booster kernel (Eq. S7),13,0.0356,165.201,93.115,293.092
+model_curve,Empirical component-purified booster kernel (Eq. S7),15,0.0411,162.374,91.522,288.076
+model_curve,Empirical component-purified booster kernel (Eq. S7),17,0.0465,158.183,89.159,280.641
+model_curve,Empirical component-purified booster kernel (Eq. S7),19,0.052,153.243,86.375,271.877
+model_curve,Empirical component-purified booster kernel (Eq. S7),21,0.0575,147.952,83.393,262.489
+model_curve,Empirical component-purified booster kernel (Eq. S7),23,0.063,142.562,80.355,252.927
+model_curve,Empirical component-purified booster kernel (Eq. S7),25,0.0684,137.232,77.351,243.472
+model_curve,Empirical component-purified booster kernel (Eq. S7),27,0.0739,132.059,74.435,234.294
+model_curve,Empirical component-purified booster kernel (Eq. S7),29,0.0794,127.097,71.638,225.491
+model_curve,Empirical component-purified booster kernel (Eq. S7),31,0.0849,122.375,68.977,217.113
+model_curve,Empirical component-purified booster kernel (Eq. S7),33,0.0903,117.904,66.457,209.181
+model_curve,Empirical component-purified booster kernel (Eq. S7),35,0.0958,113.684,64.078,201.693
+model_curve,Empirical component-purified booster kernel (Eq. S7),37,0.1013,109.708,61.836,194.638
+model_curve,Empirical component-purified booster kernel (Eq. S7),39,0.1068,105.965,59.727,187.998
+model_curve,Empirical component-purified booster kernel (Eq. S7),41,0.1123,102.442,57.741,181.748
+model_curve,Empirical component-purified booster kernel (Eq. S7),43,0.1177,99.126,55.872,175.865
+model_curve,Empirical component-purified booster kernel (Eq. S7),45,0.1232,96.003,54.112,170.325
+model_curve,Empirical component-purified booster kernel (Eq. S7),47,0.1287,93.06,52.453,165.102
+model_curve,Empirical component-purified booster kernel (Eq. S7),49,0.1342,90.282,50.887,160.175
+model_curve,Empirical component-purified booster kernel (Eq. S7),51,0.1396,87.659,49.409,155.521
+model_curve,Empirical component-purified booster kernel (Eq. S7),53,0.1451,85.178,48.011,151.12
+model_curve,Empirical component-purified booster kernel (Eq. S7),55,0.1506,82.83,46.687,146.954
+model_curve,Empirical component-purified booster kernel (Eq. S7),57,0.1561,80.605,45.433,143.005
+model_curve,Empirical component-purified booster kernel (Eq. S7),59,0.1615,78.493,44.242,139.258
+model_curve,Empirical component-purified booster kernel (Eq. S7),61,0.167,76.486,43.111,135.699
+model_curve,Empirical component-purified booster kernel (Eq. S7),63,0.1725,74.578,42.036,132.313
+model_curve,Empirical component-purified booster kernel (Eq. S7),65,0.178,72.761,41.012,129.089
+model_curve,Empirical component-purified booster kernel (Eq. S7),67,0.1834,71.029,40.035,126.016
+model_curve,Empirical component-purified booster kernel (Eq. S7),69,0.1889,69.376,39.104,123.084
+model_curve,Empirical component-purified booster kernel (Eq. S7),71,0.1944,67.798,38.214,120.283
+model_curve,Empirical component-purified booster kernel (Eq. S7),73,0.1999,66.288,37.363,117.606
+model_curve,Empirical component-purified booster kernel (Eq. S7),75,0.2053,64.844,36.549,115.043
+model_curve,Empirical component-purified booster kernel (Eq. S7),77,0.2108,63.46,35.769,112.588
+model_curve,Empirical component-purified booster kernel (Eq. S7),79,0.2163,62.134,35.021,110.235
+model_curve,Empirical component-purified booster kernel (Eq. S7),81,0.2218,60.861,34.304,107.976
+model_curve,Empirical component-purified booster kernel (Eq. S7),83,0.2272,59.638,33.615,105.808
+model_curve,Empirical component-purified booster kernel (Eq. S7),85,0.2327,58.463,32.953,103.723
+model_curve,Empirical component-purified booster kernel (Eq. S7),87,0.2382,57.333,32.316,101.719
+model_curve,Empirical component-purified booster kernel (Eq. S7),89,0.2437,56.246,31.703,99.789
+model_curve,Empirical component-purified booster kernel (Eq. S7),90,0.2464,55.717,31.405,98.851
+model_curve,Empirical component-purified booster kernel (Eq. S7),105,0.2875,48.822,27.519,86.618
+model_curve,Empirical component-purified booster kernel (Eq. S7),120,0.3285,43.432,24.48,77.055
+model_curve,Empirical component-purified booster kernel (Eq. S7),135,0.3696,39.103,22.04,69.375
+model_curve,Empirical component-purified booster kernel (Eq. S7),150,0.4107,35.551,20.039,63.074
+model_curve,Empirical component-purified booster kernel (Eq. S7),165,0.4517,32.586,18.367,57.812
+model_curve,Empirical component-purified booster kernel (Eq. S7),180,0.4928,30.072,16.95,53.352
+model_curve,Empirical component-purified booster kernel (Eq. S7),195,0.5339,27.915,15.734,49.525
+model_curve,Empirical component-purified booster kernel (Eq. S7),210,0.5749,26.043,14.679,46.205
+model_curve,Empirical component-purified booster kernel (Eq. S7),225,0.616,24.405,13.756,43.297
+model_curve,Empirical component-purified booster kernel (Eq. S7),240,0.6571,22.958,12.94,40.731
+model_curve,Empirical component-purified booster kernel (Eq. S7),255,0.6982,21.671,12.215,38.448
+model_curve,Empirical component-purified booster kernel (Eq. S7),270,0.7392,20.52,11.566,36.406
+model_curve,Empirical component-purified booster kernel (Eq. S7),285,0.7803,19.484,10.982,34.567
+model_curve,Empirical component-purified booster kernel (Eq. S7),300,0.8214,18.546,10.453,32.903
+model_curve,Empirical component-purified booster kernel (Eq. S7),315,0.8624,17.693,9.973,31.391
+model_curve,Empirical component-purified booster kernel (Eq. S7),330,0.9035,16.915,9.534,30.009
+model_curve,Empirical component-purified booster kernel (Eq. S7),345,0.9446,16.201,9.132,28.743
+model_curve,Empirical component-purified booster kernel (Eq. S7),360,0.9856,15.545,8.762,27.579
+model_curve,Empirical component-purified booster kernel (Eq. S7),375,1.0267,14.939,8.42,26.504
+model_curve,Empirical component-purified booster kernel (Eq. S7),390,1.0678,14.378,8.104,25.509
+model_curve,Empirical component-purified booster kernel (Eq. S7),405,1.1088,13.857,7.811,24.585
+model_curve,Empirical component-purified booster kernel (Eq. S7),420,1.1499,13.373,7.537,23.725
+model_curve,Empirical component-purified booster kernel (Eq. S7),435,1.191,12.92,7.283,22.923
+model_curve,Empirical component-purified booster kernel (Eq. S7),450,1.232,12.497,7.044,22.172
+model_curve,Empirical component-purified booster kernel (Eq. S7),465,1.2731,12.101,6.821,21.469
+model_curve,Empirical component-purified booster kernel (Eq. S7),480,1.3142,11.728,6.611,20.808
+model_curve,Empirical component-purified booster kernel (Eq. S7),495,1.3552,11.378,6.413,20.186
+model_curve,Empirical component-purified booster kernel (Eq. S7),510,1.3963,11.048,6.227,19.6
+model_curve,Empirical component-purified booster kernel (Eq. S7),525,1.4374,10.736,6.051,19.047
+model_curve,Empirical component-purified booster kernel (Eq. S7),540,1.4784,10.441,5.885,18.524
+model_curve,Empirical component-purified booster kernel (Eq. S7),555,1.5195,10.162,5.728,18.028
+model_curve,Empirical component-purified booster kernel (Eq. S7),570,1.5606,9.897,5.578,17.558
+model_curve,Empirical component-purified booster kernel (Eq. S7),585,1.6016,9.645,5.436,17.112
+model_curve,Empirical component-purified booster kernel (Eq. S7),600,1.6427,9.406,5.301,16.687
+model_curve,Empirical component-purified booster kernel (Eq. S7),615,1.6838,9.178,5.173,16.283
+model_curve,Empirical component-purified booster kernel (Eq. S7),630,1.7248,8.961,5.051,15.898
+model_curve,Empirical component-purified booster kernel (Eq. S7),645,1.7659,8.753,4.934,15.53
+model_curve,Empirical component-purified booster kernel (Eq. S7),660,1.807,8.555,4.822,15.179
+model_curve,Empirical component-purified booster kernel (Eq. S7),675,1.848,8.366,4.716,14.843
+model_curve,Empirical component-purified booster kernel (Eq. S7),690,1.8891,8.185,4.613,14.521
+model_curve,Empirical component-purified booster kernel (Eq. S7),705,1.9302,8.011,4.516,14.213
+model_curve,Empirical component-purified booster kernel (Eq. S7),720,1.9713,7.845,4.422,13.918
+model_curve,Empirical component-purified booster kernel (Eq. S7),735,2.0123,7.685,4.332,13.634
+model_curve,Empirical component-purified booster kernel (Eq. S7),750,2.0534,7.531,4.245,13.362
+model_curve,Empirical component-purified booster kernel (Eq. S7),765,2.0945,7.384,4.162,13.1
+model_curve,Empirical component-purified booster kernel (Eq. S7),780,2.1355,7.242,4.082,12.849
+model_curve,Empirical component-purified booster kernel (Eq. S7),795,2.1766,7.105,4.005,12.606
+model_curve,Empirical component-purified booster kernel (Eq. S7),810,2.2177,6.974,3.931,12.373
+model_curve,Empirical component-purified booster kernel (Eq. S7),825,2.2587,6.847,3.859,12.147
+model_curve,Empirical component-purified booster kernel (Eq. S7),840,2.2998,6.724,3.79,11.93
+model_curve,Empirical component-purified booster kernel (Eq. S7),855,2.3409,6.606,3.724,11.721
+model_curve,Empirical component-purified booster kernel (Eq. S7),870,2.3819,6.492,3.659,11.518
+model_curve,Empirical component-purified booster kernel (Eq. S7),885,2.423,6.382,3.597,11.322
+model_curve,Empirical component-purified booster kernel (Eq. S7),900,2.4641,6.275,3.537,11.133
+model_curve,Empirical component-purified booster kernel (Eq. S7),915,2.5051,6.172,3.479,10.95
+model_curve,Empirical component-purified booster kernel (Eq. S7),930,2.5462,6.072,3.423,10.773
+model_curve,Empirical component-purified booster kernel (Eq. S7),945,2.5873,5.975,3.368,10.601
+model_curve,Empirical component-purified booster kernel (Eq. S7),960,2.6283,5.882,3.315,10.435
+model_curve,Empirical component-purified booster kernel (Eq. S7),975,2.6694,5.791,3.264,10.274
+model_curve,Empirical component-purified booster kernel (Eq. S7),990,2.7105,5.703,3.214,10.117
+model_curve,Empirical component-purified booster kernel (Eq. S7),1005,2.7515,5.617,3.166,9.966
+model_curve,Empirical component-purified booster kernel (Eq. S7),1020,2.7926,5.534,3.119,9.818
+model_curve,Empirical component-purified booster kernel (Eq. S7),1035,2.8337,5.453,3.074,9.675
+model_curve,Empirical component-purified booster kernel (Eq. S7),1050,2.8747,5.375,3.03,9.536
+model_curve,Empirical component-purified booster kernel (Eq. S7),1065,2.9158,5.299,2.987,9.401
+model_curve,Empirical component-purified booster kernel (Eq. S7),1080,2.9569,5.225,2.945,9.27
+model_curve,Empirical component-purified booster kernel (Eq. S7),1095,2.9979,5.153,2.904,9.142
+model_curve,Empirical component-purified booster kernel (Eq. S7),1110,3.039,5.083,2.865,9.018
+model_curve,Empirical component-purified booster kernel (Eq. S7),1125,3.0801,5.015,2.826,8.897
+model_curve,Empirical component-purified booster kernel (Eq. S7),1140,3.1211,4.948,2.789,8.779
+model_curve,Empirical component-purified booster kernel (Eq. S7),1155,3.1622,4.883,2.752,8.664
+model_curve,Empirical component-purified booster kernel (Eq. S7),1170,3.2033,4.82,2.717,8.552
+model_curve,Empirical component-purified booster kernel (Eq. S7),1185,3.2444,4.759,2.682,8.443
+model_curve,Empirical component-purified booster kernel (Eq. S7),1200,3.2854,4.699,2.648,8.336
+model_curve,Empirical component-purified booster kernel (Eq. S7),1215,3.3265,4.64,2.616,8.233
+model_curve,Empirical component-purified booster kernel (Eq. S7),1230,3.3676,4.583,2.583,8.131
+model_curve,Empirical component-purified booster kernel (Eq. S7),1245,3.4086,4.528,2.552,8.033
+model_curve,Empirical component-purified booster kernel (Eq. S7),1260,3.4497,4.473,2.521,7.936
+model_curve,Empirical component-purified booster kernel (Eq. S7),1275,3.4908,4.42,2.491,7.842
+model_curve,Empirical component-purified booster kernel (Eq. S7),1290,3.5318,4.368,2.462,7.75
+model_curve,Empirical component-purified booster kernel (Eq. S7),1305,3.5729,4.318,2.434,7.66
+model_curve,Empirical component-purified booster kernel (Eq. S7),1320,3.614,4.268,2.406,7.572
+model_curve,Empirical component-purified booster kernel (Eq. S7),1335,3.655,4.22,2.378,7.486
+model_curve,Empirical component-purified booster kernel (Eq. S7),1350,3.6961,4.172,2.352,7.402
+model_curve,Empirical component-purified booster kernel (Eq. S7),1365,3.7372,4.126,2.326,7.32
+model_curve,Empirical component-purified booster kernel (Eq. S7),1380,3.7782,4.081,2.3,7.24
+model_curve,Empirical component-purified booster kernel (Eq. S7),1395,3.8193,4.036,2.275,7.161
+model_curve,Empirical component-purified booster kernel (Eq. S7),1410,3.8604,3.993,2.251,7.084
+model_curve,Empirical component-purified booster kernel (Eq. S7),1425,3.9014,3.951,2.227,7.009
+model_curve,Empirical component-purified booster kernel (Eq. S7),1440,3.9425,3.909,2.203,6.935
+model_curve,Empirical component-purified booster kernel (Eq. S7),1455,3.9836,3.868,2.18,6.863
+model_curve,Empirical component-purified booster kernel (Eq. S7),1470,4.0246,3.828,2.158,6.792
+model_curve,Empirical component-purified booster kernel (Eq. S7),1485,4.0657,3.789,2.136,6.723
+model_curve,Empirical component-purified booster kernel (Eq. S7),1500,4.1068,3.751,2.114,6.655
+model_curve,Empirical component-purified booster kernel (Eq. S7),1515,4.1478,3.713,2.093,6.588
+model_curve,Empirical component-purified booster kernel (Eq. S7),1530,4.1889,3.677,2.072,6.523
+model_curve,Empirical component-purified booster kernel (Eq. S7),1545,4.23,3.64,2.052,6.459
+model_curve,Empirical component-purified booster kernel (Eq. S7),1560,4.271,3.605,2.032,6.396
+model_curve,Empirical component-purified booster kernel (Eq. S7),1575,4.3121,3.57,2.012,6.334
+model_curve,Empirical component-purified booster kernel (Eq. S7),1590,4.3532,3.536,1.993,6.274
+model_curve,Empirical component-purified booster kernel (Eq. S7),1605,4.3943,3.503,1.974,6.214
+model_curve,Empirical component-purified booster kernel (Eq. S7),1620,4.4353,3.47,1.956,6.156
+model_curve,Empirical component-purified booster kernel (Eq. S7),1635,4.4764,3.438,1.938,6.099
+model_curve,Empirical component-purified booster kernel (Eq. S7),1650,4.5175,3.406,1.92,6.043
+model_curve,Empirical component-purified booster kernel (Eq. S7),1665,4.5585,3.375,1.902,5.988
+model_curve,Empirical component-purified booster kernel (Eq. S7),1680,4.5996,3.344,1.885,5.934
+model_curve,Empirical component-purified booster kernel (Eq. S7),1695,4.6407,3.315,1.868,5.88
+model_curve,Empirical component-purified booster kernel (Eq. S7),1710,4.6817,3.285,1.852,5.828
+model_curve,Empirical component-purified booster kernel (Eq. S7),1725,4.7228,3.256,1.835,5.777
+model_curve,Empirical component-purified booster kernel (Eq. S7),1740,4.7639,3.228,1.819,5.726
+model_curve,Empirical component-purified booster kernel (Eq. S7),1755,4.8049,3.2,1.804,5.677
+model_curve,Empirical component-purified booster kernel (Eq. S7),1770,4.846,3.172,1.788,5.628
+model_curve,Empirical component-purified booster kernel (Eq. S7),1785,4.8871,3.145,1.773,5.58
+model_curve,Empirical component-purified booster kernel (Eq. S7),1800,4.9281,3.119,1.758,5.533
+model_curve,Empirical component-purified booster kernel (Eq. S7),1815,4.9692,3.093,1.743,5.487
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1,0.0027,16.933,9.544,30.042
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),3,0.0082,40.201,22.659,71.322
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),5,0.0137,53.84,30.347,95.52
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),7,0.0192,61.411,34.614,108.952
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),9,0.0246,65.143,36.718,115.574
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),11,0.0301,66.452,37.456,117.896
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),13,0.0356,66.246,37.34,117.531
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),15,0.0411,65.113,36.701,115.52
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),17,0.0465,63.432,35.753,112.538
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),19,0.052,61.451,34.637,109.024
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),21,0.0575,59.329,33.441,105.26
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),23,0.063,57.168,32.223,101.425
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),25,0.0684,55.031,31.018,97.633
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),27,0.0739,52.956,29.849,93.953
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),29,0.0794,50.967,28.727,90.423
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),31,0.0849,49.073,27.66,87.063
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),33,0.0903,47.28,26.649,83.882
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),35,0.0958,45.588,25.695,80.88
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),37,0.1013,43.993,24.797,78.051
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),39,0.1068,42.492,23.951,75.388
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),41,0.1123,41.08,23.155,72.882
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),43,0.1177,39.75,22.405,70.523
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),45,0.1232,38.498,21.699,68.301
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),47,0.1287,37.317,21.034,66.207
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),49,0.1342,36.204,20.406,64.231
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),51,0.1396,35.152,19.813,62.365
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),53,0.1451,34.157,19.253,60.6
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),55,0.1506,33.215,18.722,58.929
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),57,0.1561,32.323,18.219,57.346
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),59,0.1615,31.476,17.741,55.843
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),61,0.167,30.671,17.288,54.416
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),63,0.1725,29.906,16.857,53.058
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),65,0.178,29.177,16.446,51.765
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),67,0.1834,28.483,16.054,50.533
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),69,0.1889,27.82,15.681,49.357
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),71,0.1944,27.187,15.324,48.234
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),73,0.1999,26.582,14.983,47.16
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),75,0.2053,26.003,14.656,46.133
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),77,0.2108,25.448,14.344,45.148
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),79,0.2163,24.916,14.044,44.205
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),81,0.2218,24.405,13.756,43.299
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),83,0.2272,23.915,13.48,42.429
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),85,0.2327,23.444,13.214,41.594
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),87,0.2382,22.991,12.959,40.79
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),89,0.2437,22.555,12.713,40.016
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),90,0.2464,22.343,12.594,39.64
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),105,0.2875,19.578,11.035,34.734
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),120,0.3285,17.416,9.817,30.899
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),135,0.3696,15.681,8.838,27.82
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),150,0.4107,14.256,8.036,25.293
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),165,0.4517,13.067,7.365,23.183
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),180,0.4928,12.059,6.797,21.394
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),195,0.5339,11.194,6.309,19.86
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),210,0.5749,10.443,5.886,18.528
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),225,0.616,9.786,5.516,17.362
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),240,0.6571,9.206,5.189,16.333
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),255,0.6982,8.69,4.898,15.418
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),270,0.7392,8.229,4.638,14.599
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),285,0.7803,7.813,4.404,13.862
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),300,0.8214,7.437,4.192,13.194
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),315,0.8624,7.095,3.999,12.588
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),330,0.9035,6.783,3.823,12.034
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),345,0.9446,6.497,3.662,11.526
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),360,0.9856,6.234,3.514,11.059
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),375,1.0267,5.991,3.377,10.628
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),390,1.0678,5.766,3.25,10.229
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),405,1.1088,5.557,3.132,9.859
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),420,1.1499,5.362,3.023,9.514
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),435,1.191,5.181,2.92,9.192
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),450,1.232,5.011,2.825,8.891
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),465,1.2731,4.852,2.735,8.609
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),480,1.3142,4.703,2.651,8.344
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),495,1.3552,4.563,2.572,8.095
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),510,1.3963,4.43,2.497,7.86
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),525,1.4374,4.305,2.427,7.638
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),540,1.4784,4.187,2.36,7.428
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),555,1.5195,4.075,2.297,7.229
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),570,1.5606,3.969,2.237,7.041
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),585,1.6016,3.868,2.18,6.862
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),600,1.6427,3.772,2.126,6.692
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),615,1.6838,3.68,2.074,6.53
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),630,1.7248,3.593,2.025,6.375
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),645,1.7659,3.51,1.978,6.228
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),660,1.807,3.431,1.934,6.087
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),675,1.848,3.355,1.891,5.952
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),690,1.8891,3.282,1.85,5.823
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),705,1.9302,3.213,1.811,5.7
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),720,1.9713,3.146,1.773,5.581
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),735,2.0123,3.082,1.737,5.467
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),750,2.0534,3.02,1.702,5.358
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),765,2.0945,2.961,1.669,5.253
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),780,2.1355,2.904,1.637,5.152
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),795,2.1766,2.849,1.606,5.055
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),810,2.2177,2.797,1.576,4.961
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),825,2.2587,2.746,1.548,4.871
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),840,2.2998,2.697,1.52,4.784
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),855,2.3409,2.649,1.493,4.7
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),870,2.3819,2.603,1.467,4.619
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),885,2.423,2.559,1.442,4.54
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),900,2.4641,2.516,1.418,4.464
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),915,2.5051,2.475,1.395,4.391
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),930,2.5462,2.435,1.372,4.32
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),945,2.5873,2.396,1.351,4.251
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),960,2.6283,2.359,1.329,4.184
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),975,2.6694,2.322,1.309,4.12
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),990,2.7105,2.287,1.289,4.057
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1005,2.7515,2.252,1.27,3.996
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1020,2.7926,2.219,1.251,3.937
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1035,2.8337,2.187,1.233,3.88
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1050,2.8747,2.155,1.215,3.824
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1065,2.9158,2.125,1.198,3.77
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1080,2.9569,2.095,1.181,3.717
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1095,2.9979,2.066,1.165,3.666
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1110,3.039,2.038,1.149,3.616
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1125,3.0801,2.011,1.133,3.568
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1140,3.1211,1.984,1.118,3.52
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1155,3.1622,1.958,1.104,3.474
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1170,3.2033,1.933,1.089,3.429
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1185,3.2444,1.908,1.076,3.386
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1200,3.2854,1.884,1.062,3.343
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1215,3.3265,1.861,1.049,3.301
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1230,3.3676,1.838,1.036,3.261
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1245,3.4086,1.816,1.023,3.221
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1260,3.4497,1.794,1.011,3.182
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1275,3.4908,1.772,0.999,3.145
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1290,3.5318,1.752,0.987,3.108
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1305,3.5729,1.731,0.976,3.072
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1320,3.614,1.712,0.965,3.036
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1335,3.655,1.692,0.954,3.002
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1350,3.6961,1.673,0.943,2.968
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1365,3.7372,1.655,0.933,2.935
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1380,3.7782,1.636,0.922,2.903
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1395,3.8193,1.619,0.912,2.872
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1410,3.8604,1.601,0.903,2.841
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1425,3.9014,1.584,0.893,2.811
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1440,3.9425,1.568,0.884,2.781
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1455,3.9836,1.551,0.874,2.752
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1470,4.0246,1.535,0.865,2.724
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1485,4.0657,1.519,0.856,2.696
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1500,4.1068,1.504,0.848,2.669
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1515,4.1478,1.489,0.839,2.642
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1530,4.1889,1.474,0.831,2.616
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1545,4.23,1.46,0.823,2.59
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1560,4.271,1.446,0.815,2.565
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1575,4.3121,1.432,0.807,2.54
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1590,4.3532,1.418,0.799,2.516
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1605,4.3943,1.405,0.792,2.492
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1620,4.4353,1.391,0.784,2.469
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1635,4.4764,1.379,0.777,2.446
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1650,4.5175,1.366,0.77,2.423
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1665,4.5585,1.353,0.763,2.401
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1680,4.5996,1.341,0.756,2.379
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1695,4.6407,1.329,0.749,2.358
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1710,4.6817,1.317,0.743,2.337
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1725,4.7228,1.306,0.736,2.317
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1740,4.7639,1.294,0.73,2.296
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1755,4.8049,1.283,0.723,2.276
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1770,4.846,1.272,0.717,2.257
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1785,4.8871,1.261,0.711,2.238
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1800,4.9281,1.251,0.705,2.219
+model_curve_copurified,China co-purified 6-y DTaP kernel (Tang 2025),1815,4.9692,1.24,0.699,2.2
 empirical_benchmark,"BERT trial 7–10 y booster (Versteegen 2021, 1 m)",30,0.08213552361396304,147.0,118.0,183.0
+empirical_benchmark,"CanSino China 6–11 y Tdcp (Liu 2025, 1 m)",30,0.08213552361396304,131.14,103.5,166.2
 empirical_benchmark,Quadracel 4–6 y booster licensure (1 m),30,0.08213552361396304,120.7,108.5,134.3
+empirical_benchmark,"Zhejiang China 6 y co-purified DTaP (Tang 2025, 28 d)",28,0.07665982203969883,51.95,46.3,58.3
 empirical_benchmark,"BERT trial 7–10 y booster (Versteegen 2021, 1 y)",365,1.0,21.0,16.2,27.2
 empirical_benchmark,"Beijing post-DTaP4 Euroimmun (<1 y, Li 2025)",180,0.4928131416837782,27.9,22.1,35.2
 empirical_benchmark,"Beijing post-DTaP4 Euroimmun (1 y, Li 2025)",365,1.0,13.9,11.2,17.3

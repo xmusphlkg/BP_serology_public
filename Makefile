@@ -7,7 +7,7 @@ help:
 	@echo "BP_serology_public — Non-Equilibrium Pertussis Serodynamics & Dual-Marker Surveillance Pipeline"
 	@echo ""
 	@echo "Targets:"
-	@echo "  make test          Run standalone repository integrity, zero-oracle AST & unit tests (31 checks)"
+	@echo "  make test          Run standalone repository integrity, zero-oracle AST & unit tests (40 checks)"
 	@echo "  make crossverify   Run independent pure Base R dual-engine verification (79 + 88 = 167 checks)"
 	@echo "  make lit-fetch     Fetch/refresh live bilingual literature caches (requires internet)"
 	@echo "  make lit-search    Deduplicate, PRISMA-screen & rebuild data/serology/workbooks/search_updated.xlsx (offline)"
@@ -17,9 +17,9 @@ help:
 	@echo "  make nc-curate     Curate 22 WHO-standardized exact-integer Chinese anti-PT IgG serosurveys (150 strata, N=54,407)"
 	@echo "  make nc-pilot      Run fast pilot verification of simulation-recovery, grid scan & OSSE"
 	@echo "  make nc-full       Run full 240-cell 5D profile scan, MRBPxPCR factorial, 300-trial OSSE & external validation"
-	@echo "  make nc-tables     Compile standardized English Main Tables 1-6, Supp Tables S1-S14 & Results Compendium"
-	@echo "  make nc-figures    Render Main Figures 1-6 & Supplementary Figures S1-S6 (.pdf & 450-dpi .png) + physical-mm QA"
-	@echo "  make source-data   Build Nature Communications Source_Data.xlsx (results/Source_Data.xlsx) for Main Figures 1-6 & Supp Figs S3-S6"
+	@echo "  make nc-tables     Compile standardized English Main Tables 1-6, Supp Tables S1-S15 & Results Compendium"
+	@echo "  make nc-figures    Render Main Figures 1-6 & Supplementary Figures S1-S10 (.pdf & 450-dpi .png) + physical-mm QA"
+	@echo "  make source-data   Build Source_Data.xlsx (results/Source_Data.xlsx) for Main Figures 1-6 & Supp Figs S2, S4-S10"
 	@echo "  make all           Run surveillance + core + crossverify + nc-full + nc-figures + source-data + test"
 
 test:

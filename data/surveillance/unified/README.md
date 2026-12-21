@@ -1,6 +1,6 @@
 # 中国百日咳全国监测统一融合数据源（跨章共用）
 
-本目录保存由 `analysis/scripts/build_china_surveillance_unified.py` 统一生成的全国百日咳监测标准数据源，供论文各章直接读取，避免不同章节重复拼装或混用统计口径。
+本目录保存由 `src/core/build_china_surveillance_unified.py` 统一生成的全国百日咳监测标准数据源，供各分析模块直接读取，避免不同模块重复拼装或混用统计口径。
 
 ## 文件清单
 

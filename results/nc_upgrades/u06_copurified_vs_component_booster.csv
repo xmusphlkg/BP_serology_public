@@ -1,0 +1,3 @@
+formulation,A_param,day28_gmc_iu_ml,day28_pred_ge20_pct,omega_vax_100_yr,omega_vax_40_yr,inf_5_9y_s0_100k,inf_5_9y_s1_100k,true_inf_change_pct,p100_s0_raw_pct,p100_s1_nat_pct,p100_s1_raw_pct,p100_raw_change_vs_s0_pct,p100_inflation_over_nat_pct,p40_s0_raw_pct,p40_s1_nat_pct,p40_s1_raw_pct,p40_raw_change_vs_s0_pct,p40_inflation_over_nat_pct
+Component-purified (Quadracel / CanSino Tdcp / BERT),334.37,129.55,96.9,0.1707,0.511,3931.2,3772.2,-4.05,5.14,4.41,7.63,48.43,73.22,13.64,11.18,20.06,47.01,79.42
+China co-purified DTaP (Tang et al. Nat Commun 2025),134.08,51.95,85.8,0.0432,0.1713,3931.2,3772.2,-4.05,4.78,4.41,5.22,9.21,18.53,12.12,11.18,14.19,17.03,26.9
