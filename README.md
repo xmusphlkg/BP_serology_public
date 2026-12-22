@@ -2,7 +2,7 @@
 
 Public data, mechanistic modeling code, independent dual-engine verification scripts, and standardized analytical outputs accompanying the manuscript:
 
-> **Epidemic waves distort and childhood boosters invert pertussis serosurveillance**
+> **Serological surveillance can mistake successful pertussis vaccination reforms for failure**
 
 ---
 
@@ -12,18 +12,16 @@ Cross-sectional anti-pertussis toxin (anti-PT) IgG serosurveys are widely invert
 
 This self-contained repository provides the complete empirical datasets, Numba-accelerated Python transmission and Lagrangian birth-cohort antibody deconvolution engine, blinded observing-system simulation experiments (OSSEs), independent pure Base R dual-engine verification scripts, and publication figure scripts required to reproduce every table and figure in the paper:
 
-1. **Bilingual PRISMA 2020 Systematic Synthesis & Multi-Cutoff Assay Architecture (`Fig. 1`)**:
-   - 5,916 raw records $\rightarrow$ 2,845 deduplicated studies $\rightarrow$ 241 global reports and 60 deduplicated Chinese quantitative serosurveys (644 age-by-cutoff strata), with blinded dual-reviewer screening ($n = 324$, $\kappa = 0.970$) and dual full-text extraction ($n = 74$, $\kappa = 0.970$).
-   - 20-country, 30-cohort same-sera multi-cutoff panel ($N = 21,780$) and three-level mixed-effects probit Shapley variance decomposition.
-2. **Non-Equilibrium Cohort Filtering, Dynamic PPV Decomposition & Blinded Simulation–Recovery (`Fig. 2`, `Supp. Table 9`)**:
-   - Four-channel Aumann–Shapley attribution of $\ge 100$ IU/mL seropositivity and 20-replicate blinded simulation–recovery across six incidence estimators, including triple structural misspecification.
-3. **Joint Surveillance–Serology Calibration Across China, 2010–2025 (`Fig. 3`, `Supp. Tables 1–4, 10–11`)**:
-   - 30-state, 8-age-group SVEIARS–SIRWS transmission model coupled to a 163-node daily Lagrangian birth-cohort antibody filter, calibrated jointly to 192 provisional public monthly national notifications ($N = 710,273$; reconciled against $N = 689,859$ finalized annual NNDRS cases) and 150 vaccine-screened ($\ge 3$ years) exact-integer strata across 22 WHO NIBSC 06/140 pure anti-PT IgG serosurveys in 12 Chinese provinces ($N = 54,407$), across a 240-cell 5D profile-likelihood grid, with strict leave-one-province-out (LOPO) validation on the 8-year Shandong Provincial CDC same-laboratory Euroimmun cohort (2017–2024, 40 $\ge 3$-year strata, $N = 9,282$).
-4. **Factorial Attribution of China's 2021–2025 Age Shift, Resurgence & Collapse (`Fig. 4`, `Supp. Tables 5–6`)**:
-   - Simultaneous three-stream joint likelihood comparison across five factorial models integrating empirical *ptxP3*-MT28 (`L1_02.07`) macrolide-resistant lineage expansion, multicenter clinical PCR testing denominators ($N = 143,400$), and held-out 2024–2025 age-specific collapse ($-93.0\%$ overall, $-94.9\%$ in 5–9-year-olds).
-5. **Out-of-Country Mechanistic Transfer & Multi-Continent External Validation (`Fig. 5`, `Supp. Tables 18–25`)**:
-   - Zero-serology-refit transfer of China's 9-cell 95% confidence ridge to the Netherlands (2010–2025 RIVM notifications, PIENTER-Corona 5-wave longitudinal incidence $N = 418$, October 2024 cross-sectional serology $N = 761$, PIENTER-3 baseline $N = 4,963$, and PiCo contact diaries), held-out Yiwu active community surveillance ($N = 1.86$ million), Vancouver paired adult sera, South Korea dual-platform serology ($N = 1,374$), Norway maternal–infant cohort ($N = 581$), 5-wave official Japan JIHS/NIID NESVPD serosurveys (FY2008–FY2025, $N = 6,630$) + 2026 Week 48 IDWR collapse, and 15-country WHO JRF trajectories.
-6. **Post-2025 Childhood Booster Paradox & Prospective Dual-Marker Surveillance (`Fig. 6`, `Table 1`, `Supp. Table 26`)**:
+1. **Vaccination-Reform Policy Context & Global Serosurveillance Inequity (`Figs. 1–2`)**:
+   - 5,916 raw records $\rightarrow$ 2,845 deduplicated studies $\rightarrow$ 241 global reports (65 countries; 34.4% WHO-standardized; 9.8% LMIC/LIC) and 60 deduplicated Chinese quantitative serosurveys (644 age-by-cutoff strata), with blinded dual-reviewer screening ($n = 324$, $\kappa = 0.970$) and dual full-text extraction ($n = 74$, $\kappa = 0.970$).
+   - 20-country, 30-cohort same-sera multi-cutoff panel ($N = 21,780$) and three-level mixed-effects probit Shapley variance decomposition (74.7% assay/design variance).
+2. **Non-Equilibrium Wave Hysteresis, Dynamic PPV Decomposition & Blinded Simulation–Recovery (`Fig. 3`, `Extended Data Figs. 1–4`, `Supp. Tables 4–11`)**:
+   - Four-channel Aumann–Shapley attribution of $\ge 100$ IU/mL seropositivity, 20-replicate blinded simulation–recovery across nine incidence estimators (including structural misspecifications E6–E8), and 30-state SVEIARS–SIRWS + 163-node Lagrangian cohort calibration to China (192 monthly notifications $N = 710,273$; 22 WHO 06/140 serosurveys $N = 54,407$; Shandong 8-year LOPO $N = 9,282$; Zhejiang individual-level audit $N = 4,459$).
+3. **Factorial Attribution of China's 2023–2025 Surge, Infant Clinical Burden & Collapse (`Fig. 4`, `Extended Data Fig. 5`, `Supp. Table 12`)**:
+   - Simultaneous three-stream joint likelihood comparison across five factorial models integrating empirical *ptxP3*-MT28 (`L1_02.07`) macrolide-resistant lineage expansion, multicenter clinical PCR testing denominators ($N = 143,400$), five-center infant ICU burden ($N = 14,874$; 68.1% in 0–2-month infants), and held-out 2024–2025 age-specific collapse ($-93.0\%$ overall, $-94.9\%$ in 5–9-year-olds).
+4. **Out-of-Country Mechanistic Transfer & Multi-Continent External Validation (`Fig. 5`, `Extended Data Fig. 6`, `Supp. Tables 13–15`)**:
+   - Zero-serology-refit transfer of China's 9-cell 95% confidence ridge to the Netherlands (2010–2025 RIVM notifications, PIENTER-Corona 5-wave longitudinal incidence $N = 418$, empirical longitudinal PPV 14.3%–80.0%, October 2024 cross-sectional serology $N = 761$, PIENTER-3 baseline $N = 4,963$, and PiCo contact diaries), held-out Yiwu active community surveillance ($N = 1.86$ million), Vancouver paired adult sera, South Korea dual-platform serology ($N = 1,374$), Norway maternal–infant cohort ($N = 581$), 5-wave official Japan JIHS/NIID NESVPD serosurveys (FY2008–FY2025, $N = 6,630$) + 2026 Week 48 IDWR collapse, Russia September 2025 post-collapse cohort ($N = 3,525$), and 15-country WHO JRF trajectories.
+5. **Post-2025 Childhood Booster Paradox & Prospective Dual-Marker Surveillance (`Fig. 6`, `Extended Data Fig. 7`, `Extended Data Table 1`, `Supp. Tables 16–17`)**:
    - Forward 2025–2032 evaluation of China's revised DTaP schedule (2, 4, 6, 18 months + 6-year booster) and 300-trial blinded Monte Carlo evaluation across six surveillance designs, sample sizes $N \in \{500, 1000, 2000, 5000\}$, and a 66-regime PT-IgA / Ttx-IgG operating-boundary sweep.
 
 ---
@@ -70,17 +68,17 @@ BP_serology_public/
 │   │   ├── u04_compile_results_tables.py
 │   │   └── u05_external_validation.py
 │   ├── validation_r/               # Pure Base R independent dual-engine cross-verification (79 + 88 = 167 checks)
-│   └── figures_r/                  # Publication Figure 1–6 & Supp. Fig. 1–10 ggplot2 scripts + mm-collision QA
+│   └── figures_r/                  # Publication Main Figs 1–6, Extended Data Figs 1–7 & Supp. Figs 1–6 ggplot2 scripts + mm-collision QA
 ├── scripts/
 │   ├── prepare_nc_extended_panel_data.py # Deterministic extended multi-panel plotting tables from primary datasets
-│   └── build_source_data_xlsx.py   # Compiles results/Source_Data.xlsx across all panels of Main Figs 1–6 & Supp Figs S2, S4–S10
+│   └── build_source_data_xlsx.py   # Compiles results/Source_Data.xlsx across all panels of Main Figs 1–6, ED Figs 1–7 & Supp Figs 2, 4–6
 ├── results/
-│   ├── Source_Data.xlsx            # Complete Source Data workbook (Main Figs 1–6 & Supp Figs S2, S4–S10)
+│   ├── Source_Data.xlsx            # Complete Source Data workbook (Main Figs 1–6, ED Figs 1–7 & Supp Figs 2, 4–6)
 │   ├── nc_tables/                  # Standardized English Main Tables 1–6, Supp. Tables S1–S15 & figure QA TSVs
 │   ├── nc_upgrades/                # Complete u00–u10 numerical outputs & JSON summaries
 │   └── {fusion,expansion,dynamic_burden,multicenter_burden}/
 ├── figures/
-│   └── nc_plan_a/                  # Vector (.pdf) & 450-dpi (.png) Main Figures 1–6 and Supp. Figures S1–S10
+│   └── nc_plan_a/                  # Vector (.pdf) & 450-dpi (.png) Main Figs 1–6, ED Figs 1–7 & Supp. Figs 1–6
 ├── references/
 │   ├── bp_serology.bib             # Complete BibTeX & CSL-JSON bibliography
 │   └── primary_archives/           # Redistributable open-access primary data/software archives (WHO JRF, Gaasbeek 2026 Source Data, ECDC seroincidence, PHSDC)
@@ -135,8 +133,8 @@ make lit-search      # Offline PRISMA deduplication & workbook build from cached
 make lit-reconcile   # Reconcile blinded Author 1 & Author 2 extractions (kappa = 0.970)
 make nc-curate       # Curate 22 WHO-calibrated exact-integer Chinese serosurveys (150 strata, N = 54,407)
 make nc-tables       # Compile Main Tables 1–6, Supp. Tables S1–S15 & Results Compendium
-make nc-figures      # Render Main Figs 1–6 & Supp. Figs S1–S10 (.pdf + 450-dpi .png) with physical-mm QA
-make source-data     # Compile results/Source_Data.xlsx covering every panel of Main Figs 1–6 & Supp. Figs S2, S4–S10
+make nc-figures      # Render Main Figs 1–6, Extended Data Figs 1–7 & Supp. Figs 1–6 (.pdf + 450-dpi .png) with physical-mm QA
+make source-data     # Compile results/Source_Data.xlsx covering Main Figs 1–6, ED Figs 1–7 & Supp. Figs 2, 4–6
 ```
 
 ### C. Full End-to-End Mechanistic Re-Estimation

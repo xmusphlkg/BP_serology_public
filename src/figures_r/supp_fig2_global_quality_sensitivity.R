@@ -113,7 +113,7 @@ ps2b <- ggplot(era_plot, aes(x = era_fac, y = n_reports, fill = assay_fac)) +
   ) +
   scale_fill_manual(name = "Assay:", values = assay_cols, breaks = assay_short) +
   scale_y_continuous(limits = c(0, 62), breaks = seq(0, 60, 15), expand = c(0, 0)) +
-  labs(x = "Publication era", y = "Global reports (n)") +
+  labs(x = "Publication era", y = "Global reports (count)") +
   nc_theme() +
   nc_bot_leg(key_w = 1.9, txt_sz = 5.6, title_sz = 5.8, sp_x = 0.45) +
   theme(axis.text.x = element_text(size = 5.8, lineheight = 0.90)) +
@@ -246,7 +246,7 @@ ps2d <- ggplot() +
   ) +
   scale_x_continuous(limits = c(-1.55, 1.55), breaks = c(-1, 0, 1), labels = c("\u22121", "0", "+1"), expand = c(0, 0)) +
   scale_y_reverse(limits = c(0.305, 0.0), breaks = c(0.0, 0.1, 0.2, 0.3), expand = c(0.01, 0.01)) +
-  labs(x = "Probit residual (observed \u2212 predicted)", y = "Model-evaluated SE (probit)") +
+  labs(x = "Probit residual (observed \u2212 predicted)", y = "Model-evaluated standard error (probit)") +
   nc_theme() +
   nc_bot_leg(key_w = 2.4, txt_sz = 5.8, title_sz = 6.0, sp_x = 0.45) +
   theme(

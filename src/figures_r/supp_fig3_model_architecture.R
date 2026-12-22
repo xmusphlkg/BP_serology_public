@@ -67,7 +67,7 @@ ps3 <- ggplot() +
   annotate("text", x = 14.0,  y = 40.8, label = "S  Susceptible", family = nc_font, fontface = "bold", size = 7.0 / ggplot2::.pt, colour = nc_pal[["ink"]]) +
   annotate("text", x = 14.0,  y = 35.6, label = "Births & cohort\naging (WPP 2024)", family = nc_font, size = 6.2 / ggplot2::.pt, lineheight = 0.90, colour = nc_pal[["slate"]]) +
   annotate("text", x = 14.0,  y = 17.8, label = "V  Vaccinated", family = nc_font, fontface = "bold", size = 7.0 / ggplot2::.pt, colour = nc_pal[["ink"]]) +
-  annotate("text", x = 14.0,  y = 12.6, label = "6 aP states + V_bster\n(2.18 yr 6y booster)", family = nc_font, size = 5.9 / ggplot2::.pt, lineheight = 0.90, colour = nc_pal[["slate"]]) +
+  annotate("text", x = 14.0,  y = 12.6, label = "6 aP states + booster\n(2.18-year 6-year dose)", family = nc_font, size = 5.9 / ggplot2::.pt, lineheight = 0.90, colour = nc_pal[["slate"]]) +
   annotate("text", x = 40.5,  y = 29.8, label = "E  Exposed", family = nc_font, fontface = "bold", size = 7.0 / ggplot2::.pt, colour = nc_pal[["ink"]]) +
   annotate("text", x = 40.5,  y = 24.0, label = "Mean 9.0 days\n(7 origins)", family = nc_font, size = 6.2 / ggplot2::.pt, lineheight = 0.90, colour = nc_pal[["slate"]]) +
   annotate("text", x = 67.5,  y = 40.8, label = "I  Symptomatic", family = nc_font, fontface = "bold", size = 7.0 / ggplot2::.pt, colour = nc_pal[["ink"]]) +
@@ -79,7 +79,7 @@ ps3 <- ggplot() +
   annotate("text", x = 109.25, y = 29.8, label = "W  Partial", family = nc_font, fontface = "bold", size = 7.0 / ggplot2::.pt, colour = nc_pal[["ink"]]) +
   annotate("text", x = 109.25, y = 24.0, label = "'Boost '*eta[b]*lambda[italic(a)]*italic(W)", parse = TRUE, family = nc_font, size = 6.1 / ggplot2::.pt, colour = "#7C5B14") +
   annotate("text", x = 6.8,  y = 26.5, label = "DTaP", family = nc_font, fontface = "bold", size = 6.4 / ggplot2::.pt, colour = nc_pal[["green"]]) +
-  annotate("text", x = 21.3, y = 26.5, label = "wane", family = nc_font, size = 6.4 / ggplot2::.pt, colour = nc_pal[["slate"]]) +
+  annotate("text", x = 21.3, y = 26.5, label = "Wane", family = nc_font, size = 6.4 / ggplot2::.pt, colour = nc_pal[["slate"]]) +
   annotate("text", x = 29.0, y = 37.8, label = "paste(lambda[italic(a)], '(', italic(t), ')')", parse = TRUE, family = nc_font, size = 6.6 / ggplot2::.pt, colour = nc_pal[["blue"]]) +
   annotate("text", x = 29.0, y = 15.0, label = "italic(s)[omega]*lambda[italic(a)]", parse = TRUE, family = nc_font, size = 6.4 / ggplot2::.pt, colour = nc_pal[["green"]]) +
   annotate("segment", x = 119.0, xend = 122.0, y = 36.5, yend = 36.5, colour = nc_pal[["orange"]], linewidth = 0.72,

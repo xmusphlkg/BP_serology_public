@@ -283,19 +283,25 @@ class TestDualEngineVerificationAndFigures(unittest.TestCase):
     def test_regenerated_publication_figures(self) -> None:
         png_magic = b"\x89PNG\r\n\x1a\n"
         nc_expected_pngs = [
-            "nc_plan_a/Fig1_Global_China_Sero_Architecture.png",
-            "nc_plan_a/Fig2_NonEquilibrium_Theory_SimRecovery.png",
-            "nc_plan_a/Fig3_China_5D_Identifiability_Hysteresis.png",
-            "nc_plan_a/Fig4_MRBP_Age_Surge_Collapse_2021_2025.png",
-            "nc_plan_a/Fig5_Independent_External_Validation.png",
-            "nc_plan_a/Fig6_Schedule_Switch_ZeroOracle_OSSE.png",
+            "nc_plan_a/Fig1_Booster_Paradox_Headline.png",
+            "nc_plan_a/Fig2_Global_Inequity_Assay_Gaps.png",
+            "nc_plan_a/Fig3_Waves_Decouple_Seropositivity.png",
+            "nc_plan_a/Fig4_China_Surge_Infant_Burden.png",
+            "nc_plan_a/Fig5_CrossNational_Transfer_Validation.png",
+            "nc_plan_a/Fig6_Infant_Sentinel_Paired_Sera_Solutions.png",
+            "nc_plan_a/EDFig1_NonEquilibrium_Cohort_Lexis_Phase.png",
+            "nc_plan_a/EDFig2_China_5D_Likelihood_Platform_Calibration.png",
+            "nc_plan_a/EDFig3_Shandong_Strict_LOPO_Validation.png",
+            "nc_plan_a/EDFig4_Zhejiang_Individual_MultiAntigen_Audit.png",
+            "nc_plan_a/EDFig5_ThreeStream_ModelSelection_Hospital_PCR.png",
+            "nc_plan_a/EDFig6_Additional_International_Validation.png",
+            "nc_plan_a/EDFig7_Booster_Trajectories_Operating_Boundaries.png",
             "nc_plan_a/SuppFig_S1_PRISMA_Flow.png",
             "nc_plan_a/SuppFig_S2_Global_Evidence_Quality_Sensitivity.png",
             "nc_plan_a/SuppFig_S3_Model_Architecture.png",
-            "nc_plan_a/SuppFig_S4_Antibody_Kernels_Booster_Calibration.png",
-            "nc_plan_a/SuppFig_S5_5D_Likelihood_Slices_Cohort_Audit.png",
-            "nc_plan_a/SuppFig_S6_AllAge_Dynamic_PPV_AgeMatrix_Residuals.png",
-            "nc_plan_a/SuppFig_S7_Netherlands_Platform_PiCo_IgA_ROC.png",
+            "nc_plan_a/SuppFig_S4_5D_Likelihood_Slices_Cohort_Audit.png",
+            "nc_plan_a/SuppFig_S5_Continuous_Profile_Sensitivity.png",
+            "nc_plan_a/SuppFig_S6_Netherlands_Platform_PiCo_IgA_ROC.png",
         ]
         expected_pngs = list(nc_expected_pngs)
         if (paths.ROOT / "src/figures_r/ch4_sero_fusion_figures_cn.R").is_file():

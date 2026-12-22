@@ -1,15 +1,54 @@
 cff-version: 1.2.0
 message: "If you use this code or curated dataset in your research, please cite our study."
-title: "Epidemic waves distort and childhood boosters invert pertussis serosurveillance"
+title: "Serological surveillance can mistake successful pertussis vaccination reforms for failure"
 type: software
 authors:
   - family-names: Li
     given-names: Kangguo
     affiliation: "School of Public Health, Xiamen University"
+    orcid: "https://orcid.org/0000-0002-5583-0648"
+  - family-names: Sun
+    given-names: Jianhang
+    affiliation: "School of Public Health, Xiamen University"
+  - family-names: Chen
+    given-names: Sha
+    affiliation: "School of Public Health, Xiamen University; Zhejiang Provincial Center for Disease Control and Prevention"
+  - family-names: Zhu
+    given-names: Yao
+    affiliation: "Zhejiang Provincial Center for Disease Control and Prevention"
+  - family-names: Zhang
+    given-names: Ruixin
+    affiliation: "School of Public Health, Université de Montréal"
+    orcid: "https://orcid.org/0009-0009-7014-1363"
+  - family-names: Zenghuang
+    given-names: Yunzhi
+    affiliation: "School of Public Health, Xiamen University"
+    orcid: "https://orcid.org/0009-0009-3776-8618"
+  - family-names: Chen
+    given-names: Tao
+    affiliation: "School of Public Health, Xiamen University"
+  - family-names: Liu
+    given-names: Ziyan
+    affiliation: "Hunan Provincial Center for Disease Control and Prevention"
+    orcid: "https://orcid.org/0009-0009-3613-3853"
+  - family-names: Bu
+    given-names: Zheni
+    affiliation: "Hunan Provincial Center for Disease Control and Prevention"
+    orcid: "https://orcid.org/0009-0004-5768-2337"
+  - family-names: Luo
+    given-names: Kaiwei
+    affiliation: "Hunan Provincial Center for Disease Control and Prevention"
+    orcid: "https://orcid.org/0009-0005-5809-3443"
+  - family-names: He
+    given-names: Hanqing
+    email: hanqinghe@cdc.zj.cn
+    affiliation: "Zhejiang Provincial Center for Disease Control and Prevention"
+    orcid: "https://orcid.org/0000-0003-0863-5177"
   - family-names: Chen
     given-names: Tianmu
     email: chentianmu@xmu.edu.cn
     affiliation: "School of Public Health, Xiamen University"
+    orcid: "https://orcid.org/0000-0003-0710-5086"
 repository-code: "https://github.com/xmusphlkg/BP_serology_public"
 license: MIT
 keywords:

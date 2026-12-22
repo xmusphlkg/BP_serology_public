@@ -27,8 +27,8 @@ cards <- tibble(
   col   = c(nc_pal[["blue"]], nc_pal[["purple"]], nc_pal[["orange"]], nc_pal[["green"]]),
   hdr1  = c("1. Assay heterogeneity", "2. Threshold & lifespan",
             "3. Dynamical calibration", "4. External validation"),
-  hdr2  = c("3-level meta-regression (Fig. 1b,c)", "Elasticity & waning (Fig. 1d\u2013f)",
-            "5D joint likelihood (Figs. 1a, 3, 4)", "Held-out cohorts (Fig. 5)"),
+  hdr2  = c("3-level meta-regression (Fig. 2b,c)", "Elasticity & waning (Fig. 2d,e)",
+            "5D joint likelihood (Figs. 2a, 3, 4)", "Held-out cohorts (Fig. 5)"),
   l1    = c("\u2022 241 global baseline reports", "\u2022 20-country, 30-cohort panel",
             "\u2022 22 WHO 06/140 pure anti-PT IgG", "\u2022 Dutch 5-wave PIENTER (N = 418;"),
   l2    = c("\u2022 60 deduplicated Chinese", "  on identical sera (N = 21,780)",
@@ -36,7 +36,7 @@ cards <- tibble(
   l3    = c("  quantitative serosurveys", "\u2022 75 multi-cutoff Chinese",
             "\u2022 150 exact-integer \u22653 years", "\u2022 Japan 5-wave (N = 6,630) &"),
   l4    = c("  (644 age-by-cutoff strata;", "  lifespan strata (<5 IU/mL",
-            "  strata (N = 54,407; Supp. Table 7)", "  2026 week 48; Canada, South Korea,"),
+            "  strata (N = 54,407; Supp. Table 6)", "  2026 week 48; Canada, South Korea,"),
   l5    = c("  Shapley variance audit)", "  waning reconstruction)",
             "  Shandong 8-year (N = 9,282)", "  Norway, 15-country & Yiwu")
 )

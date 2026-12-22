@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Compile Nature Communications Source Data workbook (Source_Data.xlsx).
+"""Compile Nature Health Source Data workbook (Source_Data.xlsx).
 
-Creates one worksheet per panel across Main Figures 1–6 (Fig 1a–Fig 6f) and
-data-driven Supplementary Figures 2 and 4–10, plus a structured README cover sheet,
-reading verbatim from the exact upstream CSV and JSON tables consumed by
-`src/figures_r/fig1_*.R`–`fig6_*.R`, `src/figures_r/supp_fig2_*.R`, and
-`src/figures_r/supp_fig4_*.R`–`supp_fig10_*.R`.
+Creates one worksheet per panel across Main Figures 1–6 (Fig 1a–Fig 6e),
+Extended Data Figures 1–7 (ED Fig 1a–ED Fig 7b), and data-driven Supplementary
+Figures 2 and 4–6, plus a structured README cover sheet, reading verbatim from
+the exact upstream CSV and JSON tables consumed by `src/figures_r/`.
 """
 
 from __future__ import annotations
@@ -88,219 +87,228 @@ def _write_panel_sheet(
 
 
 def _load_fig1_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
+    tab_dir = ROOT / "data" / "tables"
     nc_dir = ROOT / "results" / "nc_upgrades"
-    exp_dir = ROOT / "results" / "expansion"
     fus_dir = ROOT / "results" / "fusion"
 
-    f1a_dedup = pd.read_csv(nc_dir / "fig_ext_fig1a_wb_strata_dedup.csv")
-    f1a_dedup.insert(0, "table_block", "deduplicated_unique_reports_wb_strata")
-    f1a_global = pd.read_csv(nc_dir / "fig_ext_supp2_global_map.csv")
-    hic_isos = {
-        "ARE", "AUS", "AUT", "BEL", "CAN", "CZE", "DEU", "DNK", "ESP", "EST",
-        "FIN", "FRA", "GBR", "GRC", "HRV", "HUN", "IRL", "ISR", "ITA", "JPN",
-        "KOR", "LTU", "LUX", "LVA", "NLD", "NOR", "NZL", "POL", "PRT", "ROU",
-        "RUS", "SAU", "SGP", "SVK", "SVN", "SWE", "USA",
-    }
-    umic_other = {"ARG", "BRA", "COL", "GNQ", "IDN", "IRN", "MEX", "THA", "TUR", "ZAF"}
-    ssa_isos = {"CMR", "GMB", "GNQ", "KEN", "MDG", "MWI", "SEN", "TZA", "ZAF"}
-    f1a_global["wb_stratum"] = f1a_global["CODE"].map(
-        lambda c: "High-income" if c in hic_isos else ("China (UMIC; 12 WHO prov.)" if c == "CHN" else ("Other upper-middle" if c in umic_other else "Low & lower-middle"))
+    who = pd.read_csv(tab_dir / "nc_extval_who_jrf_resurgence_collapse_2016_2025.csv")
+    jpn_extra = pd.DataFrame([
+        {"iso3": "JPN", "country": "Japan", "year": 2022, "cases": 505, "source": "JIHS/NIID NESID"},
+        {"iso3": "JPN", "country": "Japan", "year": 2023, "cases": 860, "source": "JIHS/NIID NESID"},
+        {"iso3": "JPN", "country": "Japan", "year": 2026, "cases": 5206, "source": "JIHS/NIID IDWR 2026 W1–48"},
+    ])
+    who_long = who.melt(
+        id_vars=["iso3", "country", "source"],
+        value_vars=[f"cases_{y}" for y in range(2018, 2026)],
+        var_name="yr_col",
+        value_name="cases",
+    ).dropna(subset=["cases"])
+    who_long["year"] = who_long["yr_col"].str.replace("cases_", "", regex=False).astype(int)
+    f1a = pd.concat([who_long[["iso3", "country", "year", "cases", "source"]], jpn_extra], ignore_index=True)
+    base19 = f1a[f1a["year"] == 2019].set_index("iso3")["cases"]
+    f1a["ratio_vs_2019"] = (f1a["cases"] / f1a["iso3"].map(base19)).round(4)
+    f1a = f1a.sort_values(["iso3", "year"]).reset_index(drop=True)
+
+    f1b = pd.read_csv(nc_dir / "u07d_ridge9_schedule_and_inversion.csv")
+
+    pwr_cop = pd.read_csv(nc_dir / "u07d_copurified_osse_power.csv")
+    pwr_cop.insert(0, "source_table", "copurified_DTaP_osse_power")
+    pwr_cmp = pd.read_csv(nc_dir / "u07d_rank1_component_osse_power.csv")
+    pwr_cmp.insert(0, "source_table", "component_purified_DTaP_osse_power")
+    acc_cop = pd.read_csv(nc_dir / "u07d_copurified_osse_accuracy.csv")
+    acc_cmp = pd.read_csv(nc_dir / "u07d_rank1_component_osse_accuracy.csv")
+    acc_s1_59 = pd.concat([acc_cop, acc_cmp], ignore_index=True)
+    acc_s1_59 = acc_s1_59[
+        (acc_s1_59["target_stratum"] == "child_5_9y")
+        & (acc_s1_59["schedule_arm"] == "S1")
+        & (acc_s1_59["eval_window"] == "full_horizon_2025_2032")
+    ][["param_set", "booster_formulation", "sample_size_N", "design", "rel_bias_pct", "rel_rmse_pct", "ci95_coverage_pct"]]
+    f1c = pd.concat([pwr_cop, pwr_cmp], ignore_index=True).merge(
+        acc_s1_59,
+        on=["param_set", "booster_formulation", "sample_size_N", "design"],
+        how="left",
     )
-    f1a_global["is_sub_saharan_africa"] = f1a_global["CODE"].isin(ssa_isos)
-    f1a_global.insert(0, "table_block", "country_level_report_entries_65countries")
-    f1a = pd.concat([f1a_dedup, f1a_global], ignore_index=True)
 
-    f1b_pts = pd.read_csv(exp_dir / "ch4_ext2_china65_plotdata.csv")
-    f1b_pts.insert(0, "series_type", "observed_stratum")
-    f1b_curves = pd.read_csv(nc_dir / "fig_ext_china60_probit_curves_crve.csv")
-    f1b_curves.insert(0, "series_type", "probit_fit_curve_crve95ci")
-    f1b = pd.concat([f1b_pts, f1b_curves], ignore_index=True)
+    coh30 = pd.read_csv(fus_dir / "ch4_m1_multicutoff_30cohorts.csv")[["cohort_id", "country_en", "N", "inflation_40_vs_100"]].dropna()
+    coh30 = coh30.rename(columns={"inflation_40_vs_100": "est_over_true_ratio"})
+    coh30.insert(0, "layer", "Assay_40_vs_100_same_sera")
 
-    f1c = pd.read_csv(nc_dir / "u07c_metareg_fixed_cutoff_year.csv")
-    f1c = f1c[f1c["spec_id"] == "spec0_full644_4era_baseline"].reset_index(drop=True)
-
-    f1d_elast = pd.read_csv(fus_dir / "ch4_m1_threshold_elasticity_curves.csv")
-    f1d_elast.insert(0, "series_type", "power_law_elasticity_curve")
-    f1d_coh = pd.read_csv(fus_dir / "ch4_m1_multicutoff_30cohorts.csv")
-    f1d_coh.insert(0, "series_type", "cohort_multicutoff_observation")
-    f1d = pd.concat([f1d_coh, f1d_elast], ignore_index=True)
-
-    f1e = pd.read_csv(nc_dir / "fig_ext_eu18_ttx_pt_coelevation.csv")
-
-    f1f_str = pd.read_csv(fus_dir / "ch4_m1_chinese_lifespan_strata.csv")
-    f1f_str.insert(0, "series_type", "chinese_lifespan_stratum")
-    f1f_cur = pd.read_csv(fus_dir / "ch4_m1_lifespan_predicted_curves.csv")
-    f1f_cur.insert(0, "series_type", "lifespan_predicted_curve")
-    f1f_coh = pd.read_csv(ROOT / "data" / "demography_contact" / "pertussis_selected_single_age_cohorts.csv")
-    f1f_coh = f1f_coh[(f1f_coh["country"] == "CHN") & (f1f_coh["observation_year"] == 2023)].sort_values("age").copy()
-    f1f_coh = pd.DataFrame({
-        "series_type": "dtp3_theoretical_cohort_waning_reference",
-        "age_years": f1f_coh["age"].astype(float),
-        "lt5_pred_pct": (f1f_coh["gap_waning_strict"] * 100.0).round(4),
-    })
-    f1f = pd.concat([f1f_str, f1f_cur, f1f_coh], ignore_index=True)
+    grid = pd.read_csv(nc_dir / "u02_orthogonal_4d_grid_results.csv")
+    ridge9 = grid[(grid["kernel"] == "serion_2008") & (grid["delta_ll_profiled"] >= -3.0)]
+    wave_rows = []
+    for col, lbl in (
+        ("hysteresis_D_2021_trough", "Waves_2021_trough"),
+        ("hysteresis_D_2024_peak", "Waves_2024_peak"),
+        ("hysteresis_D_2025_hangover", "Waves_2025_collapse"),
+    ):
+        for _, r in ridge9.iterrows():
+            wave_rows.append({"layer": lbl, "cohort_id": f"D_R={r['dr_yr']}_eta={r['eta']}_psi={r['psi_boost']}", "est_over_true_ratio": r[col]})
+    rank1_id = "Rank1_Global_MLE_dr80_eta0.95_psi1.00"
+    for acc_df, des, lbl in (
+        (acc_cop, "D1_single_cutoff_100_xsec", "Booster_single100_copurified"),
+        (acc_cmp, "D1_single_cutoff_100_xsec", "Booster_single100_component"),
+        (acc_cop, "D4_paired_12m_dual_marker", "Corrected_paired12m_copurified"),
+        (acc_cmp, "D4_paired_12m_dual_marker", "Corrected_paired12m_component"),
+    ):
+        sub = acc_df[(acc_df["param_set"] == rank1_id) & (acc_df["target_stratum"] == "child_5_9y") & (acc_df["schedule_arm"] == "S1") & (acc_df["eval_window"] == "full_horizon_2025_2032") & (acc_df["design"] == des)]
+        for _, r in sub.iterrows():
+            wave_rows.append({"layer": lbl, "cohort_id": f"N={int(r['sample_size_N'])}", "est_over_true_ratio": 1.0 + r["rel_bias_pct"] / 100.0})
+    u01_bm = pd.read_csv(nc_dir / "u01_estimator_benchmark_by_epoch_age.csv")
+    e5 = u01_bm[(u01_bm["stratum"] == "all_ages") & (u01_bm["estimator"] == "E5_lagrangian_blind_epistemic")]
+    for _, r in e5.iterrows():
+        wave_rows.append({"layer": "Corrected_birth_cohort_filter_blind", "cohort_id": str(r["epoch_key"]), "est_over_true_ratio": r["fold_ratio_est_over_true"]})
+    f1d = pd.concat([coh30, pd.DataFrame(wave_rows)], ignore_index=True)
 
     return [
         (
             "Fig 1a",
-            "Figure 1a: Global distribution and WHO NIBSC 06/140 standardization across 214 deduplicated country-mapped serosurvey reports (plus 27 unmapped = 241 total across 65 countries)",
-            "results/nc_upgrades/fig_ext_fig1a_wb_strata_dedup.csv; results/nc_upgrades/fig_ext_supp2_global_map.csv",
+            "Figure 1a: Multi-country post-pandemic pertussis case trajectories indexed to 2019 (15 WHO JRF countries, 2018–2026)",
+            "data/tables/nc_extval_who_jrf_resurgence_collapse_2016_2025.csv; JIHS/NIID NESID/IDWR",
             f1a,
         ),
         (
             "Fig 1b",
-            "Figure 1b: Chinese quantitative serosurveys (60 studies, 644 strata spanning 16–100 IU/mL) & probit fits (2015–2019 reference era, 95% CRVE CIs)",
-            "results/expansion/ch4_ext2_china65_plotdata.csv; results/nc_upgrades/fig_ext_china60_probit_curves_crve.csv",
+            "Figure 1b: Projected 2025–2032 health outcome reductions vs raw cross-sectional serosurvey inflation under China's 2025 schedule (9-set 95% CR)",
+            "results/nc_upgrades/u07d_ridge9_schedule_and_inversion.csv",
             f1b,
         ),
         (
             "Fig 1c",
-            "Figure 1c: Exact three-level Shapley variance decomposition (R2m, tau2, sigma2; matching Supplementary Table 4)",
-            "results/nc_upgrades/u07c_metareg_fixed_cutoff_year.csv (spec0_full644_4era_baseline)",
+            "Figure 1c: Reported 2027–2032 5–9-year incidence change, false-surge rates, and full-horizon relative bias across surveillance designs and N = 500–5,000 (300 blinded trials)",
+            "results/nc_upgrades/u07d_copurified_osse_power.csv; u07d_rank1_component_osse_power.csv; u07d_*_osse_accuracy.csv",
             f1c,
         ),
         (
             "Fig 1d",
-            "Figure 1d: 20-country, 30-cohort same-sera multi-cutoff RCDC curves (N = 21,780)",
-            "results/fusion/ch4_m1_multicutoff_30cohorts.csv; ch4_m1_threshold_elasticity_curves.csv",
+            "Figure 1d: Quantitative distortion ledger (estimated / true ratio) across assay, epidemic wave, booster, and corrected surveillance layers",
+            "results/fusion/ch4_m1_multicutoff_30cohorts.csv; results/nc_upgrades/u02_orthogonal_4d_grid_results.csv; u07d_*_osse_accuracy.csv; u01_estimator_benchmark_by_epoch_age.csv",
             f1d,
-        ),
-        (
-            "Fig 1e",
-            "Figure 1e: Individual-level 18-country European adult sera (N = 10,302): Ttx-IgG vaccine co-elevation gradient",
-            "results/nc_upgrades/fig_ext_eu18_ttx_pt_coelevation.csv; data/external_open/berbers2021_eu",
-            f1e,
-        ),
-        (
-            "Fig 1f",
-            "Figure 1f: Lifespan undetectable anti-PT IgG (<5 IU/mL) waning & 2023–2025 back-fill (75 Chinese strata + theoretical DTP3 reference curve)",
-            "results/fusion/ch4_m1_chinese_lifespan_strata.csv; ch4_m1_lifespan_predicted_curves.csv; data/demography_contact/pertussis_selected_single_age_cohorts.csv",
-            f1f,
         ),
     ]
 
 
 def _load_fig2_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
     nc_dir = ROOT / "results" / "nc_upgrades"
-    f2abc = pd.read_csv(nc_dir / "u01_ground_truth_dynamic_ppv_weekly_2015_2025.csv")
-    f2d = pd.read_csv(nc_dir / "u01_dynamic_ppv_phase_age_table.csv")
+    exp_dir = ROOT / "results" / "expansion"
+    fus_dir = ROOT / "results" / "fusion"
 
-    bm = pd.read_csv(nc_dir / "u01_estimator_benchmark_by_epoch_age.csv")
-    bm.insert(0, "benchmark_suite", "core_zero_oracle_E1_to_E5")
-    u07b_bm = pd.read_csv(nc_dir / "u07b_dynamic_comparator_benchmark.csv")
-    u07b_bm = u07b_bm[u07b_bm["estimator"].str.startswith("E_tvFoI")].copy()
-    u07b_bm.insert(0, "benchmark_suite", "dynamic_serology_tvFoI_comparators_u07b")
-    sm = pd.read_csv(nc_dir / "u01_structural_misspecification_benchmark.csv")
-    sm.insert(0, "benchmark_suite", "anti_inverse_crime_struct_misspec_E6")
-    f2e = pd.concat([bm, u07b_bm, sm], ignore_index=True)
+    f2a_dedup = pd.read_csv(nc_dir / "fig_ext_fig1a_wb_strata_dedup.csv")
+    f2a_dedup.insert(0, "table_block", "deduplicated_unique_reports_wb_strata")
+    f2a_global = pd.read_csv(nc_dir / "fig_ext_supp2_global_map.csv")
+    f2a_global.insert(0, "table_block", "country_level_report_entries_65countries")
+    f2a = pd.concat([f2a_dedup, f2a_global], ignore_index=True)
 
-    t2 = pd.read_csv(ROOT / "results" / "nc_tables" / "Table2_ZeroOracle_SimRecovery_Estimator_Benchmark.csv")
-    t2.insert(0, "benchmark_suite", "core_baseline_DGP")
-    s9 = pd.read_csv(ROOT / "results" / "nc_tables" / "SuppTable_S9_Structural_Misspecification_Benchmark.csv")
-    s9.insert(0, "benchmark_suite", "anti_inverse_crime_struct_misspec_DGP")
-    wr = pd.read_csv(nc_dir / "fig_ext_u01_wave_ratio_intervals.csv")
-    u07b_sum = json.loads((nc_dir / "u07b_summary.json").read_text(encoding="utf-8"))
-    u07b_wr_dict = u07b_sum["benchmark1_dynamic_comparators"]["wave_ratio_recovery"]
-    tvfoi_wr_rows = []
-    for est_id in ("E_tvFoI_100", "E_tvFoI_100_ppv", "E_tvFoI_multi", "E_tvFoI_multi_ppv"):
-        rec = u07b_wr_dict[est_id]
-        tvfoi_wr_rows.append(
-            {
-                "estimator_id": est_id,
-                "true_ratio_2024_vs_2019": rec["true_peak_2024_vs_2019"],
-                "est_ratio_2024_vs_2019": rec["est_peak_2024_vs_2019_ratio_of_means"],
-                "q025_2024_vs_2019": rec["est_peak_2024_vs_2019_q025"],
-                "q975_2024_vs_2019": rec["est_peak_2024_vs_2019_q975"],
-                "true_ratio_2025_vs_2024": rec["true_collapse_2025_vs_2024"],
-                "est_ratio_2025_vs_2024": rec["est_collapse_2025_vs_2024_ratio_of_means"],
-                "q025_2025_vs_2024": rec["est_collapse_2025_vs_2024_q025"],
-                "q975_2025_vs_2024": rec["est_collapse_2025_vs_2024_q975"],
-            }
-        )
-    wr = pd.concat([wr, pd.DataFrame(tvfoi_wr_rows)], ignore_index=True)
-    wr.insert(0, "benchmark_suite", "wave_ratio_20rep_95pct_intervals_E1_to_E6_and_tvFoI")
-    f2f = pd.concat([wr, t2, s9], ignore_index=True)
+    f2b_pts = pd.read_csv(exp_dir / "ch4_ext2_china65_plotdata.csv")
+    f2b_pts.insert(0, "series_type", "observed_stratum")
+    f2b_curves = pd.read_csv(nc_dir / "fig_ext_china60_probit_curves_crve.csv")
+    f2b_curves.insert(0, "series_type", "probit_fit_curve_crve95ci")
+    f2b = pd.concat([f2b_pts, f2b_curves], ignore_index=True)
+
+    f2c = pd.read_csv(nc_dir / "u07c_metareg_fixed_cutoff_year.csv")
+    f2c = f2c[f2c["spec_id"].isin([
+        "spec0_full644_4era_baseline",
+        "spec1_fixed_cutoff_100iu_4era",
+        "spec2_fixed_cutoff_40iu_4era",
+    ])].reset_index(drop=True)
+
+    f2d_elast = pd.read_csv(fus_dir / "ch4_m1_threshold_elasticity_curves.csv")
+    f2d_elast.insert(0, "series_type", "power_law_elasticity_curve")
+    f2d_coh = pd.read_csv(fus_dir / "ch4_m1_multicutoff_30cohorts.csv")
+    f2d_coh.insert(0, "series_type", "cohort_multicutoff_observation")
+    f2d = pd.concat([f2d_coh, f2d_elast], ignore_index=True)
+
+    f2e_str = pd.read_csv(fus_dir / "ch4_m1_chinese_lifespan_strata.csv")
+    f2e_str.insert(0, "series_type", "chinese_lifespan_stratum")
+    f2e_cur = pd.read_csv(fus_dir / "ch4_m1_lifespan_predicted_curves.csv")
+    f2e_cur.insert(0, "series_type", "lifespan_predicted_curve")
+    f2e_coh = pd.read_csv(ROOT / "data" / "demography_contact" / "pertussis_selected_single_age_cohorts.csv")
+    f2e_coh = f2e_coh[(f2e_coh["country"] == "CHN") & (f2e_coh["observation_year"] == 2023)].sort_values("age").copy()
+    f2e_coh = pd.DataFrame({
+        "series_type": "dtp3_theoretical_cohort_waning_reference",
+        "age_years": f2e_coh["age"].astype(float),
+        "lt5_pred_pct": (f2e_coh["gap_waning_strict"] * 100.0).round(4),
+    })
+    f2e = pd.concat([f2e_str, f2e_cur, f2e_coh], ignore_index=True)
 
     return [
         (
-            "Fig 2a-c",
-            "Figure 2a–c: Synthetic non-equilibrium wave, counter-clockwise hysteresis loop & age-by-time dynamic PPV Lexis surface",
-            "results/nc_upgrades/u01_ground_truth_dynamic_ppv_weekly_2015_2025.csv",
-            f2abc,
+            "Fig 2a",
+            "Figure 2a: Global distribution and WHO NIBSC 06/140 standardization across 214 unique country-mapped serosurveys (65 countries)",
+            "results/nc_upgrades/fig_ext_fig1a_wb_strata_dedup.csv; fig_ext_supp2_global_map.csv",
+            f2a,
+        ),
+        (
+            "Fig 2b",
+            "Figure 2b: Chinese quantitative serosurveys (60 studies, 644 strata spanning 16–100 IU/mL) & probit fits (95% CRVE CIs)",
+            "results/expansion/ch4_ext2_china65_plotdata.csv; results/nc_upgrades/fig_ext_china60_probit_curves_crve.csv",
+            f2b,
+        ),
+        (
+            "Fig 2c",
+            "Figure 2c: Exact Shapley variance decomposition across all 644 strata and fixed >=100 / >=40 IU/mL specifications",
+            "results/nc_upgrades/u07c_metareg_fixed_cutoff_year.csv",
+            f2c,
         ),
         (
             "Fig 2d",
-            "Figure 2d: Four-channel Aumann–Shapley dynamic PPV decomposition across epidemic epochs",
-            "results/nc_upgrades/u01_dynamic_ppv_phase_age_table.csv",
+            "Figure 2d: Same-sample multi-cutoff power-law RCDC tail across 30 cohorts in 20 countries (N = 21,780)",
+            "results/fusion/ch4_m1_multicutoff_30cohorts.csv; ch4_m1_threshold_elasticity_curves.csv",
             f2d,
         ),
         (
             "Fig 2e",
-            "Figure 2e: Blinded simulation–recovery, serology-only time-varying FoI & structural misspecification benchmark across incidence estimators",
-            "results/nc_upgrades/u01_estimator_benchmark_by_epoch_age.csv; u07b_dynamic_comparator_benchmark.csv; u01_structural_misspecification_benchmark.csv",
+            "Figure 2e: Lifespan undetectable anti-PT IgG (<5 IU/mL) waning & 2023–2025 back-fill (75 Chinese strata + DTP3 waning curve)",
+            "results/fusion/ch4_m1_chinese_lifespan_strata.csv; ch4_m1_lifespan_predicted_curves.csv; data/demography_contact/pertussis_selected_single_age_cohorts.csv",
             f2e,
-        ),
-        (
-            "Fig 2f",
-            "Figure 2f: Wave-amplitude recovery phase plane (2024/2019 surge vs 2025/2024 collapse ratios & 20-rep 95% intervals, incl. Serology tv-FoI)",
-            "results/nc_upgrades/fig_ext_u01_wave_ratio_intervals.csv; u07b_summary.json; u01_summary.json; Table2_ZeroOracle_SimRecovery_Estimator_Benchmark.csv",
-            f2f,
         ),
     ]
 
 
 def _load_fig3_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
     nc_dir = ROOT / "results" / "nc_upgrades"
-    tab_dir = ROOT / "data" / "tables"
+    f3a = pd.read_csv(nc_dir / "u01_ground_truth_dynamic_ppv_weekly_2015_2025.csv")
+    f3a = f3a[f3a["age_key"] == "all_ages"].reset_index(drop=True)
 
-    f3a_mo = pd.read_csv(nc_dir / "u02_r1_nb2_monthly_fit_2010_2025.csv")
-    f3a_mo.insert(0, "series_type", "monthly_notifications_and_rank1_fit")
-    f3ae_wk = pd.read_csv(nc_dir / "u09_ridge9_biweekly_envelope_2010_2025.csv")
-    f3ae_wk.insert(0, "series_type", "biweekly_rank1_and_9ridge_envelope")
-    f3ae = pd.concat([f3a_mo, f3ae_wk], ignore_index=True)
+    f3bd_mo = pd.read_csv(nc_dir / "u02_r1_nb2_monthly_fit_2010_2025.csv")
+    f3bd_mo.insert(0, "series_type", "monthly_notifications_and_rank1_fit")
+    f3bd_wk = pd.read_csv(nc_dir / "u09_ridge9_biweekly_envelope_2010_2025.csv")
+    f3bd_wk.insert(0, "series_type", "biweekly_rank1_and_9ridge_envelope")
+    f3bd = pd.concat([f3bd_mo, f3bd_wk], ignore_index=True)
 
-    f3b = pd.read_csv(nc_dir / "u02_orthogonal_4d_grid_results.csv")
-    f3c = f3b[(f3b["kernel"] == "serion_2008") & (f3b["delta_ll_profiled"] >= -12.0)].copy().reset_index(drop=True)
-    f3d = pd.read_csv(nc_dir / "u02_r1_betabinom_serology_fit.csv")
-    f3f = pd.read_csv(nc_dir / "u07c_strict_shandong_lopo_annual.csv")
-    f3g = pd.read_csv(tab_dir / "nc_china_shandong_serial_2017_2024.csv")
+    f3c = pd.read_csv(nc_dir / "u01_dynamic_ppv_phase_age_table.csv")
+
+    u07b_bm = pd.read_csv(nc_dir / "u07b_dynamic_comparator_benchmark.csv")
+    u07b_bm.insert(0, "benchmark_suite", "baseline_9_estimators_u07b")
+    sm = pd.read_csv(nc_dir / "u01_structural_misspecification_benchmark.csv")
+    sm.insert(0, "benchmark_suite", "E6_triple_structural_misspec")
+    e78 = pd.read_csv(nc_dir / "u07b_expanded_misspec_e7_e8.csv")
+    e78.insert(0, "benchmark_suite", "E7_fast_decay_and_E8_12prov_metapop")
+    f3e = pd.concat([u07b_bm, sm, e78], ignore_index=True)
 
     return [
         (
-            "Fig 3a & 3e",
-            "Figure 3a,e: China 2010–2025 monthly notifications, NB2 fit, transmissible infection rate, static bias & real-world dynamic PPV swing",
-            "results/nc_upgrades/u02_r1_nb2_monthly_fit_2010_2025.csv; u09_ridge9_biweekly_envelope_2010_2025.csv",
-            f3ae,
+            "Fig 3a",
+            "Figure 3a: Synthetic non-equilibrium counter-clockwise hysteresis orbit (birth-cohort >=100 IU/mL vs trailing 6-month incidence)",
+            "results/nc_upgrades/u01_ground_truth_dynamic_ppv_weekly_2015_2025.csv",
+            f3a,
         ),
         (
-            "Fig 3b",
-            "Figure 3b: Complete 240-cell 5D profile log-likelihood surface (D_R, eta_b, psi_boost, antibody kernel)",
-            "results/nc_upgrades/u02_orthogonal_4d_grid_results.csv",
-            f3b,
+            "Fig 3b & 3d",
+            "Figure 3b,d: China 2010–2025 monthly notifications, NB2 fit, transmissible infection rate, static bias & real-world dynamic PPV",
+            "results/nc_upgrades/u02_r1_nb2_monthly_fit_2010_2025.csv; u09_ridge9_biweekly_envelope_2010_2025.csv",
+            f3bd,
         ),
         (
             "Fig 3c",
-            "Figure 3c: 2024 national infection scale ridge vs conserved hysteresis distortion ratios D(t) across all 42 plausible WHO Serion models (Delta logL >= -12)",
-            "results/nc_upgrades/u02_orthogonal_4d_grid_results.csv (kernel == serion_2008, delta_ll_profiled >= -12)",
+            "Figure 3c: Four-channel Aumann–Shapley attribution of >=100 IU/mL seropositivity across epidemic epochs in 5–9 y and 18–39 y",
+            "results/nc_upgrades/u01_dynamic_ppv_phase_age_table.csv",
             f3c,
         ),
         (
-            "Fig 3d",
-            "Figure 3d: All 150 WHO-calibrated Chinese serological strata (22 studies, 12 provinces, N = 54,407) & platform parity",
-            "results/nc_upgrades/u02_r1_betabinom_serology_fit.csv; u02_assay_family_sensitivity.csv",
-            f3d,
-        ),
-        (
-            "Fig 3f",
-            "Figure 3f: Strict notification-excluded Leave-One-Province-Out (LOPO) Shandong annual seropositivity (2017–2024, all 9 ridge cells)",
-            "results/nc_upgrades/u07c_strict_shandong_lopo_annual.csv",
-            f3f,
-        ),
-        (
-            "Fig 3g",
-            "Figure 3g: Shandong Provincial CDC same-laboratory Euroimmun age-by-year seropositivity matrix (N = 9,282)",
-            "data/tables/nc_china_shandong_serial_2017_2024.csv",
-            f3g,
+            "Fig 3e",
+            "Figure 3e: Blinded 20-replicate simulation–recovery and structural misspecification rRMSE across nine incidence estimators (Baseline, E6–E8)",
+            "results/nc_upgrades/u07b_dynamic_comparator_benchmark.csv; u01_structural_misspecification_benchmark.csv; u07b_expanded_misspec_e7_e8.csv",
+            f3e,
         ),
     ]
 
@@ -316,26 +324,13 @@ def _load_fig4_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
     f4a_gen.insert(0, "series_type", "ptxp3_mt28_l10207_genomic_series")
     f4a = pd.concat([f4a_age, f4a_gen], ignore_index=True)
 
-    f4b = pd.read_csv(nc_dir / "u02_mrbp_surge_sensitivity.csv")
-    f4cf_fit = pd.read_csv(nc_dir / "u02_age_surge_decomposition_2021_2025.csv")
-    f4cf_fit.insert(0, "table_block", "constant_reporting_full_2010_2025_fit")
-    f4cf_ho = pd.read_csv(nc_dir / "u09_mrbp_pre2025_holdout_validation.csv")
-    f4cf_ho.insert(0, "table_block", "strict_2010_2024_holdout_refits")
-    f4cf = pd.concat([f4cf_fit, f4cf_ho], ignore_index=True)
+    f4bd_fit = pd.read_csv(nc_dir / "u02_age_surge_decomposition_2021_2025.csv")
+    f4bd_fit.insert(0, "table_block", "constant_reporting_full_2010_2025_fit")
+    f4bd_ho = pd.read_csv(nc_dir / "u09_mrbp_pre2025_holdout_validation.csv")
+    f4bd_ho.insert(0, "table_block", "strict_2010_2024_holdout_refits")
+    f4bd = pd.concat([f4bd_fit, f4bd_ho], ignore_index=True)
 
-    pcr_age = pd.read_csv(exp_dir / "ch4_ext1_pcr_positivity_plotdata.csv")
-    pcr_age.insert(0, "table_block", "age_stratified_hospital_pcr_positivity")
-    jinan_age = pd.read_csv(
-        ROOT / "data" / "serology" / "raw_provenance" / "ch03_web"
-        / "jinan_pertussis_pcr_annual_2022_2024" / "aggregate" / "ch4_jinan_pertussis_tngs_age_2022_2024.csv"
-    )
-    jinan_age = jinan_age[jinan_age["year"] == 2024].copy()
-    jinan_age.insert(0, "table_block", "jinan_2024_tngs_age_profile")
-    pcr_ts = pd.read_csv(tab_dir / "nc_china_pcr_denominator_timeseries_2018_2025.csv")
-    pcr_ts.insert(0, "table_block", "annual_pcr_tngs_testing_denominators")
-    f4d = pd.concat([pcr_age, jinan_age, pcr_ts], ignore_index=True)
-
-    f4e = pd.read_csv(exp_dir / "ch4_ext1_severity_spectrum_plotdata.csv")
+    f4c = pd.read_csv(exp_dir / "ch4_ext1_severity_spectrum_plotdata.csv")
 
     return [
         (
@@ -345,28 +340,16 @@ def _load_fig4_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
             f4a,
         ),
         (
-            "Fig 4b",
-            "Figure 4b: Simultaneous 3-stream joint AIC comparison across five macrolide-resistant ptxP3 x school-PCR factorial regimes",
-            "results/nc_upgrades/u02_mrbp_surge_sensitivity.csv",
-            f4b,
-        ),
-        (
-            "Fig 4c & 4f",
-            "Figure 4c,f: Age-specific 2021–2024 log-surge attribution and constant-reporting 2024–2025 collapse fits (plus strict 2010–2024 holdout refits)",
+            "Fig 4b & 4d",
+            "Figure 4b,d: Age-specific 2021–2024 log-surge attribution and constant-reporting 2024–2025 collapse fits (+ strict 2010–2024 holdout)",
             "results/nc_upgrades/u02_age_surge_decomposition_2021_2025.csv; u09_mrbp_pre2025_holdout_validation.csv",
-            f4cf,
+            f4bd,
         ),
         (
-            "Fig 4d",
-            "Figure 4d: Independent multicenter hospital PCR/tNGS testing denominators & school-age positivity peak (incl. Jinan 2024 tNGS age profile; N = 143,400)",
-            "results/expansion/ch4_ext1_pcr_positivity_plotdata.csv; ch4_jinan_pertussis_tngs_age_2022_2024.csv; data/tables/nc_china_pcr_denominator_timeseries_2018_2025.csv",
-            f4d,
-        ),
-        (
-            "Fig 4e",
-            "Figure 4e: Five-center pediatric clinical severity inversion across 14,874 confirmed pertussis cases",
+            "Fig 4c",
+            "Figure 4c: Five-center pediatric clinical severity inversion across 14,874 confirmed pertussis cases",
             "results/expansion/ch4_ext1_severity_spectrum_plotdata.csv",
-            f4e,
+            f4c,
         ),
     ]
 
@@ -382,39 +365,23 @@ def _load_fig5_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
     f5a = pd.concat([f5a_mo, f5a_25], ignore_index=True)
 
     f5b = pd.read_csv(nc_dir / "u05_netherlands_longitudinal_5wave_validation.csv")
-    f5c = pd.read_csv(nc_dir / "u05_netherlands_estimator_vs_longitudinal_truth.csv")
+    f5c = pd.read_csv(nc_dir / "u07c_pienter_empirical_ppv.csv")
     f5d = pd.read_csv(nc_dir / "u05_yiwu_active_surveillance_validation.csv")
 
-    f5e_ser = pd.read_csv(tab_dir / "nc_extval_japan_nesvpd_2008_2025.csv")
-    f5e_ser.insert(0, "table_block", "nesvpd_5wave_serology")
-    f5e_notif = pd.DataFrame([
-        {"table_block": "nesid_idwr_annual_notifications", "year": 2018, "annual_cases": 11190, "note": "NESID full year"},
-        {"table_block": "nesid_idwr_annual_notifications", "year": 2019, "annual_cases": 16845, "note": "NESID full year"},
-        {"table_block": "nesid_idwr_annual_notifications", "year": 2020, "annual_cases": 2938, "note": "NESID full year"},
-        {"table_block": "nesid_idwr_annual_notifications", "year": 2021, "annual_cases": 752, "note": "NESID full year"},
-        {"table_block": "nesid_idwr_annual_notifications", "year": 2022, "annual_cases": 505, "note": "NESID full year"},
-        {"table_block": "nesid_idwr_annual_notifications", "year": 2023, "annual_cases": 860, "note": "NESID full year"},
-        {"table_block": "nesid_idwr_annual_notifications", "year": 2024, "annual_cases": 4095, "note": "NESID full year"},
-        {"table_block": "nesid_idwr_annual_notifications", "year": 2025, "annual_cases": 89387, "note": "NESID/IDWR 2025 surge"},
-        {"table_block": "nesid_idwr_annual_notifications", "year": 2026, "annual_cases": 5206, "note": "IDWR 2026 W1–48 (-94.2% vs 2025)"},
-    ])
-    f5e_jpn = pd.concat([f5e_ser, f5e_notif], ignore_index=True)
-
-    f5f_intl = pd.read_csv(nc_dir / "fig_ext_vancouver_korea_cohorts.csv")
-    f5g_who = pd.read_csv(tab_dir / "nc_extval_who_jrf_resurgence_collapse_2016_2025.csv")
+    f5e_who = pd.read_csv(tab_dir / "nc_extval_who_jrf_resurgence_collapse_2016_2025.csv")
     jpn26_row = pd.DataFrame([{
         "iso3": "JPN26", "country": "Japan (2026 W1–48 IDWR)", "region": "East Asia",
-        "peak_2023_2024_cases": 89387, "cases_2025": 5206,
-        "surge_fold_vs_pre2020": round(89577.0 / 16845.0, 4),
-        "collapse_2025_vs_peak_pct": round((5206.0 / 89387.0 - 1.0) * 100.0, 2),
-        "source_note": "JIHS/NIID IDWR 2026 W1–48 follow-up point plotted as JPN '26 arrow endpoint",
+        "peak_23_24_cases": 89387, "cases_2025": 5206,
+        "peak_over_2019_ratio": round(89577.0 / 16845.0, 4),
+        "change_2025_vs_23_24_peak_pct": round((5206.0 / 89387.0 - 1.0) * 100.0, 2),
+        "source": "JIHS/NIID IDWR 2026 W1–48 follow-up point plotted as Japan '26 arrow endpoint",
     }])
-    f5g_who = pd.concat([f5g_who, jpn26_row], ignore_index=True)
+    f5e = pd.concat([f5e_who, jpn26_row], ignore_index=True)
 
     return [
         (
             "Fig 5a",
-            "Figure 5a: Netherlands zero-serology-refit frozen-ridge transfer (2010–2024 monthly RIVM fit & held-out 2025 collapse projection)",
+            "Figure 5a: Netherlands zero-serology-refit frozen-ridge transfer (2010–2024 monthly RIVM fit & held-out 2025 collapse)",
             "results/nc_upgrades/u05_netherlands_monthly_fit_2010_2025.csv; u05_netherlands_ridge_transfer_summary.csv",
             f5a,
         ),
@@ -426,8 +393,8 @@ def _load_fig5_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
         ),
         (
             "Fig 5c",
-            "Figure 5c: Dutch 6–18 y resurgence-year incidence estimator benchmark vs longitudinal truth",
-            "results/nc_upgrades/u05_netherlands_estimator_vs_longitudinal_truth.csv",
+            "Figure 5c: Direct empirical 6-month longitudinal PPV_recent in Dutch PIENTER-Corona (>=6 y, >=50 & >=100 IU/mL) vs frozen transfer",
+            "results/nc_upgrades/u07c_pienter_empirical_ppv.csv",
             f5c,
         ),
         (
@@ -438,31 +405,17 @@ def _load_fig5_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
         ),
         (
             "Fig 5e",
-            "Figure 5e: Official 5-wave JIHS/NIID Japan NESVPD FY2008–FY2025 anti-PT IgG (N = 6,630) & 2026 W1–48 IDWR collapse",
-            "data/tables/nc_extval_japan_nesvpd_2008_2025.csv; results/nc_tables/SuppTable_S14_Japan_5Wave_NESVPD_2008_2025_and_2026_Collapse.csv",
-            f5e_jpn,
-        ),
-        (
-            "Fig 5f",
-            "Figure 5f: Cross-regional replication in Vancouver longitudinal paired sera vs flat GMC and South Korea dual-platform sera",
-            "results/nc_upgrades/fig_ext_vancouver_korea_cohorts.csv; data/tables/nc_extval_international_cohorts_synthesis.csv",
-            f5f_intl,
-        ),
-        (
-            "Fig 5g",
-            "Figure 5g: 15-country WHO JRF 2016–2025 resurgence-to-collapse phase portrait",
+            "Figure 5e: 15-country WHO JRF 2016–2025 resurgence-to-collapse phase portrait (+ Japan 2025 to 2026 collapse)",
             "data/tables/nc_extval_who_jrf_resurgence_collapse_2016_2025.csv",
-            f5g_who,
+            f5e,
         ),
     ]
 
 
 def _load_fig6_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
     nc_dir = ROOT / "results" / "nc_upgrades"
-    f6a = pd.read_csv(nc_dir / "u07e_rank1_forward_2025_2032_trajectories.csv")
-    f6b = pd.read_csv(nc_dir / "u07d_ridge9_schedule_and_inversion.csv")
-    f6c = pd.read_csv(nc_dir / "fig_ext_gaasbeek_pt_iga_thresholds.csv")
-    f6d = pd.read_csv(nc_dir / "u07e_rank1_yearly_estimates_N1000.csv")
+    f6a = pd.read_csv(nc_dir / "fig_ext_booster_gmc_calibration.csv")
+    f6b = pd.read_csv(nc_dir / "u07e_rank1_yearly_estimates_N1000.csv")
 
     acc_cop = pd.read_csv(nc_dir / "u07d_copurified_osse_accuracy.csv")
     pwr_cop = pd.read_csv(nc_dir / "u07d_copurified_osse_power.csv")
@@ -472,53 +425,156 @@ def _load_fig6_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
     pwr_cop.insert(0, "table_block", "copurified_policy_power_and_sign_reversal")
     acc_cmp.insert(0, "table_block", "component_incidence_accuracy")
     pwr_cmp.insert(0, "table_block", "component_policy_power_and_sign_reversal")
-    f6e = pd.concat([acc_cop, pwr_cop, acc_cmp, pwr_cmp], ignore_index=True)
+    f6c = pd.concat([acc_cop, pwr_cop, acc_cmp, pwr_cmp], ignore_index=True)
 
-    f6f = pd.read_csv(nc_dir / "u07e_rank1_iga_prior_sensitivity_sweep.csv")
+    iga_sweep = pd.read_csv(nc_dir / "u07e_rank1_iga_prior_sensitivity_sweep.csv")
+    f6d = iga_sweep[iga_sweep["sweep_block"] == "ttx_vaccine_screening_sensitivity"].reset_index(drop=True)
+    f6e = pd.read_csv(nc_dir / "fig_ext_gaasbeek_pt_iga_thresholds.csv")
 
     return [
         (
             "Fig 6a",
-            "Figure 6a: Forward 2025–2032 projections & vaccine-derived IgG confounding under China's 2025 component-purified and co-purified 6-year DTaP booster (Rank 1 Global MLE)",
-            "results/nc_upgrades/u07e_rank1_forward_2025_2032_trajectories.csv",
+            "Figure 6a: Post-booster anti-PT IgG GMC kinetics in human cohorts vs co-purified and component-purified DTaP curves",
+            "results/nc_upgrades/fig_ext_booster_gmc_calibration.csv",
             f6a,
         ),
         (
             "Fig 6b",
-            "Figure 6b: Cumulative 2025–2032 clinical and transmission reductions under China's 2025 schedule (Rank 1 Global MLE row 1 & full 9-cell 95% confidence ridge)",
-            "results/nc_upgrades/u07d_ridge9_schedule_and_inversion.csv; u07e_summary.json",
+            "Figure 6b: Blinded annual 5–9-year incidence tracking across surveillance designs (Rank 1 MLE, N = 1,000, 300 trials)",
+            "results/nc_upgrades/u07e_rank1_yearly_estimates_N1000.csv",
             f6b,
         ),
         (
             "Fig 6c",
-            "Figure 6c: Empirical community (>=1.6 IU/mL) vs hospital (>=12 IU/mL) anti-PT IgA sensitivity and specificity",
-            "results/nc_upgrades/fig_ext_gaasbeek_pt_iga_thresholds.csv; references/primary_archives/020_gaasbeek2026antibody_source_data.xlsx",
+            "Figure 6c: Sample-size scaling (N = 500–5,000, 300 blinded trials) of 5–9-year rRMSE and statistically significant false-surge alarms",
+            "results/nc_upgrades/u07d_copurified_osse_accuracy.csv; u07d_copurified_osse_power.csv; u07d_rank1_component_osse_accuracy.csv; u07d_rank1_component_osse_power.csv",
             f6c,
         ),
         (
             "Fig 6d",
-            "Figure 6d: Blinded annual 5–9-year incidence tracking across surveillance designs (Rank 1 Global MLE, N = 1,000, 300 trials, component- and co-purified)",
-            "results/nc_upgrades/u07e_rank1_yearly_estimates_N1000.csv",
+            "Figure 6d: Vaccine-screening protocol x cohort-size robustness (relative bias & 95% CI coverage for 12-month paired sera)",
+            "results/nc_upgrades/u07e_rank1_iga_prior_sensitivity_sweep.csv",
             f6d,
         ),
         (
             "Fig 6e",
-            "Figure 6e: Sample-size scaling trajectories (N = 500–5,000) across 5–9 y rRMSE, sign reversal & false alarms for co-purified and component-purified boosters (Rank 1 Global MLE, 300 trials)",
-            "results/nc_upgrades/u07d_copurified_osse_accuracy.csv; u07d_copurified_osse_power.csv; u07d_rank1_component_osse_accuracy.csv; u07d_rank1_component_osse_power.csv",
+            "Figure 6e: Empirical community (>=1.6 IU/mL) vs hospital (>=12 IU/mL) serum anti-PT IgA sensitivity and specificity",
+            "results/nc_upgrades/fig_ext_gaasbeek_pt_iga_thresholds.csv; references/primary_archives/020_gaasbeek2026antibody_source_data.xlsx",
             f6e,
         ),
-        (
-            "Fig 6f",
-            "Figure 6f: 66-regime operating boundary surface across boost PT-IgA reactivity, kinetic priors & Ttx-IgG screening (Rank 1 Global MLE, 120 trials/cell)",
-            "results/nc_upgrades/u07e_rank1_iga_prior_sensitivity_sweep.csv",
-            f6f,
-        ),
+    ]
+
+
+def _load_ed_fig_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
+    nc_dir = ROOT / "results" / "nc_upgrades"
+    exp_dir = ROOT / "results" / "expansion"
+    fus_dir = ROOT / "results" / "fusion"
+    tab_dir = ROOT / "data" / "tables"
+
+    # ED Fig 1 (Non-equilibrium cohort filtering, Lexis PPV & wave-amplitude recovery)
+    ed1ab = pd.read_csv(nc_dir / "u01_ground_truth_dynamic_ppv_weekly_2015_2025.csv")
+    wr = pd.read_csv(nc_dir / "fig_ext_u01_wave_ratio_intervals.csv")
+    u07b_sum = json.loads((nc_dir / "u07b_summary.json").read_text(encoding="utf-8"))
+    u07b_wr_dict = u07b_sum["benchmark1_dynamic_comparators"]["wave_ratio_recovery"]
+    tvfoi_wr_rows = []
+    for est_id in ("E_tvFoI_100", "E_tvFoI_100_ppv", "E_tvFoI_multi", "E_tvFoI_multi_ppv"):
+        rec = u07b_wr_dict[est_id]
+        tvfoi_wr_rows.append({
+            "estimator_id": est_id,
+            "true_ratio_2024_vs_2019": rec["true_peak_2024_vs_2019"],
+            "est_ratio_2024_vs_2019": rec["est_peak_2024_vs_2019_ratio_of_means"],
+            "q025_2024_vs_2019": rec["est_peak_2024_vs_2019_q025"],
+            "q975_2024_vs_2019": rec["est_peak_2024_vs_2019_q975"],
+            "true_ratio_2025_vs_2024": rec["true_collapse_2025_vs_2024"],
+            "est_ratio_2025_vs_2024": rec["est_collapse_2025_vs_2024_ratio_of_means"],
+            "q025_2025_vs_2024": rec["est_collapse_2025_vs_2024_q025"],
+            "q975_2025_vs_2024": rec["est_collapse_2025_vs_2024_q975"],
+        })
+    ed1c = pd.concat([wr, pd.DataFrame(tvfoi_wr_rows)], ignore_index=True)
+
+    # ED Fig 2
+    ed2a = pd.read_csv(nc_dir / "u02_orthogonal_4d_grid_results.csv")
+    ed2b = pd.read_csv(nc_dir / "u02_r1_betabinom_serology_fit.csv")
+
+    # ED Fig 3
+    ed3a = pd.read_csv(nc_dir / "u07c_strict_shandong_lopo_annual.csv")
+    ed3b = pd.read_csv(tab_dir / "nc_china_shandong_serial_2017_2024.csv")
+
+    # ED Fig 4 (Zhejiang 2020 individual-level multi-antigen audit, zero-PII verified)
+    ed4a = pd.read_csv(nc_dir / "u08_zj2020_multicutoff_tail.csv")
+    ed4b = pd.read_csv(nc_dir / "u08_zj2020_multiantigen_coelevation.csv")
+    ed4c = pd.read_csv(nc_dir / "u08_zj2020_city_overdispersion.csv")
+    ed4d = pd.read_csv(nc_dir / "u08_zj2020_age_waning_discontinuity.csv")
+
+    forbidden_pii = {"name", "birthday", "id", "phone", "address"}
+    for sf_name, sf_df in (
+        ("ED Fig 4a", ed4a), ("ED Fig 4b", ed4b), ("ED Fig 4c", ed4c), ("ED Fig 4d", ed4d),
+    ):
+        for col in sf_df.columns:
+            tokens = set(str(col).lower().split("_"))
+            if str(col).lower() in forbidden_pii or (tokens & forbidden_pii):
+                raise ValueError(f"PII column {col!r} detected in {sf_name}!")
+
+    # ED Fig 5
+    ed5a = pd.read_csv(nc_dir / "u02_mrbp_surge_sensitivity.csv")
+    pcr_age = pd.read_csv(exp_dir / "ch4_ext1_pcr_positivity_plotdata.csv")
+    pcr_age.insert(0, "table_block", "age_stratified_hospital_pcr_positivity")
+    jinan_age = pd.read_csv(
+        ROOT / "data" / "serology" / "raw_provenance" / "ch03_web"
+        / "jinan_pertussis_pcr_annual_2022_2024" / "aggregate" / "ch4_jinan_pertussis_tngs_age_2022_2024.csv"
+    )
+    jinan_age = jinan_age[jinan_age["year"] == 2024].copy()
+    jinan_age.insert(0, "table_block", "jinan_2024_tngs_age_profile")
+    pcr_ts = pd.read_csv(tab_dir / "nc_china_pcr_denominator_timeseries_2018_2025.csv")
+    pcr_ts.insert(0, "table_block", "annual_pcr_tngs_testing_denominators")
+    ed5b = pd.concat([pcr_age, jinan_age, pcr_ts], ignore_index=True)
+
+    # ED Fig 6
+    ed6a = pd.read_csv(nc_dir / "u05_netherlands_estimator_vs_longitudinal_truth.csv")
+    ed6b_ser = pd.read_csv(tab_dir / "nc_extval_japan_nesvpd_2008_2025.csv")
+    ed6b_ser.insert(0, "table_block", "nesvpd_5wave_serology")
+    ed6b_notif = pd.DataFrame([
+        {"table_block": "nesid_idwr_annual_notifications", "year": 2018, "annual_cases": 11190, "note": "NESID full year"},
+        {"table_block": "nesid_idwr_annual_notifications", "year": 2019, "annual_cases": 16845, "note": "NESID full year"},
+        {"table_block": "nesid_idwr_annual_notifications", "year": 2020, "annual_cases": 2938, "note": "NESID full year"},
+        {"table_block": "nesid_idwr_annual_notifications", "year": 2021, "annual_cases": 752, "note": "NESID full year"},
+        {"table_block": "nesid_idwr_annual_notifications", "year": 2022, "annual_cases": 505, "note": "NESID full year"},
+        {"table_block": "nesid_idwr_annual_notifications", "year": 2023, "annual_cases": 860, "note": "NESID full year"},
+        {"table_block": "nesid_idwr_annual_notifications", "year": 2024, "annual_cases": 4095, "note": "NESID full year"},
+        {"table_block": "nesid_idwr_annual_notifications", "year": 2025, "annual_cases": 89387, "note": "NESID/IDWR 2025 surge"},
+        {"table_block": "nesid_idwr_annual_notifications", "year": 2026, "annual_cases": 5206, "note": "IDWR 2026 W1–48 (-94.2% vs 2025)"},
+    ])
+    ed6b = pd.concat([ed6b_ser, ed6b_notif], ignore_index=True)
+    ed6c = pd.read_csv(nc_dir / "fig_ext_vancouver_korea_cohorts.csv")
+
+    # ED Fig 7
+    ed7a = pd.read_csv(nc_dir / "u07e_rank1_forward_2025_2032_trajectories.csv")
+    ed7b_all = pd.read_csv(nc_dir / "u07e_rank1_iga_prior_sensitivity_sweep.csv")
+    ed7b = ed7b_all[ed7b_all["sweep_block"] == "iga_separation_x_prior_misspec"].reset_index(drop=True)
+
+    return [
+        ("ED Fig 1a-b", "Extended Data Figure 1a,b: Synthetic non-equilibrium wave & age-by-time dynamic PPV Lexis surface", "results/nc_upgrades/u01_ground_truth_dynamic_ppv_weekly_2015_2025.csv", ed1ab),
+        ("ED Fig 1c", "Extended Data Figure 1c: Wave-amplitude recovery phase plane (2024/2019 surge vs 2025/2024 collapse ratios)", "results/nc_upgrades/fig_ext_u01_wave_ratio_intervals.csv; u07b_summary.json", ed1c),
+        ("ED Fig 2a", "Extended Data Figure 2a: Complete 240-cell 5D profile log-likelihood surface (D_R, eta_b, psi_boost, kernel)", "results/nc_upgrades/u02_orthogonal_4d_grid_results.csv", ed2a),
+        ("ED Fig 2b", "Extended Data Figure 2b: 150 WHO-calibrated Chinese serological strata (22 studies, 12 provinces, N = 54,407)", "results/nc_upgrades/u02_r1_betabinom_serology_fit.csv", ed2b),
+        ("ED Fig 3a", "Extended Data Figure 3a: Strict notification-excluded Shandong LOPO annual seropositivity (2017–2024, 9 ridge cells)", "results/nc_upgrades/u07c_strict_shandong_lopo_annual.csv", ed3a),
+        ("ED Fig 3b", "Extended Data Figure 3b: Shandong Provincial CDC same-laboratory Euroimmun age-by-year matrix (N = 9,282)", "data/tables/nc_china_shandong_serial_2017_2024.csv", ed3b),
+        ("ED Fig 4a", "Extended Data Figure 4a: Zhejiang 2020 individual-level multi-cutoff anti-PT IgG tail ratio (>=5 y, N = 2,912)", "results/nc_upgrades/u08_zj2020_multicutoff_tail.csv", ed4a),
+        ("ED Fig 4b", "Extended Data Figure 4b: Zhejiang 2020 multi-antigen co-elevation of anti-FHA & anti-PRN IgG across anti-PT tiers", "results/nc_upgrades/u08_zj2020_multiantigen_coelevation.csv", ed4b),
+        ("ED Fig 4c", "Extended Data Figure 4c: Zhejiang 2020 11-city spatial heterogeneity and Beta-Binomial overdispersion (>=5 y)", "results/nc_upgrades/u08_zj2020_city_overdispersion.csv", ed4c),
+        ("ED Fig 4d", "Extended Data Figure 4d: Zhejiang 2020 post-4th-dose <5 y waning & age-5.00 assay-resolution discontinuity (N = 4,459)", "results/nc_upgrades/u08_zj2020_age_waning_discontinuity.csv", ed4d),
+        ("ED Fig 5a", "Extended Data Figure 5a: Simultaneous 3-stream joint AIC comparison across five ptxP3 x school-PCR factorial regimes", "results/nc_upgrades/u02_mrbp_surge_sensitivity.csv", ed5a),
+        ("ED Fig 5b", "Extended Data Figure 5b: Multicenter hospital PCR/tNGS age-positivity spectrum & denominators (N = 143,400)", "results/expansion/ch4_ext1_pcr_positivity_plotdata.csv; ch4_jinan_pertussis_tngs_age_2022_2024.csv; data/tables/nc_china_pcr_denominator_timeseries_2018_2025.csv", ed5b),
+        ("ED Fig 6a", "Extended Data Figure 6a: Dutch 6–18 y resurgence-year incidence estimator benchmark vs longitudinal truth", "results/nc_upgrades/u05_netherlands_estimator_vs_longitudinal_truth.csv", ed6a),
+        ("ED Fig 6b", "Extended Data Figure 6b: Official 5-wave Japan NESVPD FY2008–FY2025 anti-PT IgG (N = 6,630) & 2026 IDWR collapse", "data/tables/nc_extval_japan_nesvpd_2008_2025.csv", ed6b),
+        ("ED Fig 6c", "Extended Data Figure 6c: Cross-regional replication in Vancouver paired sera vs flat GMC and South Korea dual-platform sera", "results/nc_upgrades/fig_ext_vancouver_korea_cohorts.csv", ed6c),
+        ("ED Fig 7a", "Extended Data Figure 7a: Forward 2025–2032 5–9-year trajectories & vaccine-induced raw IgG gap under co-purified vs component boosters", "results/nc_upgrades/u07e_rank1_forward_2025_2032_trajectories.csv", ed7a),
+        ("ED Fig 7b", "Extended Data Figure 7b: Operating boundary sweep across silent-boosting IgA reactivity (15–60%) & kinetic prior mismatch (+/-40%)", "results/nc_upgrades/u07e_rank1_iga_prior_sensitivity_sweep.csv", ed7b),
     ]
 
 
 def _load_supp_fig_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
     nc_dir = ROOT / "results" / "nc_upgrades"
-    res_tab = ROOT / "results" / "nc_tables"
 
     sf2_map = pd.read_csv(nc_dir / "fig_ext_supp2_global_map.csv")
     sf2_map.insert(0, "panel_block", "global_241_country_coverage")
@@ -530,163 +586,27 @@ def _load_supp_fig_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
     sf2_res.insert(0, "panel_block", "regression_adjusted_residual_funnel")
     sf2 = pd.concat([sf2_map, sf2_era, sf2_jbi, sf2_res], ignore_index=True)
 
-    sf4_k = pd.read_csv(nc_dir / "fig_ext_antibody_kernels_daily.csv")
-    sf4_g = pd.read_csv(nc_dir / "fig_ext_booster_gmc_calibration.csv")
-    sf4_f = pd.read_csv(nc_dir / "u06_copurified_vs_component_booster.csv")
-    sf4_k.insert(0, "panel_block", "exceedance_kernels")
-    sf4_g.insert(0, "panel_block", "dtap_booster_gmc_calibration")
-    sf4_f.insert(0, "panel_block", "copurified_vs_component_booster_confounding")
-    sf4 = pd.concat([sf4_k, sf4_g, sf4_f], ignore_index=True)
+    sf4 = pd.read_csv(nc_dir / "u02_assay_family_sensitivity.csv")
 
-    sf5 = pd.read_csv(nc_dir / "u02_assay_family_sensitivity.csv")
+    sf5_prof = pd.read_csv(nc_dir / "u07a_continuous_profiles.csv")
+    sf5_prof.insert(0, "panel_block", "continuous_1d_profile_likelihood")
+    sf5_sens = pd.read_csv(nc_dir / "u07a_global_fixed_param_sensitivity.csv")
+    sf5_sens.insert(0, "panel_block", "global_20scenario_fixed_param_sensitivity")
+    sf5 = pd.concat([sf5_prof, sf5_sens], ignore_index=True)
 
-    sf6_ppv = pd.read_csv(res_tab / "SuppTable_S4_Dynamic_PPV_4Way_Decomposition_2019_2025.csv")
-    sf6_ppv.insert(0, "panel_block", "all_age_dynamic_ppv_4way")
-    sf6_mat = pd.read_csv(nc_dir / "fig_ext_mrbp_128cell_age_matrix.csv")
-    sf6_mat.insert(0, "panel_block", "age_matrix_128cell_fit_residuals")
-    sf6 = pd.concat([sf6_ppv, sf6_mat], ignore_index=True)
-
-    sf7_p3 = pd.read_csv(nc_dir / "u05_netherlands_pienter3_platform_sensitivity.csv")
-    sf7_p3.insert(0, "panel_block", "pienter3_platform_sensitivity")
-    sf7_pc = pd.read_csv(nc_dir / "fig_ext_nl_pico_contacts_by_round.csv")
-    sf7_pc.insert(0, "panel_block", "pico_contact_diaries")
-    sf7_rc = pd.read_csv(nc_dir / "fig_ext_gaasbeek_pt_iga_roc.csv")
-    sf7_rc.insert(0, "panel_block", "pt_iga_vs_igg_roc")
-    sf7 = pd.concat([sf7_p3, sf7_pc, sf7_rc], ignore_index=True)
-
-    sf8_raw = pd.read_csv(ROOT / "data" / "tables" / "nc_extval_russia_spb_2025.csv")
-    sf8_raw.insert(0, "panel_block", "russia_spb_lenreg_notifications_and_raw_strata")
-    sf8_hng = pd.read_csv(nc_dir / "u06_russia_spb_2025_hangover.csv")
-    sf8_hng.insert(0, "panel_block", "russia_sep2025_seropositivity_and_wilson_ci")
-    sf8_cmp = pd.read_csv(nc_dir / "u06_hangover_cross_country_comp.csv")
-    sf8_cmp.insert(0, "panel_block", "post_collapse_unboosted_cross_cohort_comparison")
-    sf8 = pd.concat([sf8_raw, sf8_hng, sf8_cmp], ignore_index=True)
-
-    sf9a_cop = pd.read_csv(nc_dir / "u07d_copurified_osse_power.csv")
-    sf9a_cop.insert(0, "source_table", "u07d_copurified_osse_power")
-    sf9a_cmp = pd.read_csv(nc_dir / "u07d_rank1_component_osse_power.csv")
-    sf9a_cmp.insert(0, "source_table", "u07d_rank1_component_osse_power")
-    sf9a = pd.concat([sf9a_cmp, sf9a_cop], ignore_index=True)
-
-    sf9b_prof = pd.read_csv(nc_dir / "u07a_continuous_profiles.csv")
-    sf9b_prof.insert(0, "panel_block", "continuous_1d_profile_likelihood")
-    sf9b_sens = pd.read_csv(nc_dir / "u07a_global_fixed_param_sensitivity.csv")
-    sf9b_sens.insert(0, "panel_block", "global_20scenario_fixed_param_sensitivity")
-    sf9b = pd.concat([sf9b_prof, sf9b_sens], ignore_index=True)
-
-    sf9c = pd.read_csv(nc_dir / "u07c_pienter_empirical_ppv.csv")
-
-    sf9d_base = pd.read_csv(nc_dir / "u07b_dynamic_comparator_benchmark.csv")
-    sf9d_base.insert(0, "benchmark_block", "u07b_baseline_dynamic_comparators")
-    sf9d_e6 = pd.read_csv(nc_dir / "u01_structural_misspecification_benchmark.csv")
-    sf9d_e6.insert(0, "scenario", "E6_triple_structural_misspec")
-    sf9d_e6.insert(0, "benchmark_block", "u01_E6_triple_structural_misspec")
-    sf9d_e78 = pd.read_csv(nc_dir / "u07b_expanded_misspec_e7_e8.csv")
-    sf9d_e78.insert(0, "benchmark_block", "u07b_E7_fast_decay_and_E8_12prov_metapop")
-    sf9d = pd.concat([sf9d_base, sf9d_e6, sf9d_e78], ignore_index=True)
-
-    sf10a = pd.read_csv(nc_dir / "u08_zj2020_multicutoff_tail.csv")
-    sf10b = pd.read_csv(nc_dir / "u08_zj2020_multiantigen_coelevation.csv")
-    sf10c = pd.read_csv(nc_dir / "u08_zj2020_city_overdispersion.csv")
-    sf10d = pd.read_csv(nc_dir / "u08_zj2020_age_waning_discontinuity.csv")
-
-    forbidden_pii = {"name", "birthday", "id", "phone", "address"}
-    for sf_name, sf_df in (
-        ("Supp Fig 10a", sf10a),
-        ("Supp Fig 10b", sf10b),
-        ("Supp Fig 10c", sf10c),
-        ("Supp Fig 10d", sf10d),
-    ):
-        for col in sf_df.columns:
-            tokens = set(str(col).lower().split("_"))
-            if str(col).lower() in forbidden_pii or (tokens & forbidden_pii):
-                raise ValueError(f"PII column {col!r} detected in {sf_name}!")
+    sf6_p3 = pd.read_csv(nc_dir / "u05_netherlands_pienter3_platform_sensitivity.csv")
+    sf6_p3.insert(0, "panel_block", "pienter3_platform_sensitivity")
+    sf6_pc = pd.read_csv(nc_dir / "fig_ext_nl_pico_contacts_by_round.csv")
+    sf6_pc.insert(0, "panel_block", "pico_contact_diaries")
+    sf6_rc = pd.read_csv(nc_dir / "fig_ext_gaasbeek_pt_iga_roc.csv")
+    sf6_rc.insert(0, "panel_block", "pt_iga_vs_igg_roc")
+    sf6 = pd.concat([sf6_p3, sf6_pc, sf6_rc], ignore_index=True)
 
     return [
-        (
-            "Supp Fig 2",
-            "Supplementary Figure 2: Global 241-report geographic coverage, assay standardization evolution, JBI quality appraisal (22 WHO cohorts) & residual funnel diagnostics",
-            "results/nc_upgrades/fig_ext_supp2_global_map.csv; fig_ext_supp2_global_assay_era.csv; fig_ext_supp2_jbi_quality_22cohorts.csv; fig_ext_supp2_small_sample_residuals.csv",
-            sf2,
-        ),
-        (
-            "Supp Fig 4",
-            "Supplementary Figure 4: WHO Serion, clinical ECDC, component-purified & Chinese co-purified 6-year DTaP booster exceedance kernels, GMC calibration & formulation confounding",
-            "results/nc_upgrades/fig_ext_antibody_kernels_daily.csv; fig_ext_booster_gmc_calibration.csv; u06_copurified_vs_component_booster.csv",
-            sf4,
-        ),
-        (
-            "Supp Fig 5",
-            "Supplementary Figure 5: Assay-family 7D platform-offset sensitivity (complementing 240-cell grid in Fig 3b & 150 strata in Fig 3d)",
-            "results/nc_upgrades/u02_assay_family_sensitivity.csv",
-            sf5,
-        ),
-        (
-            "Supp Fig 6",
-            "Supplementary Figure 6: All 8-age-group dynamic PPV decomposition & 128-cell statutory notification fit/residuals across five factorial regimes",
-            "results/nc_tables/SuppTable_S4_Dynamic_PPV_4Way_Decomposition_2019_2025.csv; results/nc_upgrades/fig_ext_mrbp_128cell_age_matrix.csv",
-            sf6,
-        ),
-        (
-            "Supp Fig 7",
-            "Supplementary Figure 7: Dutch PIENTER-3 platform sensitivity, PiCo daily contact diaries (N = 62,490) & PT-IgA ROC curves",
-            "results/nc_upgrades/u05_netherlands_pienter3_platform_sensitivity.csv; fig_ext_nl_pico_contacts_by_round.csv; fig_ext_gaasbeek_pt_iga_roc.csv",
-            sf7,
-        ),
-        (
-            "Supp Fig 8",
-            "Supplementary Figure 8: St. Petersburg & Leningrad Region September 2025 post-collapse unboosted antibody persistence (N = 3,525) & cross-cohort comparison",
-            "data/tables/nc_extval_russia_spb_2025.csv; results/nc_upgrades/u06_russia_spb_2025_hangover.csv; results/nc_upgrades/u06_hangover_cross_country_comp.csv",
-            sf8,
-        ),
-        (
-            "Supp Fig 9a",
-            "Supplementary Figure 9a: Prospective 300-trial Rank 1 Global MLE OSSE power, direction error & false surge alarms for co-purified vs component-purified DTaP",
-            "results/nc_upgrades/u07d_copurified_osse_power.csv; u07d_rank1_component_osse_power.csv",
-            sf9a,
-        ),
-        (
-            "Supp Fig 9b",
-            "Supplementary Figure 9b: Continuous 1D D_R profile likelihood & 20-scenario global fixed-parameter sensitivity invariance of hysteresis distortion D(t)",
-            "results/nc_upgrades/u07a_continuous_profiles.csv; u07a_global_fixed_param_sensitivity.csv",
-            sf9b,
-        ),
-        (
-            "Supp Fig 9c",
-            "Supplementary Figure 9c: Direct empirical 6-month longitudinal PPV_recent in Dutch PIENTER-Corona (>=6y) with Wilson 95% CIs vs frozen-immunology Netherlands transfer",
-            "results/nc_upgrades/u07c_pienter_empirical_ppv.csv",
-            sf9c,
-        ),
-        (
-            "Supp Fig 9d",
-            "Supplementary Figure 9d: Expanded blinded simulation–recovery & structural misspecification benchmark (Baseline, E6 triple, E7 1.8x fast decay, E8 12-province metapopulation)",
-            "results/nc_upgrades/u07b_dynamic_comparator_benchmark.csv; u01_structural_misspecification_benchmark.csv; u07b_expanded_misspec_e7_e8.csv",
-            sf9d,
-        ),
-        (
-            "Supp Fig 10a",
-            "Supplementary Figure 10a: Zhejiang 2020 individual-level multi-cutoff anti-PT IgG tail & non-equilibrium ratio vs equilibrium kernels (>=5 y, N = 2,912)",
-            "results/nc_upgrades/u08_zj2020_multicutoff_tail.csv",
-            sf10a,
-        ),
-        (
-            "Supp Fig 10b",
-            "Supplementary Figure 10b: Zhejiang 2020 multi-antigen co-elevation of anti-FHA and anti-PRN IgG across anti-PT IgG tiers (>=5 y, N = 2,912)",
-            "results/nc_upgrades/u08_zj2020_multiantigen_coelevation.csv",
-            sf10b,
-        ),
-        (
-            "Supp Fig 10c",
-            "Supplementary Figure 10c: Zhejiang 2020 11-city spatial heterogeneity and Beta-Binomial overdispersion (>=5 y, N = 2,912)",
-            "results/nc_upgrades/u08_zj2020_city_overdispersion.csv",
-            sf10c,
-        ),
-        (
-            "Supp Fig 10d",
-            "Supplementary Figure 10d: Zhejiang 2020 post-4th-dose <5 y antibody waning and age-5.00 assay-resolution discontinuity (N = 4,459)",
-            "results/nc_upgrades/u08_zj2020_age_waning_discontinuity.csv",
-            sf10d,
-        ),
+        ("Supp Fig 2", "Supplementary Figure 2: Global 241-report geographic coverage, assay standardization evolution, JBI quality appraisal & residual funnel", "results/nc_upgrades/fig_ext_supp2_global_map.csv; fig_ext_supp2_global_assay_era.csv; fig_ext_supp2_jbi_quality_22cohorts.csv; fig_ext_supp2_small_sample_residuals.csv", sf2),
+        ("Supp Fig 4", "Supplementary Figure 4: Assay-family 7D platform-offset sensitivity (complementing ED Fig 2)", "results/nc_upgrades/u02_assay_family_sensitivity.csv", sf4),
+        ("Supp Fig 5", "Supplementary Figure 5: Continuous 1D D_R profile likelihood & 20-scenario global fixed-parameter sensitivity of D(t)", "results/nc_upgrades/u07a_continuous_profiles.csv; u07a_global_fixed_param_sensitivity.csv", sf5),
+        ("Supp Fig 6", "Supplementary Figure 6: Dutch PIENTER-3 platform sensitivity, PiCo daily contact diaries (N = 62,490) & PT-IgA ROC curves", "results/nc_upgrades/u05_netherlands_pienter3_platform_sensitivity.csv; fig_ext_nl_pico_contacts_by_round.csv; fig_ext_gaasbeek_pt_iga_roc.csv", sf6),
     ]
 
 
@@ -712,6 +632,7 @@ def main() -> None:
         + _load_fig4_panels()
         + _load_fig5_panels()
         + _load_fig6_panels()
+        + _load_ed_fig_panels()
         + _load_supp_fig_panels()
     )
 
@@ -722,12 +643,12 @@ def main() -> None:
     readme_ws.cell(
         row=1,
         column=1,
-        value="Source Data — Epidemic waves distort and childhood boosters invert pertussis incidence serosurveillance",
+        value="Source Data — Serological surveillance can mistake successful pertussis vaccination reforms for failure",
     ).font = TITLE_FONT
     readme_ws.cell(
         row=2,
         column=1,
-        value="Nature Communications Source Data workbook compiling verbatim numeric plotting tables for Main Figures 1–6 and Supplementary Figures 2 and 4–10.",
+        value="Nature Health Source Data workbook compiling verbatim numeric plotting tables for Main Figures 1–6, Extended Data Figures 1–7, and Supplementary Figures 2 and 4–6.",
     ).font = SUBTITLE_FONT
 
     idx_df = pd.DataFrame(index_rows)
@@ -744,7 +665,7 @@ def main() -> None:
             cell.border = THIN_BORDER
 
     readme_ws.freeze_panes = "A5"
-    for c_idx, width in enumerate([18, 74, 10, 10, 72], start=1):
+    for c_idx, width in enumerate([18, 78, 10, 10, 72], start=1):
         readme_ws.column_dimensions[get_column_letter(c_idx)].width = width
 
     wb.save(out_xlsx)

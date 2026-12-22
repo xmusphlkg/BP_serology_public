@@ -1,7 +1,7 @@
 figure	width_mm	height_mm	n_text_grobs	n_out_of_bounds	oob_detail
-Fig1_Global_China_Sero_Architecture	236	146	122	0	PASS (0 clipped, 0 overlaps)
-Fig2_NonEquilibrium_Theory_SimRecovery	236	148	159	0	PASS (0 clipped, 0 overlaps)
-Fig3_China_5D_Identifiability_Hysteresis	236	148	147	0	PASS (0 clipped, 0 overlaps)
-Fig4_MRBP_Age_Surge_Collapse_2021_2025	236	150	133	0	PASS (0 clipped, 0 overlaps)
-Fig6_Schedule_Switch_ZeroOracle_OSSE	236	150	145	0	PASS (0 clipped, 0 overlaps)
-Fig5_Independent_External_Validation	236	154	136	0	PASS (0 clipped, 0 overlaps)
+Fig1_Booster_Paradox_Headline	236	134	119	0	PASS (0 clipped, 0 overlaps)
+Fig2_Global_Inequity_Assay_Gaps	236	150	105	0	PASS (0 clipped, 0 overlaps)
+Fig3_Waves_Decouple_Seropositivity	236	150	122	0	PASS (0 clipped, 0 overlaps)
+Fig4_China_Surge_Infant_Burden	236	138	89	0	PASS (0 clipped, 0 overlaps)
+Fig5_CrossNational_Transfer_Validation	236	148	103	0	PASS (0 clipped, 0 overlaps)
+Fig6_Infant_Sentinel_Paired_Sera_Solutions	236	156	118	0	PASS (0 clipped, 0 overlaps)

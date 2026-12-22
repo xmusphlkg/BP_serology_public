@@ -1,0 +1,8 @@
+figure	width_mm	height_mm	n_text_grobs	n_out_of_bounds	oob_detail
+EDFig1_NonEquilibrium_Cohort_Lexis_Phase	236	146	68	0	PASS (0 clipped, 0 overlaps)
+EDFig2_China_5D_Likelihood_Platform_Calibration	228	114	45	0	PASS (0 clipped, 0 overlaps)
+EDFig3_Shandong_Strict_LOPO_Validation	228	106	86	0	PASS (0 clipped, 0 overlaps)
+EDFig4_Zhejiang_Individual_MultiAntigen_Audit	236	132	93	0	PASS (0 clipped, 0 overlaps)
+EDFig5_ThreeStream_ModelSelection_Hospital_PCR	228	110	46	0	PASS (0 clipped, 0 overlaps)
+EDFig6_Additional_International_Validation	236	114	58	0	PASS (0 clipped, 0 overlaps)
+EDFig7_Booster_Trajectories_Operating_Boundaries	228	112	73	0	PASS (0 clipped, 0 overlaps)

@@ -358,12 +358,12 @@ class TestAumannShapleyAndQuantitativeUpgrades(unittest.TestCase):
     def test_nc_english_figures_and_physical_mm_qa(self) -> None:
         fig_dir = REPO_ROOT / "figures/nc_plan_a"
         expected_stems = [
-            "Fig1_Global_China_Sero_Architecture",
-            "Fig2_NonEquilibrium_Theory_SimRecovery",
-            "Fig3_China_5D_Identifiability_Hysteresis",
-            "Fig4_MRBP_Age_Surge_Collapse_2021_2025",
-            "Fig5_Independent_External_Validation",
-            "Fig6_Schedule_Switch_ZeroOracle_OSSE",
+            "Fig1_Booster_Paradox_Headline",
+            "Fig2_Global_Inequity_Assay_Gaps",
+            "Fig3_Waves_Decouple_Seropositivity",
+            "Fig4_China_Surge_Infant_Burden",
+            "Fig5_CrossNational_Transfer_Validation",
+            "Fig6_Infant_Sentinel_Paired_Sera_Solutions",
         ]
         for stem in expected_stems:
             for ext in (".pdf", ".png"):
@@ -384,16 +384,41 @@ class TestAumannShapleyAndQuantitativeUpgrades(unittest.TestCase):
             f"Figure text clipping or collision detected:\n{qa_df[['figure', 'n_out_of_bounds', 'oob_detail']]}",
         )
 
-        # Verify data-driven Supplementary Figures S2 & S4-S10 and their physical-mm QA audit
+        # Verify Extended Data Figures 1-7 and their physical-mm QA audit
+        ed_stems = [
+            "EDFig1_NonEquilibrium_Cohort_Lexis_Phase",
+            "EDFig2_China_5D_Likelihood_Platform_Calibration",
+            "EDFig3_Shandong_Strict_LOPO_Validation",
+            "EDFig4_Zhejiang_Individual_MultiAntigen_Audit",
+            "EDFig5_ThreeStream_ModelSelection_Hospital_PCR",
+            "EDFig6_Additional_International_Validation",
+            "EDFig7_Booster_Trajectories_Operating_Boundaries",
+        ]
+        for stem in ed_stems:
+            for ext in (".pdf", ".png"):
+                fp = fig_dir / f"{stem}{ext}"
+                self.assertTrue(fp.is_file(), f"Missing Extended Data figure: {fp}")
+                self.assertGreater(fp.stat().st_size, 20_000, f"Suspiciously small ED figure: {fp}")
+
+        ed_qa_p = REPO_ROOT / "results/nc_tables/nc_ed_figures_qa.tsv"
+        self.assertTrue(ed_qa_p.is_file(), "Missing Extended Data physical-mm figure QA audit table!")
+        ed_qa_df = pd.read_csv(ed_qa_p, sep="\t")
+        self.assertEqual(len(ed_qa_df), 7)
+        self.assertTrue(
+            (ed_qa_df["width_mm"] > ed_qa_df["height_mm"] * 1.5).all(),
+            f"All Extended Data figures must be wide-format landscape (>1.5:1):\n{ed_qa_df[['figure', 'width_mm', 'height_mm']]}",
+        )
+        self.assertTrue(
+            (ed_qa_df["n_out_of_bounds"] == 0).all(),
+            f"ED figure text clipping or collision detected:\n{ed_qa_df[['figure', 'n_out_of_bounds', 'oob_detail']]}",
+        )
+
+        # Verify data-driven Supplementary Figures S2 & S4-S6 and their physical-mm QA audit
         supp_stems = [
             "SuppFig_S2_Global_Evidence_Quality_Sensitivity",
-            "SuppFig_S4_Antibody_Kernels_Booster_Calibration",
-            "SuppFig_S5_5D_Likelihood_Slices_Cohort_Audit",
-            "SuppFig_S6_AllAge_Dynamic_PPV_AgeMatrix_Residuals",
-            "SuppFig_S7_Netherlands_Platform_PiCo_IgA_ROC",
-            "SuppFig_S8_Russia_Sep2025_PostCollapse_Hangover",
-            "SuppFig_S9_Robustness_EmpiricalPPV_CoPurifiedOSSE",
-            "SuppFig_S10_Zhejiang_Individual_Serology_Audit",
+            "SuppFig_S4_5D_Likelihood_Slices_Cohort_Audit",
+            "SuppFig_S5_Continuous_Profile_Sensitivity",
+            "SuppFig_S6_Netherlands_Platform_PiCo_IgA_ROC",
         ]
         for stem in supp_stems:
             for ext in (".pdf", ".png"):
@@ -404,7 +429,7 @@ class TestAumannShapleyAndQuantitativeUpgrades(unittest.TestCase):
         supp_qa_p = REPO_ROOT / "results/nc_tables/nc_supp_figures_qa.tsv"
         self.assertTrue(supp_qa_p.is_file(), "Missing supplementary physical-mm figure QA audit table!")
         supp_qa_df = pd.read_csv(supp_qa_p, sep="\t")
-        self.assertEqual(len(supp_qa_df), 8)
+        self.assertEqual(len(supp_qa_df), 4)
         self.assertTrue(
             (supp_qa_df["width_mm"] > supp_qa_df["height_mm"] * 1.5).all(),
             f"All supplementary data figures must be wide-format landscape (>1.5:1):\n{supp_qa_df[['figure', 'width_mm', 'height_mm']]}",

@@ -18,8 +18,8 @@ help:
 	@echo "  make nc-pilot      Run fast pilot verification of simulation-recovery, grid scan & OSSE"
 	@echo "  make nc-full       Run full 240-cell 5D profile scan, MRBPxPCR factorial, 300-trial OSSE & external validation"
 	@echo "  make nc-tables     Compile standardized English Main Tables 1-6, Supp Tables S1-S15 & Results Compendium"
-	@echo "  make nc-figures    Render Main Figures 1-6 & Supplementary Figures S1-S10 (.pdf & 450-dpi .png) + physical-mm QA"
-	@echo "  make source-data   Build Source_Data.xlsx (results/Source_Data.xlsx) for Main Figures 1-6 & Supp Figs S2, S4-S10"
+	@echo "  make nc-figures    Render Main Figs 1-6, Extended Data Figs 1-7 & Supp Figs 1-6 (.pdf & 450-dpi .png) + physical-mm QA"
+	@echo "  make source-data   Build Source_Data.xlsx (results/Source_Data.xlsx) for Main Figs 1-6, ED Figs 1-7 & Supp Figs 2, 4-6"
 	@echo "  make all           Run surveillance + core + crossverify + nc-full + nc-figures + source-data + test"
 
 test:
