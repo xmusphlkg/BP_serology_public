@@ -1014,13 +1014,18 @@ def run_module_4c_china65_heterogeneity() -> Dict[str, object]:
     n_raw_rows_orig = int(len(wb))
     n_raw_studies_orig = int(wb["study_id"].nunique())
 
-    # Deduplication audit (2026-12-01):
+    # Deduplication & full-text verification audit (2026-12-23):
     # 1) Verified 0 rows of Beijing 2019 n=735 (PMC8779665 / PMC9227865) in this 65-study table.
-    # 2) Identified & removed 3 confirmed CN/EN twin-publication duplicates on identical sampling batches:
-    #    - PM-22 (Yao 2018 EN, Chongqing 2015 n=944; also had 2-row shifted 100 IU/mL rates) -> keep CNKI-58
+    # 2) Removed 4 confirmed CN/EN twin or overlapping-sample duplicates:
+    #    - PM-22 (Yao 2018 EN, Chongqing 2015 n=944) -> keep CNKI-58
     #    - CNKI-107 (Tianjin 2010 n=608, 30 IU/mL) -> identical 2010 block of PM-26 (2010-2012) -> keep PM-26
-    #    - CNKI-86 (Beijing 2012 n=2147, 28 IU/mL, missing age n) -> twin of PM-27 (Li 2015 EN) -> keep PM-27
-    twin_drop_ids = ["PM-22", "CNKI-107", "CNKI-86"]
+    #    - CNKI-86 (Beijing 2012 n=2147, missing age n) -> twin of PM-27 (Li 2015 EN) -> keep PM-27
+    #    - CNKI-71 (Binhai/Tianjin, k_100 & Table 2 counts overlap CNKI-113 Tianjin 2009) -> keep CNKI-113
+    # 3) Clustered PM-26 (Tianjin 2010-2012 FHA+PT All >=30 IU/mL) & WF-36 (same n=1,825 Tianjin
+    #    2010-2012 cohort tested by anti-PT IgG >=40 & >=100 IU/mL) into shared cohort cluster
+    #    TIANJIN-2010-2012 so CRVE reflects independent cohorts without discarding dual-assay evidence.
+    twin_drop_ids = ["PM-22", "CNKI-107", "CNKI-86", "CNKI-71"]
+    shared_cohort_map = {"PM-26": "TIANJIN-2010-2012", "WF-36": "TIANJIN-2010-2012"}
     has_bj735 = bool(
         wb.astype(str).apply(lambda c: c.str.contains("8779665|9227865|35211398|35784591", na=False)).any().any()
     )
@@ -1085,7 +1090,13 @@ def run_module_4c_china65_heterogeneity() -> Dict[str, object]:
     wb_dedup = pd.concat([wb_dedup, pd.DataFrame(extra_rows)], ignore_index=True)
 
     wb_dedup["cutoff_num"] = wb_dedup["criterion_raw"].astype(str).str.extract(r"([0-9]+(?:\.[0-9]+)?)")[0].astype(float)
-    wb_dedup["is_iu"] = wb_dedup["criterion_raw"].astype(str).str.contains("IU/m", case=False, na=False)
+    # Include quantitative concentration assays calibrated in IU/mL or U/mL; explicitly exclude
+    # incompatible FDA-U/mL (CNKI-61, PM-23) and dilution-titer scales (1:20, CNKI-29).
+    crit_str = wb_dedup["criterion_raw"].astype(str)
+    wb_dedup["is_iu"] = (
+        crit_str.str.contains(r"(?<![A-Za-z-])(?:IU|U)/m", case=False, na=False, regex=True)
+        & ~crit_str.str.contains("FDA", case=False, na=False)
+    )
     wb_dedup["rate_num"] = pd.to_numeric(wb_dedup["positive_rate_raw"], errors="coerce")
     wb_dedup["n_num"] = pd.to_numeric(wb_dedup["sample_size_raw"], errors="coerce")
     wb_dedup["age_s"] = pd.to_numeric(wb_dedup["age_start_raw"], errors="coerce")
@@ -1098,22 +1109,24 @@ def run_module_4c_china65_heterogeneity() -> Dict[str, object]:
     ye = wb_dedup["end_date"].astype(str).str.extract(r"(19\d{2}|20\d{2})")[0].astype(float)
     wb_dedup["yr_mid"] = np.where(ys.notna() & ye.notna(), 0.5 * (ys + ye), np.where(ys.notna(), ys, ye))
 
-    # Clean deduplicated IU/mL records (60 unique studies after dropping 3 CN/EN twins)
+    # Clean deduplicated quantitative (IU/mL or U/mL) records
     clean_all = wb_dedup[
         wb_dedup["is_iu"] & wb_dedup["cutoff_num"].notna() & wb_dedup["rate_num"].notna()
         & (wb_dedup["rate_num"] > 0.0) & (wb_dedup["rate_num"] < 1.0)
         & wb_dedup["n_num"].notna() & (wb_dedup["n_num"] >= 30.0)
     ].copy()
 
-    # Primary multivariable dataset: deduplicated age-stratified IU/mL strata (group_raw == 'Age')
+    # Primary multivariable dataset: deduplicated age-stratified quantitative strata (group_raw == 'Age')
     df = clean_all[clean_all["group_raw"] == "Age"].copy().reset_index(drop=True)
+    df["study_cluster"] = df["study_id"].replace(shared_cohort_map)
     n_age_studies = int(df["study_id"].nunique())
+    n_age_clusters = int(df["study_cluster"].nunique())
     n_age_rows = int(len(df))
     print(
         f"  Deduplication audit: raw {n_raw_studies_orig} studies ({n_raw_rows_orig} rows) -> "
-        f"dropped 3 CN/EN twins {twin_drop_ids} (Beijing 2019 n=735 present: {has_bj735}) -> "
-        f"{clean_all['study_id'].nunique()} valid IU/mL studies ({len(clean_all)} rows); "
-        f"age-stratified main set: {n_age_studies} studies ({n_age_rows} strata)."
+        f"dropped 4 twins/overlaps {twin_drop_ids} (Beijing 2019 n=735 present: {has_bj735}) -> "
+        f"{clean_all['study_id'].nunique()} valid IU/mL-or-U/mL studies ({len(clean_all)} rows); "
+        f"age-stratified main set: {n_age_studies} surveys / {n_age_clusters} independent cohorts ({n_age_rows} strata)."
     )
 
     df["ln_c"] = np.log(df["cutoff_num"])
@@ -1125,10 +1138,11 @@ def run_module_4c_china65_heterogeneity() -> Dict[str, object]:
         df["yr_mid"], bins=[2000, 2014.99, 2019.99, 2022.99, 2026],
         labels=["2005—2014年", "2015—2019年", "2020—2022年", "2023—2025年"],
     ).astype(str)
-    # Antigen target / assay reporting class (exact from target_raw)
+    # Antigen target / assay reporting class (exact from target_raw; map SUP-1 mixed-antigen cleanly)
+    is_mixed_tgt = (df["target_raw"] == "All") | df["target_raw"].astype(str).str.contains("mixed-antigen", case=False, na=False)
     df["target_grp"] = np.where(
         df["target_raw"] == "PT-IgG", "PT-IgG明确标定",
-        np.where(df["target_raw"] == "All", "全菌/混合抗原", "未标明靶标或复合口径"),
+        np.where(is_mixed_tgt, "全菌/混合抗原", "未标明靶标或复合口径"),
     )
 
     # Probit (primary: y = Phi^-1(p), so higher y = higher seropositivity; beta_{ln c} = -1/sigma)
@@ -1141,7 +1155,7 @@ def run_module_4c_china65_heterogeneity() -> Dict[str, object]:
     y_logit = np.log(p_vec / (1.0 - p_vec))
     v_logit = 1.0 / np.maximum(n_vec * p_vec * (1.0 - p_vec), 1e-8)
 
-    clusters = df["study_id"].to_numpy()
+    clusters = df["study_cluster"].to_numpy()
 
     # Construct design matrix blocks (Ref: age >=20y, period 2005-2014, target PT-IgG)
     def build_blocks(sub_df: pd.DataFrame) -> Dict[str, Tuple[List[str], np.ndarray]]:
@@ -1270,7 +1284,7 @@ def run_module_4c_china65_heterogeneity() -> Dict[str, object]:
     full_lrt_p = float(1.0 - stats.chi2.cdf(full_lrt, df=full_df))
     decomp_rows.append({
         "factor_key": "FULL_MODEL",
-        "因素模块": f"四因素联合全模型（{n_age_studies}项去重研究{n_age_rows}年龄层）",
+        "因素模块": f"四因素联合全模型（{n_age_clusters}项独立队列/{n_age_studies}项去重研究{n_age_rows}年龄层）",
         "自由度": full_df,
         "单因素总异质性R2(%)": round(full_r2_tot, 2),
         "单因素研究间R2(%)": round(full_r2_btw, 2),
@@ -1341,7 +1355,7 @@ def run_module_4c_china65_heterogeneity() -> Dict[str, object]:
 
     # Save tidy plot data for Figure 4-10 (empirical strata + predicted curves by age band at reference period/target)
     df["pos_pct"] = df["rate_num"] * 100.0
-    df[["study_id", "cutoff_num", "age_mid", "age_band", "period", "target_grp", "n_num", "pos_pct", "yr_mid"]].to_csv(
+    df[["study_id", "study_cluster", "cutoff_num", "age_mid", "age_band", "period", "target_grp", "n_num", "pos_pct", "yr_mid"]].to_csv(
         OUT_DIR / "ch4_ext2_china65_plotdata.csv", index=False
     )
 
@@ -1367,11 +1381,14 @@ def run_module_4c_china65_heterogeneity() -> Dict[str, object]:
         "n_raw_studies_original": n_raw_studies_orig,
         "beijing_2019_n735_present": has_bj735,
         "twin_studies_removed": twin_drop_ids,
+        "shared_cohort_clusters": {"TIANJIN-2010-2012": ["PM-26", "WF-36"]},
         "n_dedup_raw_studies": int(wb_dedup["study_id"].nunique()),
         "n_valid_iu_all_rows": int(len(clean_all)),
         "n_valid_iu_all_studies": int(clean_all["study_id"].nunique()),
         "n_age_iu_rows": n_age_rows,
         "n_age_iu_studies": n_age_studies,
+        "n_age_iu_clusters": n_age_clusters,
+        "full_model_df_crve": int(full_p["df_crve"]),
         "null_model_probit": {
             "tau2_study": round(null_p["tau2_study"], 4),
             "sigma2_within": round(null_p["sigma2_within"], 4),

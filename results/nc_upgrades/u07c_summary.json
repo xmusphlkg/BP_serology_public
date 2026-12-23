@@ -11,7 +11,7 @@
     },
     "u07c_strict_shandong_lopo_annual.csv": {
       "rows": 8,
-      "cols": 29,
+      "cols": 32,
       "n_nan": 0,
       "n_inf": 0
     },
@@ -2986,274 +2986,274 @@
   "analysis_5_metareg_fixed_cutoff_year": {
     "spec0_full644_4era_baseline": {
       "spec_id": "spec0_full644_4era_baseline",
-      "subset_desc": "All 644 strata (60 studies), 4 coarse eras (Table S4 baseline)",
+      "subset_desc": "All 616 strata (57 cohorts / 58 surveys), 4 coarse eras (Table S4 baseline)",
       "time_mode": "4era",
-      "n_strata": 644,
-      "n_studies": 60,
-      "full_r2_marginal_pct": 47.16,
-      "full_r2_conditional_pct": 97.47,
-      "residual_unexplained_total_pct": 52.84,
-      "residual_study_pct_total_var": 33.18,
-      "residual_within_pct_total_var": 17.13,
-      "sampling_pct_total_var": 2.53,
+      "n_strata": 616,
+      "n_studies": 57,
+      "full_r2_marginal_pct": 60.98,
+      "full_r2_conditional_pct": 97.82,
+      "residual_unexplained_total_pct": 39.02,
+      "residual_study_pct_total_var": 23.17,
+      "residual_within_pct_total_var": 13.66,
+      "sampling_pct_total_var": 2.18,
       "blocks": {
         "cutoff": {
-          "pct_of_total_var": 20.09,
-          "pct_of_r2_m": 42.6,
-          "hetero_r2_total_pct": 26.23,
-          "drop1_lrt_chi2": 243.852,
-          "drop1_lrt_p": 5.685345932433106e-55
+          "pct_of_total_var": 22.998,
+          "pct_of_r2_m": 37.71,
+          "hetero_r2_total_pct": 32.97,
+          "drop1_lrt_chi2": 309.953,
+          "drop1_lrt_p": 2.2354271879902317e-69
         },
         "age": {
-          "pct_of_total_var": 1.927,
-          "pct_of_r2_m": 4.09,
-          "hetero_r2_total_pct": 0.59,
-          "drop1_lrt_chi2": 43.478,
-          "drop1_lrt_p": 2.9555552241933974e-08
+          "pct_of_total_var": 1.716,
+          "pct_of_r2_m": 2.81,
+          "hetero_r2_total_pct": 0.57,
+          "drop1_lrt_chi2": 50.231,
+          "drop1_lrt_p": 1.242728480666927e-09
         },
         "time": {
-          "pct_of_total_var": 9.996,
-          "pct_of_r2_m": 21.2,
-          "hetero_r2_total_pct": 7.82,
-          "drop1_lrt_chi2": 12.413,
-          "drop1_lrt_p": 0.006093080684756887
+          "pct_of_total_var": 7.175,
+          "pct_of_r2_m": 11.77,
+          "hetero_r2_total_pct": 4.53,
+          "drop1_lrt_chi2": 5.188,
+          "drop1_lrt_p": 0.15853602675071318
         },
         "target": {
-          "pct_of_total_var": 15.146,
-          "pct_of_r2_m": 32.12,
-          "hetero_r2_total_pct": 16.18,
-          "drop1_lrt_chi2": 23.428,
-          "drop1_lrt_p": 8.178303437038342e-06
+          "pct_of_total_var": 29.091,
+          "pct_of_r2_m": 47.71,
+          "hetero_r2_total_pct": 23.4,
+          "drop1_lrt_chi2": 124.638,
+          "drop1_lrt_p": 8.613584402085938e-28
         }
       }
     },
     "spec1_fixed_cutoff_100iu_4era": {
       "spec_id": "spec1_fixed_cutoff_100iu_4era",
-      "subset_desc": "Fixed cutoff == 100 IU/mL only (no cutoff predictor), 4 eras",
+      "subset_desc": "Fixed cutoff == 100 IU/mL or U/mL only (no cutoff predictor), 4 eras",
       "time_mode": "4era",
       "n_strata": 166,
-      "n_studies": 26,
-      "full_r2_marginal_pct": 33.85,
-      "full_r2_conditional_pct": 94.07,
-      "residual_unexplained_total_pct": 66.15,
-      "residual_study_pct_total_var": 43.0,
-      "residual_within_pct_total_var": 17.22,
-      "sampling_pct_total_var": 5.93,
+      "n_studies": 27,
+      "full_r2_marginal_pct": 46.2,
+      "full_r2_conditional_pct": 90.19,
+      "residual_unexplained_total_pct": 53.8,
+      "residual_study_pct_total_var": 16.96,
+      "residual_within_pct_total_var": 27.04,
+      "sampling_pct_total_var": 9.81,
       "blocks": {
         "target": {
-          "pct_of_total_var": 26.557,
-          "pct_of_r2_m": 78.46,
-          "hetero_r2_total_pct": 29.83,
-          "drop1_lrt_chi2": 16.494,
-          "drop1_lrt_p": 0.0002620065069719051
+          "pct_of_total_var": 41.841,
+          "pct_of_r2_m": 90.57,
+          "hetero_r2_total_pct": 50.93,
+          "drop1_lrt_chi2": 29.812,
+          "drop1_lrt_p": 3.3600535114727497e-07
         },
         "time": {
-          "pct_of_total_var": 4.497,
-          "pct_of_r2_m": 13.28,
-          "hetero_r2_total_pct": -1.96,
-          "drop1_lrt_chi2": 2.749,
-          "drop1_lrt_p": 0.43202229683084814
+          "pct_of_total_var": 0.095,
+          "pct_of_r2_m": 0.21,
+          "hetero_r2_total_pct": -5.26,
+          "drop1_lrt_chi2": 1.274,
+          "drop1_lrt_p": 0.735252542356216
         },
         "age": {
-          "pct_of_total_var": 2.793,
-          "pct_of_r2_m": 8.25,
-          "hetero_r2_total_pct": 4.18,
-          "drop1_lrt_chi2": 10.878,
-          "drop1_lrt_p": 0.05384838958040217
+          "pct_of_total_var": 4.26,
+          "pct_of_r2_m": 9.22,
+          "hetero_r2_total_pct": 5.23,
+          "drop1_lrt_chi2": 14.277,
+          "drop1_lrt_p": 0.013939786544737773
         }
       }
     },
     "spec1b_fixed_cutoff_100iu_cont_year": {
       "spec_id": "spec1b_fixed_cutoff_100iu_cont_year",
-      "subset_desc": "Fixed cutoff == 100 IU/mL only (no cutoff predictor), continuous year + wave",
+      "subset_desc": "Fixed cutoff == 100 IU/mL or U/mL only (no cutoff predictor), continuous year + wave",
       "time_mode": "cont_year_wave",
       "n_strata": 166,
-      "n_studies": 26,
-      "full_r2_marginal_pct": 32.88,
-      "full_r2_conditional_pct": 94.12,
-      "residual_unexplained_total_pct": 67.12,
-      "residual_study_pct_total_var": 44.17,
-      "residual_within_pct_total_var": 17.07,
-      "sampling_pct_total_var": 5.88,
+      "n_studies": 27,
+      "full_r2_marginal_pct": 45.98,
+      "full_r2_conditional_pct": 90.32,
+      "residual_unexplained_total_pct": 54.02,
+      "residual_study_pct_total_var": 17.74,
+      "residual_within_pct_total_var": 26.6,
+      "sampling_pct_total_var": 9.68,
       "blocks": {
         "target": {
-          "pct_of_total_var": 25.071,
-          "pct_of_r2_m": 76.25,
-          "hetero_r2_total_pct": 28.02,
-          "drop1_lrt_chi2": 15.174,
-          "drop1_lrt_p": 0.0005069635251905686
+          "pct_of_total_var": 40.416,
+          "pct_of_r2_m": 87.89,
+          "hetero_r2_total_pct": 48.82,
+          "drop1_lrt_chi2": 28.061,
+          "drop1_lrt_p": 8.064235105722668e-07
         },
         "time": {
-          "pct_of_total_var": 5.064,
-          "pct_of_r2_m": 15.4,
-          "hetero_r2_total_pct": -1.75,
-          "drop1_lrt_chi2": 2.043,
-          "drop1_lrt_p": 0.5635344274473637
+          "pct_of_total_var": 1.429,
+          "pct_of_r2_m": 3.11,
+          "hetero_r2_total_pct": -3.89,
+          "drop1_lrt_chi2": 0.543,
+          "drop1_lrt_p": 0.9094318610614577
         },
         "age": {
-          "pct_of_total_var": 2.746,
-          "pct_of_r2_m": 8.35,
-          "hetero_r2_total_pct": 4.08,
-          "drop1_lrt_chi2": 10.771,
-          "drop1_lrt_p": 0.05611080029475824
+          "pct_of_total_var": 4.138,
+          "pct_of_r2_m": 9.0,
+          "hetero_r2_total_pct": 4.94,
+          "drop1_lrt_chi2": 13.831,
+          "drop1_lrt_p": 0.016718420860147812
         }
       }
     },
     "spec2_fixed_cutoff_40iu_4era": {
       "spec_id": "spec2_fixed_cutoff_40iu_4era",
-      "subset_desc": "Fixed cutoff == 40 IU/mL only (no cutoff predictor), 4 eras",
+      "subset_desc": "Fixed cutoff == 40 IU/mL or U/mL only (no cutoff predictor), 4 eras",
       "time_mode": "4era",
-      "n_strata": 155,
+      "n_strata": 151,
       "n_studies": 22,
-      "full_r2_marginal_pct": 28.03,
-      "full_r2_conditional_pct": 89.63,
-      "residual_unexplained_total_pct": 71.97,
-      "residual_study_pct_total_var": 34.55,
-      "residual_within_pct_total_var": 27.05,
-      "sampling_pct_total_var": 10.37,
+      "full_r2_marginal_pct": 29.33,
+      "full_r2_conditional_pct": 89.71,
+      "residual_unexplained_total_pct": 70.67,
+      "residual_study_pct_total_var": 32.66,
+      "residual_within_pct_total_var": 27.71,
+      "sampling_pct_total_var": 10.29,
       "blocks": {
         "target": {
-          "pct_of_total_var": 15.501,
-          "pct_of_r2_m": 55.31,
-          "hetero_r2_total_pct": 27.05,
-          "drop1_lrt_chi2": 12.223,
-          "drop1_lrt_p": 0.0022171108255684036
+          "pct_of_total_var": 15.941,
+          "pct_of_r2_m": 54.35,
+          "hetero_r2_total_pct": 27.24,
+          "drop1_lrt_chi2": 12.672,
+          "drop1_lrt_p": 0.0017712410362477802
         },
         "time": {
-          "pct_of_total_var": 3.926,
-          "pct_of_r2_m": 14.01,
-          "hetero_r2_total_pct": -3.27,
-          "drop1_lrt_chi2": 1.749,
-          "drop1_lrt_p": 0.6262008027354784
+          "pct_of_total_var": 4.447,
+          "pct_of_r2_m": 15.16,
+          "hetero_r2_total_pct": -2.41,
+          "drop1_lrt_chi2": 2.179,
+          "drop1_lrt_p": 0.5360111903263842
         },
         "age": {
-          "pct_of_total_var": 8.599,
-          "pct_of_r2_m": 30.68,
-          "hetero_r2_total_pct": 6.93,
-          "drop1_lrt_chi2": 25.667,
-          "drop1_lrt_p": 0.0001035252359919157
+          "pct_of_total_var": 8.943,
+          "pct_of_r2_m": 30.49,
+          "hetero_r2_total_pct": 7.07,
+          "drop1_lrt_chi2": 25.6,
+          "drop1_lrt_p": 0.00010669038882644935
         }
       }
     },
     "spec2b_fixed_cutoff_40_50iu_4era": {
       "spec_id": "spec2b_fixed_cutoff_40_50iu_4era",
-      "subset_desc": "Fixed cutoff 40–50 IU/mL (no cutoff predictor), 4 eras",
+      "subset_desc": "Fixed cutoff 40–50 IU/mL or U/mL (no cutoff predictor), 4 eras",
       "time_mode": "4era",
-      "n_strata": 168,
-      "n_studies": 24,
-      "full_r2_marginal_pct": 38.01,
-      "full_r2_conditional_pct": 92.3,
-      "residual_unexplained_total_pct": 61.99,
-      "residual_study_pct_total_var": 32.18,
-      "residual_within_pct_total_var": 22.11,
-      "sampling_pct_total_var": 7.7,
+      "n_strata": 178,
+      "n_studies": 26,
+      "full_r2_marginal_pct": 46.05,
+      "full_r2_conditional_pct": 93.84,
+      "residual_unexplained_total_pct": 53.95,
+      "residual_study_pct_total_var": 27.93,
+      "residual_within_pct_total_var": 19.86,
+      "sampling_pct_total_var": 6.16,
       "blocks": {
         "target": {
-          "pct_of_total_var": 31.194,
-          "pct_of_r2_m": 82.07,
-          "hetero_r2_total_pct": 41.71,
-          "drop1_lrt_chi2": 19.577,
-          "drop1_lrt_p": 5.608017864026068e-05
+          "pct_of_total_var": 38.55,
+          "pct_of_r2_m": 83.72,
+          "hetero_r2_total_pct": 45.71,
+          "drop1_lrt_chi2": 22.394,
+          "drop1_lrt_p": 1.3712436926916187e-05
         },
         "time": {
-          "pct_of_total_var": 0.925,
-          "pct_of_r2_m": 2.43,
-          "hetero_r2_total_pct": -6.05,
-          "drop1_lrt_chi2": 2.065,
-          "drop1_lrt_p": 0.5589488012978661
+          "pct_of_total_var": 2.513,
+          "pct_of_r2_m": 5.46,
+          "hetero_r2_total_pct": -3.2,
+          "drop1_lrt_chi2": 1.954,
+          "drop1_lrt_p": 0.5820728828946895
         },
         "age": {
-          "pct_of_total_var": 5.891,
-          "pct_of_r2_m": 15.5,
-          "hetero_r2_total_pct": 2.85,
-          "drop1_lrt_chi2": 22.848,
-          "drop1_lrt_p": 0.0003609144003920169
+          "pct_of_total_var": 4.983,
+          "pct_of_r2_m": 10.82,
+          "hetero_r2_total_pct": 3.99,
+          "drop1_lrt_chi2": 25.093,
+          "drop1_lrt_p": 0.0001337071935980802
         }
       }
     },
     "spec3_full644_cont_year_wave": {
       "spec_id": "spec3_full644_cont_year_wave",
-      "subset_desc": "All 644 strata (60 studies), continuous calendar year + PHSM/2023+ waves",
+      "subset_desc": "All 616 strata (57 cohorts / 58 surveys), continuous calendar year + PHSM/2023+ waves",
       "time_mode": "cont_year_wave",
-      "n_strata": 644,
-      "n_studies": 60,
-      "full_r2_marginal_pct": 45.39,
-      "full_r2_conditional_pct": 97.47,
-      "residual_unexplained_total_pct": 54.61,
-      "residual_study_pct_total_var": 34.94,
-      "residual_within_pct_total_var": 17.14,
-      "sampling_pct_total_var": 2.53,
+      "n_strata": 616,
+      "n_studies": 57,
+      "full_r2_marginal_pct": 60.84,
+      "full_r2_conditional_pct": 97.81,
+      "residual_unexplained_total_pct": 39.16,
+      "residual_study_pct_total_var": 23.26,
+      "residual_within_pct_total_var": 13.71,
+      "sampling_pct_total_var": 2.19,
       "blocks": {
         "cutoff": {
-          "pct_of_total_var": 19.942,
-          "pct_of_r2_m": 43.94,
-          "hetero_r2_total_pct": 26.2,
-          "drop1_lrt_chi2": 243.28,
-          "drop1_lrt_p": 7.578621393164314e-55
+          "pct_of_total_var": 23.079,
+          "pct_of_r2_m": 37.93,
+          "hetero_r2_total_pct": 32.89,
+          "drop1_lrt_chi2": 310.342,
+          "drop1_lrt_p": 1.8394399469527049e-69
         },
         "age": {
-          "pct_of_total_var": 1.843,
-          "pct_of_r2_m": 4.06,
-          "hetero_r2_total_pct": 0.55,
-          "drop1_lrt_chi2": 43.272,
-          "drop1_lrt_p": 3.2539144875914915e-08
+          "pct_of_total_var": 1.698,
+          "pct_of_r2_m": 2.79,
+          "hetero_r2_total_pct": 0.58,
+          "drop1_lrt_chi2": 50.247,
+          "drop1_lrt_p": 1.2337530861989915e-09
         },
         "time": {
-          "pct_of_total_var": 9.643,
-          "pct_of_r2_m": 21.25,
-          "hetero_r2_total_pct": 7.85,
-          "drop1_lrt_chi2": 9.615,
-          "drop1_lrt_p": 0.022143568248619846
+          "pct_of_total_var": 7.79,
+          "pct_of_r2_m": 12.8,
+          "hetero_r2_total_pct": 5.6,
+          "drop1_lrt_chi2": 5.487,
+          "drop1_lrt_p": 0.1393925309170143
         },
         "target": {
-          "pct_of_total_var": 13.957,
-          "pct_of_r2_m": 30.75,
-          "hetero_r2_total_pct": 14.49,
-          "drop1_lrt_chi2": 19.019,
-          "drop1_lrt_p": 7.415062842418072e-05
+          "pct_of_total_var": 28.276,
+          "pct_of_r2_m": 46.47,
+          "hetero_r2_total_pct": 22.43,
+          "drop1_lrt_chi2": 122.399,
+          "drop1_lrt_p": 2.638819716779079e-27
         }
       }
     },
     "spec3b_full644_cont_year_spline": {
       "spec_id": "spec3b_full644_cont_year_spline",
-      "subset_desc": "All 644 strata (60 studies), continuous calendar year piecewise spline (knots 2015/2020/2023)",
+      "subset_desc": "All 616 strata (57 cohorts / 58 surveys), continuous calendar year piecewise spline (knots 2015/2020/2023)",
       "time_mode": "cont_year_spline",
-      "n_strata": 644,
-      "n_studies": 60,
-      "full_r2_marginal_pct": 43.87,
-      "full_r2_conditional_pct": 97.51,
-      "residual_unexplained_total_pct": 56.13,
-      "residual_study_pct_total_var": 36.77,
-      "residual_within_pct_total_var": 16.87,
-      "sampling_pct_total_var": 2.49,
+      "n_strata": 616,
+      "n_studies": 57,
+      "full_r2_marginal_pct": 59.79,
+      "full_r2_conditional_pct": 97.8,
+      "residual_unexplained_total_pct": 40.21,
+      "residual_study_pct_total_var": 24.25,
+      "residual_within_pct_total_var": 13.75,
+      "sampling_pct_total_var": 2.2,
       "blocks": {
         "cutoff": {
-          "pct_of_total_var": 19.669,
-          "pct_of_r2_m": 44.83,
-          "hetero_r2_total_pct": 25.81,
-          "drop1_lrt_chi2": 241.334,
-          "drop1_lrt_p": 2.0128246084274622e-54
+          "pct_of_total_var": 23.11,
+          "pct_of_r2_m": 38.65,
+          "hetero_r2_total_pct": 32.34,
+          "drop1_lrt_chi2": 307.42,
+          "drop1_lrt_p": 7.965244065098918e-69
         },
         "age": {
-          "pct_of_total_var": 1.925,
-          "pct_of_r2_m": 4.39,
-          "hetero_r2_total_pct": 0.62,
-          "drop1_lrt_chi2": 43.626,
-          "drop1_lrt_p": 2.7579386205244423e-08
+          "pct_of_total_var": 1.818,
+          "pct_of_r2_m": 3.04,
+          "hetero_r2_total_pct": 0.66,
+          "drop1_lrt_chi2": 50.595,
+          "drop1_lrt_p": 1.046982180770564e-09
         },
         "time": {
-          "pct_of_total_var": 6.926,
-          "pct_of_r2_m": 15.79,
-          "hetero_r2_total_pct": 4.78,
-          "drop1_lrt_chi2": 6.805,
-          "drop1_lrt_p": 0.14655812646511682
+          "pct_of_total_var": 5.28,
+          "pct_of_r2_m": 8.83,
+          "hetero_r2_total_pct": 3.47,
+          "drop1_lrt_chi2": 4.704,
+          "drop1_lrt_p": 0.31898525456845983
         },
         "target": {
-          "pct_of_total_var": 15.354,
-          "pct_of_r2_m": 34.99,
-          "hetero_r2_total_pct": 15.48,
-          "drop1_lrt_chi2": 20.515,
-          "drop1_lrt_p": 3.5099876911105745e-05
+          "pct_of_total_var": 29.586,
+          "pct_of_r2_m": 49.48,
+          "hetero_r2_total_pct": 24.07,
+          "drop1_lrt_chi2": 125.091,
+          "drop1_lrt_p": 6.868545576416887e-28
         }
       }
     }

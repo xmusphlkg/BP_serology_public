@@ -272,31 +272,35 @@ def build_formal_ratio_audit() -> Tuple[pd.DataFrame, Dict[str, Any]]:
     # 2. Three-level Logit Meta-Regression OR (Non-WHO vs WHO PT-IgG)
     # ------------------------------------------------------------------
     meta_path = EXP_DIR / "ch4_ext2_china65_meta_coefs.csv"
+    meta_sum = json.loads((EXP_DIR / "ch4_ext2_china65_summary.json").read_text(encoding="utf-8"))
     meta = pd.read_csv(meta_path)
     meta_row = meta[meta["parameter"].str.contains("全菌/混合抗原", na=False)].iloc[0]
     logit_b = float(meta_row["logit_beta"])
     logit_se = float(meta_row["logit_se_crve"])
-    # 60 studies, 12 fixed-effect parameters -> df = 48 (matches Satterthwaite/CR2 t-df in Supp Table 3)
-    t_crit_48 = float(stats.t.ppf(0.975, df=48))
+    probit_b = float(meta_row["probit_beta"])
+    probit_se = float(meta_row["probit_se_crve"])
+    n_clusters = int(meta_sum.get("n_age_iu_clusters", meta_sum.get("n_age_iu_studies", 57)))
+    df_crve = int(meta_sum.get("full_model_df_crve", n_clusters - len(meta)))
+    t_crit_meta = float(stats.t.ppf(0.975, df=df_crve))
     or_val = math.exp(logit_b)
-    or_lo = math.exp(logit_b - t_crit_48 * logit_se)
-    or_hi = math.exp(logit_b + t_crit_48 * logit_se)
+    or_lo = math.exp(logit_b - t_crit_meta * logit_se)
+    or_hi = math.exp(logit_b + t_crit_meta * logit_se)
     rows.append(
         make_row(
             metric_id="META60_WHOLECELL_VS_PT_OR",
             construct_class="epidemiological_ratio",
             metric_type="OR",
-            cohort_or_analysis="China 60-study three-level logit sensitivity meta-regression",
+            cohort_or_analysis=f"China {n_clusters}-cohort three-level logit sensitivity meta-regression",
             comparison="Whole-cell/mixed-antigen ELISA vs WHO-calibrated anti-PT IgG",
             estimate=or_val,
             ci95_lo=or_lo,
             ci95_hi=or_hi,
-            ci_method="CRVE_t48_logit_95CI",
+            ci_method=f"CRVE_t{df_crve}_logit_95CI",
             p_value=float(meta_row["logit_p_crve"]),
             numerator_detail=f"logit_beta={logit_b:.4f}, SE_CRVE={logit_se:.4f}",
             denominator_detail="Reference: WHO-calibrated anti-PT IgG",
             source_file=str(meta_path.relative_to(REPO_ROOT)),
-            biostatistical_note="Derived directly from the three-level logit sensitivity model (probit primary beta = 0.8125, SE 0.1238).",
+            biostatistical_note=f"Derived directly from the three-level logit sensitivity model (probit primary beta = {probit_b:.4f}, SE {probit_se:.4f}, df = {df_crve}).",
         )
     )
 

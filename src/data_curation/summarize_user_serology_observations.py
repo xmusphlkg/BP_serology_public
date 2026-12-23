@@ -105,12 +105,14 @@ def write_csv(path: Path, rows: Sequence[Mapping[str, str]]) -> None:
 
 
 def validate(rows: Sequence[Mapping[str, str]]) -> dict[str, object]:
-    if len(rows) != 11:
-        raise ValueError(f"expected 11 nominal criterion groups, found {len(rows)}")
+    if len(rows) < 11:
+        raise ValueError(f"expected at least 11 nominal criterion groups, found {len(rows)}")
     if any(row.get("source_id") != SOURCE_ID or row.get("formal_model_input") != "false" for row in rows):
         raise ValueError("summary rows must remain S61 external-only")
-    if sum(int(row["n_rate_gt_one"]) for row in rows) != 2:
-        raise ValueError("expected two raw rate values above one in the current workbook")
+    if sum(int(row["n_rate_gt_one"]) for row in rows) != 0:
+        raise ValueError("expected zero raw rate values above one after full-text workbook verification")
+    if sum(int(row["n_rows"]) for row in rows) != 898:
+        raise ValueError(f"expected 898 total rows, found {sum(int(row['n_rows']) for row in rows)}")
     return {
         "status": "validated_descriptive_external_summary",
         "source_id": SOURCE_ID,

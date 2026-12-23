@@ -6,10 +6,12 @@
 # physical-millimeter clipping & text-collision QA audit tables for:
 #   - 6 Main Figures (Fig1..Fig6)
 #   - 7 Extended Data Figures (EDFig1..EDFig7)
-#   - 6 Supplementary Figures (SuppFig_S1..SuppFig_S6)
+#   - 4 Supplementary Data Figures (SuppFig_S2, S4..S6)
+#   (SuppFig_S1 and SuppFig_S3 are maintained as standalone vector SVGs in
+#    figures/nc_plan_a/ and are intentionally excluded from this R runner.)
 #
 # Usage:
-#   Rscript src/figures_r/nc_plan_a_main_figures_en.R                # build all 19
+#   Rscript src/figures_r/nc_plan_a_main_figures_en.R                # build all 17
 #   Rscript src/figures_r/nc_plan_a_main_figures_en.R fig1 ed4 supp5 # build subset
 # ==============================================================================
 
@@ -35,11 +37,6 @@ ed_scripts <- c(
   ed7 = "src/figures_r/ed_fig7_paired_sera_operating_boundaries.R"
 )
 
-supp_schematic_scripts <- c(
-  supp1 = "src/figures_r/supp_fig1_prisma.R",
-  supp3 = "src/figures_r/supp_fig3_model_architecture.R"
-)
-
 supp_data_scripts <- c(
   supp2 = "src/figures_r/supp_fig2_global_quality_sensitivity.R",
   supp4 = "src/figures_r/supp_fig4_likelihood_cohort_audit.R",
@@ -47,7 +44,7 @@ supp_data_scripts <- c(
   supp6 = "src/figures_r/supp_fig6_netherlands_pico_roc.R"
 )
 
-all_scripts <- c(main_scripts, ed_scripts, supp_schematic_scripts, supp_data_scripts)
+all_scripts <- c(main_scripts, ed_scripts, supp_data_scripts)
 cli_args    <- commandArgs(trailingOnly = TRUE)
 
 run_one <- function(key, path) {
@@ -86,7 +83,6 @@ if (length(cli_args) > 0L) {
 
 qa_main <- dplyr::bind_rows(Map(run_one, names(main_scripts), main_scripts))
 qa_ed   <- dplyr::bind_rows(Map(run_one, names(ed_scripts), ed_scripts))
-for (k in names(supp_schematic_scripts)) run_one(k, supp_schematic_scripts[[k]])
 qa_supp <- dplyr::bind_rows(Map(run_one, names(supp_data_scripts), supp_data_scripts))
 
 readr::write_tsv(qa_main, out_main)

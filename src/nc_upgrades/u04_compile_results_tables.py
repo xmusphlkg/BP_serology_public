@@ -580,6 +580,11 @@ def main() -> None:
     n_finalized_annual = int(recon_10["caliber_a_finalized_annual_cases"].sum())
     n_public_monthly = int(recon_10["caliber_b_public_monthly_sum_cases"].sum())
 
+    meta65_sum = json.loads((REPO_ROOT / "results" / "expansion" / "ch4_ext2_china65_summary.json").read_text(encoding="utf-8"))
+    n_meta_clusters = int(meta65_sum.get("n_age_iu_clusters", meta65_sum["n_age_iu_studies"]))
+    n_meta_studies = int(meta65_sum["n_age_iu_studies"])
+    n_meta_strata = int(meta65_sum["n_age_iu_rows"])
+
     md = [
         "# Quantitative Results Compendium & Standardized Table Book (*Nature Communications* Plan A)",
         "",
@@ -591,7 +596,7 @@ def main() -> None:
         "",
         "| Evidence Stream | Scope & Inclusion Rule | Exact Sample Size | Canonical File |",
         "| :--- | :--- | :--- | :--- |",
-        "| **Global & Chinese serosurvey audit** | 241 global reports; 60 deduplicated Chinese quantitative studies across `5–200 IU/mL` & mixed kits | **644 age-by-cutoff strata** | [`ch4_ext2_china65_plotdata.csv`](../results/expansion/ch4_ext2_china65_plotdata.csv) |",
+        f"| **Global & Chinese serosurvey audit** | 241 global reports; {n_meta_clusters} independent Chinese quantitative cohorts ({n_meta_studies} deduplicated surveys) across `16–100 IU/mL` or `U/mL` & mixed kits | **{n_meta_strata} age-by-cutoff strata** | [`ch4_ext2_china65_plotdata.csv`](../results/expansion/ch4_ext2_china65_plotdata.csv) |",
         "| **20-country same-sera multi-cutoff RCDC panel** | 18 EU countries (Berbers 2021, `n=10,302`), Morocco, & 11 Chinese multi-cutoff cohorts (`n=11,387`) | **30 cohorts, `N = 21,780`** | [`ch4_m1_multicutoff_30cohorts.csv`](../results/fusion/ch4_m1_multicutoff_30cohorts.csv) |",
         f"| **Full-text exact-integer calibration serology** | {n_cal_studies} WHO `06/140` pure anti-PT IgG Chinese studies across {n_cal_provinces} provinces (2015–2024), strictly vaccine-screened `>=3y` integers | **{n_cal_strata} strata, `N = {n_cal_subjects:,}` (`k = {n_cal_pos:,}`)** | [`Table1_Chinese_FullText_Serology_Calibration_Cohorts.csv`](../results/nc_tables/Table1_Chinese_FullText_Serology_Calibration_Cohorts.csv) |",
         "| **Same-laboratory 8-year serial benchmark** | Shandong Provincial CDC, identical Euroimmun anti-PT IgG kit, annual consecutive waves (2017–2024) | **40 `>=3y` cells, `N = 9,282` (48 total)** | [`SuppTable_S2_Shandong_8Yr_SameLab_Euroimmun_2017_2024.csv`](../results/nc_tables/SuppTable_S2_Shandong_8Yr_SameLab_Euroimmun_2017_2024.csv) |",

@@ -109,7 +109,9 @@ marg_2b <- bind_rows(
   mutate(
     x_pos   = 1:3,
     col     = unname(cols_2b_curves[as.character(grp)]),
-    top_lbl = as.character(grp)
+    top_lbl = as.character(grp),
+    lbl_y   = ifelse(q90 > 60, 99.0, q90 + 1.5),
+    lbl_hj  = ifelse(q90 > 60, 1.0, 0.0)
   )
 
 p2b_main <- ggplot() +
@@ -152,9 +154,9 @@ p2b_strips <- ggplot(marg_2b, aes(x = x_pos)) +
                linewidth = 1.75) +
   geom_point(aes(y = med, colour = I(col)),
              shape = 21, fill = "white", size = 1.75, stroke = 0.64) +
-  geom_text(aes(y = q90 + 1.5, label = top_lbl, colour = I(col)),
-            angle = 90, hjust = 0, vjust = 0.5,
-            family = nc_font, fontface = "bold", size = 5.6 / ggplot2::.pt) +
+  geom_text(aes(y = lbl_y, label = top_lbl, colour = I(col), hjust = lbl_hj),
+            angle = 90, vjust = 0.5,
+            family = nc_font, fontface = "bold", size = 5.5 / ggplot2::.pt) +
   scale_x_continuous(limits = c(0.45, 3.55), breaks = NULL, expand = c(0, 0)) +
   scale_y_continuous(breaks = y_brk_2b, limits = range(y_brk_2b), expand = c(0, 0)) +
   labs(x = NULL, y = NULL) +
@@ -179,7 +181,12 @@ mr_raw <- nc_read("nc", "u07c_metareg_fixed_cutoff_year.csv") |>
                         "spec2_fixed_cutoff_40iu_4era"),
          block_key != "TOTAL_FIXED_EFFECTS")
 
-spec_lvls <- c("Fixed \u226540 IU/mL", "Fixed \u2265100 IU/mL", "All cutoffs\n(644 strata)")
+n_all_strata_2c <- mr_raw$n_strata[mr_raw$spec_id == "spec0_full644_4era_baseline"][1]
+spec_lvls <- c(
+  "Fixed \u226540\n(IU or U/mL)",
+  "Fixed \u2265100\n(IU or U/mL)",
+  sprintf("All cutoffs\n(%d strata)", n_all_strata_2c)
+)
 fac_lvls  <- c("Positivity cutoff", "Antigen & kit", "Sampling era", "Age structure")
 
 df_2c <- mr_raw |>

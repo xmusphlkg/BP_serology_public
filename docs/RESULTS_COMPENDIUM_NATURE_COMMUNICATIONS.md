@@ -8,7 +8,7 @@
 
 | Evidence Stream | Scope & Inclusion Rule | Exact Sample Size | Canonical File |
 | :--- | :--- | :--- | :--- |
-| **Global & Chinese serosurvey audit** | 241 global reports; 60 deduplicated Chinese quantitative studies across `5–200 IU/mL` & mixed kits | **644 age-by-cutoff strata** | [`ch4_ext2_china65_plotdata.csv`](../results/expansion/ch4_ext2_china65_plotdata.csv) |
+| **Global & Chinese serosurvey audit** | 241 global reports; 57 independent Chinese quantitative cohorts (58 deduplicated surveys) across `16–100 IU/mL` or `U/mL` & mixed kits | **616 age-by-cutoff strata** | [`ch4_ext2_china65_plotdata.csv`](../results/expansion/ch4_ext2_china65_plotdata.csv) |
 | **20-country same-sera multi-cutoff RCDC panel** | 18 EU countries (Berbers 2021, `n=10,302`), Morocco, & 11 Chinese multi-cutoff cohorts (`n=11,387`) | **30 cohorts, `N = 21,780`** | [`ch4_m1_multicutoff_30cohorts.csv`](../results/fusion/ch4_m1_multicutoff_30cohorts.csv) |
 | **Full-text exact-integer calibration serology** | 22 WHO `06/140` pure anti-PT IgG Chinese studies across 12 provinces (2015–2024), strictly vaccine-screened `>=3y` integers | **150 strata, `N = 54,407` (`k = 1,794`)** | [`Table1_Chinese_FullText_Serology_Calibration_Cohorts.csv`](../results/nc_tables/Table1_Chinese_FullText_Serology_Calibration_Cohorts.csv) |
 | **Same-laboratory 8-year serial benchmark** | Shandong Provincial CDC, identical Euroimmun anti-PT IgG kit, annual consecutive waves (2017–2024) | **40 `>=3y` cells, `N = 9,282` (48 total)** | [`SuppTable_S2_Shandong_8Yr_SameLab_Euroimmun_2017_2024.csv`](../results/nc_tables/SuppTable_S2_Shandong_8Yr_SameLab_Euroimmun_2017_2024.csv) |

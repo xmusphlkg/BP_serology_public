@@ -293,9 +293,10 @@ add_check("M1_Elasticity30", "eu18_med_inf_40_100", m1_json$elasticity_calibrati
 add_check("M1_Elasticity30", "cn11_med_inf_50_100", m1_json$elasticity_calibration$cn_uniform_spans$`100_to_50`$cohort_median_fitted, median(cn_sub$inflation_50_vs_100), 1e-4)
 add_check("M1_Elasticity30", "cn11_med_inf_40_100", m1_json$elasticity_calibration$cn_uniform_spans$`100_to_40`$cohort_median_fitted, median(cn_sub$inflation_40_vs_100), 1e-4)
 
-# Clean explicit PT-IgG age-row probit regression (486 rows, 41 studies)
+# Clean deduplicated explicit WHO IU/mL PT-IgG age-row probit regression (399 rows, 35 studies)
 wb <- read.csv(file.path(tables_dir, "ch4_user_serology_observations.csv"))
-wb_iu <- wb[grepl("IU/m", wb$criterion_raw, ignore.case = TRUE), ]
+wb <- wb[!(wb$study_id %in% c("PM-22", "CNKI-107", "CNKI-86", "CNKI-71")), ]
+wb_iu <- wb[grepl("(^|[^A-Za-z-])IU/m", wb$criterion_raw, ignore.case = TRUE), ]
 wb_iu$cutoff_num <- suppressWarnings(as.numeric(sub(".*?([0-9]+(?:\\.[0-9]+)?).*", "\\1", wb_iu$criterion_raw)))
 wb_iu$rate_num <- suppressWarnings(as.numeric(wb_iu$positive_rate_raw))
 wb_iu$n_num <- suppressWarnings(as.numeric(wb_iu$sample_size_raw))

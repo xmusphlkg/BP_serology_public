@@ -239,13 +239,13 @@ def _load_fig2_panels() -> list[tuple[str, str, str, pd.DataFrame]]:
         ),
         (
             "Fig 2b",
-            "Figure 2b: Chinese quantitative serosurveys (60 studies, 644 strata spanning 16–100 IU/mL) & probit fits (95% CRVE CIs)",
+            "Figure 2b: Chinese quantitative serosurveys (57 independent cohorts / 58 surveys, 616 strata spanning 16–100 IU/mL or U/mL) & probit fits (95% CRVE CIs)",
             "results/expansion/ch4_ext2_china65_plotdata.csv; results/nc_upgrades/fig_ext_china60_probit_curves_crve.csv",
             f2b,
         ),
         (
             "Fig 2c",
-            "Figure 2c: Exact Shapley variance decomposition across all 644 strata and fixed >=100 / >=40 IU/mL specifications",
+            "Figure 2c: Exact Shapley variance decomposition across all 616 strata and fixed >=100 / >=40 IU/mL or U/mL specifications",
             "results/nc_upgrades/u07c_metareg_fixed_cutoff_year.csv",
             f2c,
         ),
@@ -643,7 +643,7 @@ def main() -> None:
     readme_ws.cell(
         row=1,
         column=1,
-        value="Source Data — Serological surveillance can mistake successful pertussis vaccination reforms for failure",
+        value="Source Data — Epidemic waves and childhood boosters distort serological evaluation of pertussis vaccination",
     ).font = TITLE_FONT
     readme_ws.cell(
         row=2,

@@ -1967,10 +1967,12 @@ def run_analysis_4_testing_fatigue_2025(
 # ANALYSIS 5: Fixed-Cutoff & Continuous-Year 3-Level Probit Meta-Regression
 # =============================================================================
 def build_exact_644_china_serology_df() -> pd.DataFrame:
-    """Reproduce the exact 60-study / 644-stratum deduplicated Chinese IU/mL age-stratified
-    dataset constructed in `src/core/ch4_expansion_analysis.py::run_module_4c_china65_heterogeneity`."""
+    """Reproduce the exact 57-cohort (58-survey) / 616-stratum full-text-verified deduplicated
+    Chinese quantitative (IU/mL or U/mL) age-stratified dataset constructed in
+    `src/core/ch4_expansion_analysis.py::run_module_4c_china65_heterogeneity`."""
     wb = pd.read_csv(TABLES / "ch4_user_serology_observations.csv")
-    twin_drop_ids = ["PM-22", "CNKI-107", "CNKI-86"]
+    twin_drop_ids = ["PM-22", "CNKI-107", "CNKI-86", "CNKI-71"]
+    shared_cohort_map = {"PM-26": "TIANJIN-2010-2012", "WF-36": "TIANJIN-2010-2012"}
     wb_dedup = wb[~wb["study_id"].isin(twin_drop_ids)].copy()
 
     extra_rows: List[Dict[str, object]] = []
@@ -2029,7 +2031,11 @@ def build_exact_644_china_serology_df() -> pd.DataFrame:
     wb_dedup = pd.concat([wb_dedup, pd.DataFrame(extra_rows)], ignore_index=True)
 
     wb_dedup["cutoff_num"] = wb_dedup["criterion_raw"].astype(str).str.extract(r"([0-9]+(?:\.[0-9]+)?)")[0].astype(float)
-    wb_dedup["is_iu"] = wb_dedup["criterion_raw"].astype(str).str.contains("IU/m", case=False, na=False)
+    crit_str = wb_dedup["criterion_raw"].astype(str)
+    wb_dedup["is_iu"] = (
+        crit_str.str.contains(r"(?<![A-Za-z-])(?:IU|U)/m", case=False, na=False, regex=True)
+        & ~crit_str.str.contains("FDA", case=False, na=False)
+    )
     wb_dedup["rate_num"] = pd.to_numeric(wb_dedup["positive_rate_raw"], errors="coerce")
     wb_dedup["n_num"] = pd.to_numeric(wb_dedup["sample_size_raw"], errors="coerce")
     wb_dedup["age_s"] = pd.to_numeric(wb_dedup["age_start_raw"], errors="coerce")
@@ -2053,8 +2059,10 @@ def build_exact_644_china_serology_df() -> pd.DataFrame:
         & (wb_dedup["n_num"] >= 30.0)
     ].copy()
     df = clean_all[clean_all["group_raw"] == "Age"].copy().reset_index(drop=True)
-    assert len(df) == 644 and int(df["study_id"].nunique()) == 60, (
-        f"Expected 644 strata across 60 studies, got {len(df)} strata across {df['study_id'].nunique()} studies"
+    df["study_cluster"] = df["study_id"].replace(shared_cohort_map)
+    assert len(df) == 616 and int(df["study_cluster"].nunique()) == 57 and int(df["study_id"].nunique()) == 58, (
+        f"Expected 616 strata across 57 cohorts (58 surveys), got {len(df)} strata across "
+        f"{df['study_cluster'].nunique()} cohorts ({df['study_id'].nunique()} surveys)"
     )
 
     df["ln_c"] = np.log(df["cutoff_num"])
@@ -2066,9 +2074,10 @@ def build_exact_644_china_serology_df() -> pd.DataFrame:
         df["yr_mid"], bins=[2000, 2014.99, 2019.99, 2022.99, 2026],
         labels=["2005-2014", "2015-2019", "2020-2022", "2023-2025"],
     ).astype(str)
+    is_mixed_tgt = (df["target_raw"] == "All") | df["target_raw"].astype(str).str.contains("mixed-antigen", case=False, na=False)
     df["target_grp"] = np.where(
         df["target_raw"] == "PT-IgG", "PT-IgG",
-        np.where(df["target_raw"] == "All", "WholeCell_Mixed", "Unspecified_Composite"),
+        np.where(is_mixed_tgt, "WholeCell_Mixed", "Unspecified_Composite"),
     )
     return df
 
@@ -2088,9 +2097,9 @@ def _run_metareg_spec(
     n_vec = sub["n_num"].to_numpy(dtype=np.float64)
     y_probit = stats.norm.ppf(p_vec)
     v_probit = (p_vec * (1.0 - p_vec) / n_vec) / np.maximum(stats.norm.pdf(y_probit) ** 2, 1e-8)
-    clusters = sub["study_id"].to_numpy()
+    clusters = sub["study_cluster"].to_numpy() if "study_cluster" in sub.columns else sub["study_id"].to_numpy()
     n_strata = int(len(sub))
-    n_studies = int(sub["study_id"].nunique())
+    n_studies = int(sub["study_cluster"].nunique()) if "study_cluster" in sub.columns else int(sub["study_id"].nunique())
 
     # Build design blocks cleanly (dropping any zero-variance dummy column if absent in subset)
     blocks: Dict[str, np.ndarray] = {}
@@ -2317,13 +2326,13 @@ def run_analysis_5_metareg_fixed_cutoff_year() -> Dict[str, object]:
     }
 
     specs = [
-        ("spec0_full644_4era_baseline", "All 644 strata (60 studies), 4 coarse eras (Table S4 baseline)", df, ["cutoff", "age", "time", "target"], lbl_4, "4era"),
-        ("spec1_fixed_cutoff_100iu_4era", "Fixed cutoff == 100 IU/mL only (no cutoff predictor), 4 eras", df[df["cutoff_num"] == 100.0], ["target", "time", "age"], lbl_3, "4era"),
-        ("spec1b_fixed_cutoff_100iu_cont_year", "Fixed cutoff == 100 IU/mL only (no cutoff predictor), continuous year + wave", df[df["cutoff_num"] == 100.0], ["target", "time", "age"], lbl_3, "cont_year_wave"),
-        ("spec2_fixed_cutoff_40iu_4era", "Fixed cutoff == 40 IU/mL only (no cutoff predictor), 4 eras", df[df["cutoff_num"] == 40.0], ["target", "time", "age"], lbl_3, "4era"),
-        ("spec2b_fixed_cutoff_40_50iu_4era", "Fixed cutoff 40–50 IU/mL (no cutoff predictor), 4 eras", df[df["cutoff_num"].isin([40.0, 50.0])], ["target", "time", "age"], lbl_3, "4era"),
-        ("spec3_full644_cont_year_wave", "All 644 strata (60 studies), continuous calendar year + PHSM/2023+ waves", df, ["cutoff", "age", "time", "target"], lbl_4, "cont_year_wave"),
-        ("spec3b_full644_cont_year_spline", "All 644 strata (60 studies), continuous calendar year piecewise spline (knots 2015/2020/2023)", df, ["cutoff", "age", "time", "target"], lbl_4, "cont_year_spline"),
+        ("spec0_full644_4era_baseline", "All 616 strata (57 cohorts / 58 surveys), 4 coarse eras (Table S4 baseline)", df, ["cutoff", "age", "time", "target"], lbl_4, "4era"),
+        ("spec1_fixed_cutoff_100iu_4era", "Fixed cutoff == 100 IU/mL or U/mL only (no cutoff predictor), 4 eras", df[df["cutoff_num"] == 100.0], ["target", "time", "age"], lbl_3, "4era"),
+        ("spec1b_fixed_cutoff_100iu_cont_year", "Fixed cutoff == 100 IU/mL or U/mL only (no cutoff predictor), continuous year + wave", df[df["cutoff_num"] == 100.0], ["target", "time", "age"], lbl_3, "cont_year_wave"),
+        ("spec2_fixed_cutoff_40iu_4era", "Fixed cutoff == 40 IU/mL or U/mL only (no cutoff predictor), 4 eras", df[df["cutoff_num"] == 40.0], ["target", "time", "age"], lbl_3, "4era"),
+        ("spec2b_fixed_cutoff_40_50iu_4era", "Fixed cutoff 40–50 IU/mL or U/mL (no cutoff predictor), 4 eras", df[df["cutoff_num"].isin([40.0, 50.0])], ["target", "time", "age"], lbl_3, "4era"),
+        ("spec3_full644_cont_year_wave", "All 616 strata (57 cohorts / 58 surveys), continuous calendar year + PHSM/2023+ waves", df, ["cutoff", "age", "time", "target"], lbl_4, "cont_year_wave"),
+        ("spec3b_full644_cont_year_spline", "All 616 strata (57 cohorts / 58 surveys), continuous calendar year piecewise spline (knots 2015/2020/2023)", df, ["cutoff", "age", "time", "target"], lbl_4, "cont_year_spline"),
     ]
 
     all_rows = []
@@ -2369,10 +2378,33 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Workstream 3: Strict LOPO, Empirical PIENTER PPV, PCR-Constrained MRBP, 2025 Fatigue, & Fixed-Cutoff/Year Meta-Regression")
     parser.add_argument("--workers", type=int, default=12, help="Parallel worker processes (max 12)")
     parser.add_argument("--maxiter", type=int, default=85, help="Nelder-Mead maxiter for LOPO 5D refits")
+    parser.add_argument("--only-analysis5", action="store_true", help="Refresh only Analysis 5 (meta-regression) and update u07c_summary.json in place")
     args = parser.parse_args()
     n_workers = max(1, min(int(args.workers), 12))
 
     t_all = time.time()
+    expected_csvs = [
+        OUT_DIR / "u07c_strict_shandong_lopo.csv",
+        OUT_DIR / "u07c_strict_shandong_lopo_annual.csv",
+        OUT_DIR / "u07c_shandong_baseline_comparison.csv",
+        OUT_DIR / "u07c_pienter_empirical_ppv.csv",
+        OUT_DIR / "u07c_pienter_fig4_exact_cis.csv",
+        OUT_DIR / "u07c_pcr_volume_constrained_mrbp.csv",
+        OUT_DIR / "u07c_testing_fatigue_2025_counterfactual.csv",
+        OUT_DIR / "u07c_metareg_fixed_cutoff_year.csv",
+    ]
+    sum_path = OUT_DIR / "u07c_summary.json"
+    if args.only_analysis5:
+        res_5 = run_analysis_5_metareg_fixed_cutoff_year()
+        audit = verify_no_nans_in_outputs(expected_csvs)
+        summary = json.loads(sum_path.read_text(encoding="utf-8"))
+        summary["output_csv_integrity_audit"] = audit
+        summary["analysis_5_metareg_fixed_cutoff_year"] = res_5
+        with sum_path.open("w", encoding="utf-8") as fh:
+            json.dump(summary, fh, indent=2, ensure_ascii=False, allow_nan=False)
+        print(f"\n[u07c] Analysis 5 refreshed & verified (0 NaNs, 0 Infs) in {time.time() - t_all:.1f}s -> {sum_path}", flush=True)
+        return
+
     print(f"[u07c] Starting Workstream 3 suite with n_workers={n_workers}...", flush=True)
 
     demo = core.load_china_demography_and_contacts()
@@ -2392,16 +2424,6 @@ def main() -> None:
     res_4 = run_analysis_4_testing_fatigue_2025(demo, targets, top1_row, unconstrained_mrbp_map)
     res_5 = run_analysis_5_metareg_fixed_cutoff_year()
 
-    expected_csvs = [
-        OUT_DIR / "u07c_strict_shandong_lopo.csv",
-        OUT_DIR / "u07c_strict_shandong_lopo_annual.csv",
-        OUT_DIR / "u07c_shandong_baseline_comparison.csv",
-        OUT_DIR / "u07c_pienter_empirical_ppv.csv",
-        OUT_DIR / "u07c_pienter_fig4_exact_cis.csv",
-        OUT_DIR / "u07c_pcr_volume_constrained_mrbp.csv",
-        OUT_DIR / "u07c_testing_fatigue_2025_counterfactual.csv",
-        OUT_DIR / "u07c_metareg_fixed_cutoff_year.csv",
-    ]
     audit = verify_no_nans_in_outputs(expected_csvs)
 
     summary = {
@@ -2415,7 +2437,6 @@ def main() -> None:
         "analysis_4_testing_fatigue_2025": res_4,
         "analysis_5_metareg_fixed_cutoff_year": res_5,
     }
-    sum_path = OUT_DIR / "u07c_summary.json"
     with sum_path.open("w", encoding="utf-8") as fh:
         json.dump(summary, fh, indent=2, ensure_ascii=False, allow_nan=False)
 

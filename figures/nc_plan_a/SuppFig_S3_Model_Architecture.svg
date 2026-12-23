@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 880 350"
+     width="880"
+     height="350"
+     role="img"
+     aria-labelledby="title">
+  <title id="title">Supplementary Fig. 3. Coupled transmission model and birth-cohort antibody filter</title>
+
+  <style>
+    .bg { fill: #ffffff; }
+    .box {
+      fill: #ffffff;
+      stroke: #000000;
+      stroke-width: 1.2;
+      shape-rendering: crispEdges;
+    }
+    .box-boost {
+      fill: #ffffff;
+      stroke: #2e6f52;
+      stroke-width: 1.2;
+      stroke-dasharray: 4, 2.5;
+      shape-rendering: crispEdges;
+    }
+    .box-sero {
+      fill: #ffffff;
+      stroke: #246b96;
+      stroke-width: 1.2;
+      shape-rendering: crispEdges;
+    }
+    .line {
+      fill: none;
+      stroke: #000000;
+      stroke-width: 1.2;
+    }
+    .line-vax {
+      fill: none;
+      stroke: #2e6f52;
+      stroke-width: 1.2;
+    }
+    .line-vax-dash {
+      fill: none;
+      stroke: #2e6f52;
+      stroke-width: 1.2;
+      stroke-dasharray: 4, 2.5;
+    }
+    .line-sero {
+      fill: none;
+      stroke: #246b96;
+      stroke-width: 1.2;
+    }
+    .line-sero-dash {
+      fill: none;
+      stroke: #246b96;
+      stroke-width: 1.2;
+      stroke-dasharray: 4, 2.5;
+    }
+    .divider {
+      fill: none;
+      stroke: #cbd5e1;
+      stroke-width: 1;
+      stroke-dasharray: 3, 3;
+      shape-rendering: crispEdges;
+    }
+    .hairline {
+      fill: none;
+      stroke: #e2e8f0;
+      stroke-width: 0.8;
+      shape-rendering: crispEdges;
+    }
+    .axis {
+      fill: none;
+      stroke: #000000;
+      stroke-width: 1;
+      shape-rendering: crispEdges;
+    }
+    .axis-dash {
+      fill: none;
+      stroke: #64748b;
+      stroke-width: 0.9;
+      stroke-dasharray: 2.8, 2.2;
+      shape-rendering: crispEdges;
+    }
+    .kernel-curve {
+      fill: none;
+      stroke: #246b96;
+      stroke-width: 1.65;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .arrow-blk { fill: #000000; stroke: none; }
+    .arrow-vax { fill: #2e6f52; stroke: none; }
+    .arrow-sero { fill: #246b96; stroke: none; }
+
+    text {
+      font-family: "Arial", "Helvetica Neue", "Liberation Sans", sans-serif;
+      fill: #000000;
+      font-variant-numeric: tabular-nums;
+    }
+    .hdr { font-size: 12.2px; font-weight: 700; }
+    .sym { font-size: 13.5px; text-anchor: middle; }
+    .sym-sm { font-size: 12.2px; text-anchor: middle; }
+    .state-lbl { font-size: 8.8px; fill: #4b5563; text-anchor: middle; }
+    .rate { font-size: 10px; text-anchor: middle; }
+    .rate-l { font-size: 10px; text-anchor: start; }
+    .rate-r { font-size: 10px; text-anchor: end; }
+    .tiny { font-size: 8.6px; fill: #4b5563; }
+    .row-main { font-size: 9.8px; fill: #000000; }
+    .eq { font-size: 9.8px; text-anchor: middle; }
+    .leg { font-size: 9.2px; fill: #1f2937; }
+
+    .it { font-style: italic; }
+    .bd { font-weight: 700; }
+    .vax { fill: #2e6f52; }
+    .sero { fill: #246b96; }
+    .muted { fill: #4b5563; }
+    .sub { font-size: 72%; }
+    .sup { font-size: 72%; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="880" height="350"/>
+
+  <text class="hdr" x="20" y="22">Transmission model</text>
+
+  <line class="divider" x1="580" y1="12" x2="580" y2="38"/>
+  <line class="divider" x1="580" y1="73" x2="580" y2="338"/>
+
+  <text class="hdr" x="602" y="22">Birth-cohort antibody filter</text>
+
+  <polyline class="line" points="534,134 534,48 197,48 197,127"/>
+  <polygon class="arrow-blk" points="197,134 193.5,126.5 200.5,126.5"/>
+  <text class="rate" x="366" y="41">(1 − η<tspan class="sub" dy="2">b</tspan><tspan dy="-2">) </tspan><tspan class="it">s</tspan><tspan class="sub it" dy="2">W</tspan><tspan dy="-2"> λ</tspan><tspan class="sub it" dy="2">a</tspan><tspan dy="-2">(</tspan><tspan class="it">t</tspan>)</text>
+
+  <polyline class="line" points="534,176 534,312 22,312 22,95 39,95"/>
+  <polygon class="arrow-blk" points="46,95 38.5,91.5 38.5,98.5"/>
+  <text class="rate" x="330" y="305">α<tspan class="sub it" dy="2">W</tspan></text>
+
+  <line class="line-vax" x1="68" y1="116" x2="68" y2="187"/>
+  <polygon class="arrow-vax" points="68,194 64.5,186.5 71.5,186.5"/>
+  <text class="rate-r vax" x="62" y="158">DTaP</text>
+
+  <line class="line" x1="92" y1="194" x2="92" y2="123"/>
+  <polygon class="arrow-blk" points="92,116 88.5,123.5 95.5,123.5"/>
+  <text class="rate-l" x="98" y="158"><tspan class="it">w</tspan><tspan class="sub" dy="2">vax</tspan></text>
+
+  <line class="line-vax-dash" x1="68" y1="236" x2="68" y2="255"/>
+  <polygon class="arrow-vax" points="68,262 64.5,254.5 71.5,254.5"/>
+  <text class="rate-r vax" x="62" y="252">6-yr</text>
+
+  <line class="line-vax-dash" x1="92" y1="262" x2="92" y2="243"/>
+  <polygon class="arrow-vax" points="92,236 88.5,243.5 95.5,243.5"/>
+  <text class="rate-l vax" x="98" y="252"><tspan class="it">w</tspan><tspan class="sub" dy="2">vax</tspan></text>
+
+  <polyline class="line" points="114,95 146,95 146,147 161,147"/>
+  <polygon class="arrow-blk" points="168,147 160.5,143.5 160.5,150.5"/>
+  <text class="rate" x="131" y="88">λ<tspan class="sub it" dy="2">a</tspan><tspan dy="-2">(</tspan><tspan class="it">t</tspan>)</text>
+
+  <polyline class="line" points="114,215 146,215 146,163 161,163"/>
+  <polygon class="arrow-blk" points="168,163 160.5,159.5 160.5,166.5"/>
+  <text class="rate" x="133" y="229"><tspan class="it">s</tspan><tspan class="sub it" dy="2">o</tspan><tspan dy="-2"> λ</tspan><tspan class="sub it" dy="2">a</tspan><tspan dy="-2">(</tspan><tspan class="it">t</tspan>)</text>
+
+  <line class="line" x1="226" y1="155" x2="242" y2="155"/>
+  <polyline class="line" points="242,155 242,95 299,95"/>
+  <polygon class="arrow-blk" points="306,95 298.5,91.5 298.5,98.5"/>
+  <text class="rate" x="272" y="88"><tspan class="it">p</tspan><tspan class="sub" dy="2">sym</tspan><tspan dy="-2"> σ</tspan></text>
+
+  <polyline class="line" points="242,155 242,215 299,215"/>
+  <polygon class="arrow-blk" points="306,215 298.5,211.5 298.5,218.5"/>
+  <text class="rate" x="271" y="229">(1 − <tspan class="it">p</tspan><tspan class="sub" dy="2">sym</tspan><tspan dy="-2">) σ</tspan></text>
+
+  <polyline class="line" points="376,95 394,95 394,147 403,147"/>
+  <polygon class="arrow-blk" points="410,147 402.5,143.5 402.5,150.5"/>
+  <text class="rate" x="385" y="88">γ<tspan class="sub it" dy="2">I</tspan></text>
+
+  <polyline class="line" points="376,215 394,215 394,163 403,163"/>
+  <polygon class="arrow-blk" points="410,163 402.5,159.5 402.5,166.5"/>
+  <text class="rate" x="385" y="229">γ<tspan class="sub it" dy="2">A</tspan></text>
+
+  <line class="line" x1="460" y1="145" x2="499" y2="145"/>
+  <polygon class="arrow-blk" points="506,145 498.5,141.5 498.5,148.5"/>
+  <text class="rate" x="483" y="138">α<tspan class="sub it" dy="2">R</tspan></text>
+
+  <line class="line-sero-dash" x1="506" y1="165" x2="467" y2="165"/>
+  <polygon class="arrow-sero" points="460,165 467.5,161.5 467.5,168.5"/>
+  <text class="rate sero" x="483" y="187">η<tspan class="sub" dy="2">b</tspan><tspan dy="-2"> λ</tspan><tspan class="sub it" dy="2">a</tspan><tspan dy="-2">(</tspan><tspan class="it">t</tspan>)</text>
+
+  <rect class="box" x="46" y="74" width="68" height="42"/>
+  <text class="sym" x="80" y="93"><tspan class="it">S</tspan><tspan class="sub" dy="2.5">0</tspan></text>
+  <text class="state-lbl" x="80" y="108">Susceptible</text>
+
+  <rect class="box" x="46" y="194" width="68" height="42"/>
+  <text class="sym" x="80" y="213"><tspan class="it">V</tspan><tspan class="sub it" dy="2.5">o</tspan></text>
+  <text class="state-lbl" x="80" y="228">Vaccinated</text>
+
+  <rect class="box-boost" x="46" y="262" width="68" height="34"/>
+  <text class="sym-sm vax" x="80" y="277"><tspan class="it">V</tspan><tspan class="sub" dy="2.2">bster</tspan></text>
+  <text class="state-lbl vax" x="80" y="290">6-yr booster</text>
+
+  <rect class="box" x="168" y="134" width="58" height="42"/>
+  <text class="sym" x="197" y="153"><tspan class="it">E</tspan><tspan class="sub it" dy="2.5">o</tspan></text>
+  <text class="state-lbl" x="197" y="168">Exposed</text>
+
+  <rect class="box" x="306" y="74" width="70" height="42"/>
+  <text class="sym" x="341" y="93"><tspan class="it">I</tspan><tspan class="sub it" dy="2.5">o</tspan></text>
+  <text class="state-lbl" x="341" y="108">Symptomatic</text>
+
+  <rect class="box" x="306" y="194" width="70" height="42"/>
+  <text class="sym" x="341" y="213"><tspan class="it">A</tspan><tspan class="sub it" dy="2.5">o</tspan></text>
+  <text class="state-lbl" x="341" y="228">Subclinical</text>
+
+  <rect class="box" x="410" y="134" width="50" height="42"/>
+  <text class="sym" x="435" y="153"><tspan class="it">R</tspan></text>
+  <text class="state-lbl" x="435" y="168">Immune</text>
+
+  <rect class="box" x="506" y="134" width="56" height="42"/>
+  <text class="sym" x="534" y="153"><tspan class="it">W</tspan></text>
+  <text class="state-lbl" x="534" y="168">Boostable</text>
+
+  <line class="line" x1="22" y1="334" x2="40" y2="334"/>
+  <polygon class="arrow-blk" points="45,334 39.5,331.2 39.5,336.8"/>
+  <text class="leg" x="50" y="337">Transmission &amp; waning</text>
+
+  <line class="line-vax" x1="166" y1="334" x2="184" y2="334"/>
+  <polygon class="arrow-vax" points="189,334 183.5,331.2 183.5,336.8"/>
+  <text class="leg" x="194" y="337">Routine DTaP</text>
+
+  <line class="line-vax-dash" x1="274" y1="334" x2="292" y2="334"/>
+  <polygon class="arrow-vax" points="297,334 291.5,331.2 291.5,336.8"/>
+  <text class="leg" x="302" y="337">2025 6-yr booster</text>
+
+  <line class="line-sero-dash" x1="400" y1="334" x2="418" y2="334"/>
+  <polygon class="arrow-sero" points="423,334 417.5,331.2 417.5,336.8"/>
+  <text class="leg" x="428" y="337">Silent boosting</text>
+
+  <line class="line-sero" x1="567" y1="46" x2="596" y2="46"/>
+  <polygon class="arrow-sero" points="602,46 595,42.8 595,49.2"/>
+  <text class="rate-l sero" x="607" y="49">λ<tspan class="sub" dy="2">inf</tspan><tspan dy="-2">(</tspan><tspan class="it">a</tspan>, <tspan class="it">t</tspan>)</text>
+
+  <line class="line-sero-dash" x1="567" y1="63" x2="596" y2="63"/>
+  <polygon class="arrow-sero" points="602,63 595,59.8 595,66.2"/>
+  <text class="rate-l sero" x="607" y="66">ψ<tspan class="sub" dy="2">boost</tspan><tspan dy="-2"> λ</tspan><tspan class="sub" dy="2">boost</tspan><tspan dy="-2">(</tspan><tspan class="it">a</tspan>, <tspan class="it">t</tspan>)</text>
+
+  <path fill="#eaf1f7" stroke="none"
+        d="M 626,140 C 630,122 637,96 648,94 C 662,92 679,101 698,109 L 698,140 Z"/>
+  <path fill="#f3f4f6" stroke="none"
+        d="M 698,109 C 725,120 763,130 806,136 C 826,138 841,139 852,139 L 852,140 L 698,140 Z"/>
+
+  <path class="kernel-curve"
+        d="M 626,140 C 630,122 637,96 648,94 C 662,92 679,101 698,109 C 725,120 763,130 806,136 C 826,138 841,139 852,139"/>
+
+  <line class="axis-dash" x1="698" y1="109" x2="698" y2="140"/>
+
+  <polyline class="axis" points="626,84 626,140 854,140"/>
+  <line class="axis" x1="626" y1="140" x2="626" y2="144"/>
+  <line class="axis" x1="698" y1="140" x2="698" y2="144"/>
+  <line class="axis" x1="852" y1="140" x2="852" y2="144"/>
+
+  <text class="rate-l" x="632" y="88"><tspan class="it">K</tspan><tspan class="sub it" dy="2">c</tspan><tspan dy="-2">(τ)</tspan></text>
+  <text class="rate bd sero" x="664" y="128">Λ<tspan class="sub" dy="2">1</tspan></text>
+  <text class="rate bd muted" x="748" y="119">Λ<tspan class="sub" dy="2">2</tspan></text>
+  <text class="tiny" x="626" y="153" text-anchor="middle">0</text>
+  <text class="tiny" x="698" y="153" text-anchor="middle">1 yr</text>
+  <text class="tiny" x="854" y="153" text-anchor="end">min(<tspan class="it">x</tspan>, 10 yr)</text>
+  <text class="tiny" x="739" y="164" text-anchor="middle">Lag τ</text>
+
+  <text class="eq" x="732" y="181">Λ<tspan class="sub it" dy="2">k</tspan><tspan dy="-2">(</tspan><tspan class="it">x</tspan>, <tspan class="it">t</tspan>; <tspan class="it">c</tspan>) = ∫ λ<tspan class="sub it" dy="2">k</tspan><tspan dy="-2">(</tspan><tspan class="it">a</tspan>(<tspan class="it">x</tspan> − τ), <tspan class="it">t</tspan> − τ) <tspan class="it">K</tspan><tspan class="sub it" dy="2">c</tspan><tspan dy="-2">(τ) dτ</tspan></text>
+
+  <line class="line" x1="732" y1="186" x2="732" y2="195"/>
+  <polygon class="arrow-blk" points="732,200 728.8,194 735.2,194"/>
+
+  <rect class="box" x="602" y="200" width="260" height="76"/>
+  <line class="hairline" x1="603" y1="219" x2="861" y2="219"/>
+  <line class="hairline" x1="603" y1="238" x2="861" y2="238"/>
+  <line class="hairline" x1="603" y1="257" x2="861" y2="257"/>
+
+  <text class="row-main" x="614" y="213"><tspan class="bd sero">Λ</tspan><tspan class="sub bd sero" dy="2">1</tspan><tspan dy="-2">  Recent infection (&lt;1 yr)</tspan></text>
+  <text class="row-main" x="614" y="232"><tspan class="bd">Λ</tspan><tspan class="sub bd" dy="2">2</tspan><tspan dy="-2">  Residual IgG (1–10 yr)</tspan></text>
+  <text class="row-main" x="614" y="251"><tspan class="bd sero">Λ</tspan><tspan class="sub bd sero" dy="2">3</tspan><tspan dy="-2">  Silent boosting (</tspan><tspan class="it">W</tspan> → <tspan class="it">R</tspan>)</text>
+  <text class="row-main" x="614" y="270"><tspan class="bd">Λ</tspan><tspan class="sub bd" dy="2">4</tspan><tspan dy="-2">  Assay background</tspan></text>
+
+  <line class="line-sero" x1="732" y1="276" x2="732" y2="285"/>
+  <polygon class="arrow-sero" points="732,290 728.8,284 735.2,284"/>
+
+  <rect class="box-sero" x="602" y="290" width="260" height="46"/>
+  <text class="eq" x="732" y="308"><tspan class="it">p</tspan><tspan class="sub it" dy="2">k</tspan><tspan dy="-2"> = </tspan><tspan class="it">p</tspan> · Λ<tspan class="sub it" dy="2">k</tspan><tspan dy="-2"> / ∑</tspan><tspan class="sub it" dy="2">j</tspan><tspan dy="-2"> Λ</tspan><tspan class="sub it" dy="2">j</tspan><tspan dy="-2">;   </tspan><tspan class="it">p</tspan> = 1 − exp(−∑<tspan class="sub it" dy="2">j</tspan><tspan dy="-2"> Λ</tspan><tspan class="sub it" dy="2">j</tspan><tspan dy="-2">)</tspan></text>
+  <text class="eq" x="732" y="326"><tspan class="bd sero">PPV</tspan><tspan class="sub sero" dy="2">recent</tspan><tspan dy="-2">(</tspan><tspan class="it">a</tspan>, <tspan class="it">t</tspan>; <tspan class="it">c</tspan>) = (<tspan class="bd">w</tspan><tspan class="sub it" dy="2">a</tspan><tspan class="sup" dy="-6">⊤</tspan><tspan dy="4"> </tspan><tspan class="bd sero">p</tspan><tspan class="sub sero" dy="2">1</tspan><tspan dy="-2">) / (</tspan><tspan class="bd">w</tspan><tspan class="sub it" dy="2">a</tspan><tspan class="sup" dy="-6">⊤</tspan><tspan dy="4"> </tspan><tspan class="bd">p</tspan>)</text>
+</svg>

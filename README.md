@@ -2,7 +2,7 @@
 
 Public data, mechanistic modeling code, independent dual-engine verification scripts, and standardized analytical outputs accompanying the manuscript:
 
-> **Serological surveillance can mistake successful pertussis vaccination reforms for failure**
+> **Epidemic waves and childhood boosters distort serological evaluation of pertussis vaccination**
 
 ---
 
@@ -13,15 +13,15 @@ Cross-sectional anti-pertussis toxin (anti-PT) IgG serosurveys are widely invert
 This self-contained repository provides the complete empirical datasets, Numba-accelerated Python transmission and Lagrangian birth-cohort antibody deconvolution engine, blinded observing-system simulation experiments (OSSEs), independent pure Base R dual-engine verification scripts, and publication figure scripts required to reproduce every table and figure in the paper:
 
 1. **Vaccination-Reform Policy Context & Global Serosurveillance Inequity (`Figs. 1–2`)**:
-   - 5,916 raw records $\rightarrow$ 2,845 deduplicated studies $\rightarrow$ 241 global reports (65 countries; 34.4% WHO-standardized; 9.8% LMIC/LIC) and 60 deduplicated Chinese quantitative serosurveys (644 age-by-cutoff strata), with blinded dual-reviewer screening ($n = 324$, $\kappa = 0.970$) and dual full-text extraction ($n = 74$, $\kappa = 0.970$).
-   - 20-country, 30-cohort same-sera multi-cutoff panel ($N = 21,780$) and three-level mixed-effects probit Shapley variance decomposition (74.7% assay/design variance).
+   - 5,916 raw records $\rightarrow$ 2,845 deduplicated studies $\rightarrow$ 241 global reports (65 countries; 34.4% WHO-standardized; 9.8% LMIC/LIC) and 57 independent Chinese quantitative cohorts (58 deduplicated surveys, 616 age-by-cutoff strata), with blinded dual-reviewer screening ($n = 324$, $\kappa = 0.970$) and dual full-text extraction ($n = 74$, $\kappa = 0.970$).
+   - 20-country, 30-cohort same-sera multi-cutoff panel ($N = 21,780$) and three-level mixed-effects probit Shapley variance decomposition (85.4% assay/design variance).
 2. **Non-Equilibrium Wave Hysteresis, Dynamic PPV Decomposition & Blinded Simulation–Recovery (`Fig. 3`, `Extended Data Figs. 1–4`, `Supp. Tables 4–11`)**:
    - Four-channel Aumann–Shapley attribution of $\ge 100$ IU/mL seropositivity, 20-replicate blinded simulation–recovery across nine incidence estimators (including structural misspecifications E6–E8), and 30-state SVEIARS–SIRWS + 163-node Lagrangian cohort calibration to China (192 monthly notifications $N = 710,273$; 22 WHO 06/140 serosurveys $N = 54,407$; Shandong 8-year LOPO $N = 9,282$; Zhejiang individual-level audit $N = 4,459$).
 3. **Factorial Attribution of China's 2023–2025 Surge, Infant Clinical Burden & Collapse (`Fig. 4`, `Extended Data Fig. 5`, `Supp. Table 12`)**:
    - Simultaneous three-stream joint likelihood comparison across five factorial models integrating empirical *ptxP3*-MT28 (`L1_02.07`) macrolide-resistant lineage expansion, multicenter clinical PCR testing denominators ($N = 143,400$), five-center infant ICU burden ($N = 14,874$; 68.1% in 0–2-month infants), and held-out 2024–2025 age-specific collapse ($-93.0\%$ overall, $-94.9\%$ in 5–9-year-olds).
 4. **Out-of-Country Mechanistic Transfer & Multi-Continent External Validation (`Fig. 5`, `Extended Data Fig. 6`, `Supp. Tables 13–15`)**:
    - Zero-serology-refit transfer of China's 9-cell 95% confidence ridge to the Netherlands (2010–2025 RIVM notifications, PIENTER-Corona 5-wave longitudinal incidence $N = 418$, empirical longitudinal PPV 14.3%–80.0%, October 2024 cross-sectional serology $N = 761$, PIENTER-3 baseline $N = 4,963$, and PiCo contact diaries), held-out Yiwu active community surveillance ($N = 1.86$ million), Vancouver paired adult sera, South Korea dual-platform serology ($N = 1,374$), Norway maternal–infant cohort ($N = 581$), 5-wave official Japan JIHS/NIID NESVPD serosurveys (FY2008–FY2025, $N = 6,630$) + 2026 Week 48 IDWR collapse, Russia September 2025 post-collapse cohort ($N = 3,525$), and 15-country WHO JRF trajectories.
-5. **Post-2025 Childhood Booster Paradox & Prospective Dual-Marker Surveillance (`Fig. 6`, `Extended Data Fig. 7`, `Extended Data Table 1`, `Supp. Tables 16–17`)**:
+5. **Post-2025 Childhood Booster Paradox & Prospective Dual-Marker Surveillance (`Fig. 6`, `Extended Data Fig. 7`, `Supp. Tables 16–17`)**:
    - Forward 2025–2032 evaluation of China's revised DTaP schedule (2, 4, 6, 18 months + 6-year booster) and 300-trial blinded Monte Carlo evaluation across six surveillance designs, sample sizes $N \in \{500, 1000, 2000, 5000\}$, and a 66-regime PT-IgA / Ttx-IgG operating-boundary sweep.
 
 ---

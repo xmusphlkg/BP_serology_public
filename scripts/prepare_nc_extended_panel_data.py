@@ -1295,6 +1295,8 @@ def build_supp2_global_quality_sensitivity_tables() -> Tuple[pd.DataFrame, pd.Da
     # 8d: Small-sample residual diagnostics (replacing invalid proportional funnel plots)
     p65 = pd.read_csv(ROOT / "results/expansion/ch4_ext2_china65_plotdata.csv")
     coefs = pd.read_csv(ROOT / "results/expansion/ch4_ext2_china65_meta_coefs.csv")
+    sum65 = json.loads((ROOT / "results/expansion/ch4_ext2_china65_summary.json").read_text(encoding="utf-8"))
+    cl_col = "study_cluster" if "study_cluster" in p65.columns else "study_id"
     b = coefs["probit_beta"].to_numpy()
     age_map = {"<1岁": b[2], "1～2岁": b[3], "3～4岁": b[4], "5～9岁": b[5], "10～19岁": b[6], "≥20岁": 0.0}
     per_map = {"2005—2014年": 0.0, "2015—2019年": b[7], "2020—2022年": b[8], "2023—2025年": b[9]}
@@ -1319,7 +1321,7 @@ def build_supp2_global_quality_sensitivity_tables() -> Tuple[pd.DataFrame, pd.Da
     p65["v_probit_hat"] = (p_hat * (1.0 - p_hat) / p65["n_num"].to_numpy()) / np.maximum(
         stats.norm.pdf(y_hat) ** 2, 1e-8
     )
-    st60 = p65.groupby("study_id", as_index=False).agg(
+    st60 = p65.groupby(cl_col, as_index=False).agg(
         target_grp=("target_grp", lambda s: str(s.mode().iloc[0])),
         n_tested=("n_num", "sum"),
         n_strata=("n_num", "count"),
@@ -1333,8 +1335,8 @@ def build_supp2_global_quality_sensitivity_tables() -> Tuple[pd.DataFrame, pd.Da
                 )
             ),
         ),
-    )
-    tau60 = math.sqrt(0.2167)  # full three-level probit model residual between-study SD (Supplementary Table 4 note)
+    ).rename(columns={cl_col: "study_id"})
+    tau60 = math.sqrt(float(sum65["full_model_probit"]["tau2_study"]))
     st60["in_re_funnel"] = np.abs(st60["resid_probit"]) <= 1.959963984540054 * np.sqrt(st60["se_probit"] ** 2 + tau60 ** 2)
     in60_n = int(st60["in_re_funnel"].sum())
     in60_pct = 100.0 * in60_n / len(st60)
@@ -1343,7 +1345,7 @@ def build_supp2_global_quality_sensitivity_tables() -> Tuple[pd.DataFrame, pd.Da
     r60_eg, p60_eg = stats.pearsonr(st60["se_probit"], st60["resid_probit"])
     r60_pt, p60_pt = stats.pearsonr(1.0 / st60["n_tested"], st60["resid_probit"])
 
-    # Pure anti-PT IgG sensitivity three-level probit meta-regression (41 studies, 487 strata; Supplementary Table 3)
+    # Pure anti-PT IgG sensitivity three-level probit meta-regression (Supplementary Table 3)
     pt = p65[p65["target_grp"] == "PT-IgG明确标定"].copy().reset_index(drop=True)
     p_rate_pt = np.clip(pt["pos_pct"].to_numpy() / 100.0, 0.001, 0.999)
     y_obs_pt = stats.norm.ppf(p_rate_pt)
@@ -1364,14 +1366,14 @@ def build_supp2_global_quality_sensitivity_tables() -> Tuple[pd.DataFrame, pd.Da
             (pt["period"] == "2023—2025年").to_numpy(float),
         ]
     )
-    fit_pt = fit_three_level_mixed_meta(y_obs_pt, v_obs_pt, x_pt, pt["study_id"].to_numpy())
+    fit_pt = fit_three_level_mixed_meta(y_obs_pt, v_obs_pt, x_pt, pt[cl_col].to_numpy())
     y_hat_pt = x_pt @ fit_pt["beta"]
     p_hat_pt = np.clip(stats.norm.cdf(y_hat_pt), 0.001, 0.999)
     pt["resid_probit"] = y_obs_pt - y_hat_pt
     pt["v_probit_hat"] = (p_hat_pt * (1.0 - p_hat_pt) / pt["n_num"].to_numpy()) / np.maximum(
         stats.norm.pdf(y_hat_pt) ** 2, 1e-8
     )
-    st41 = pt.groupby("study_id", as_index=False).agg(
+    st41 = pt.groupby(cl_col, as_index=False).agg(
         n_tested=("n_num", "sum"),
         n_strata=("n_num", "count"),
         resid_probit=("resid_probit", lambda s: float(np.average(s, weights=pt.loc[s.index, "n_num"]))),
@@ -1384,7 +1386,7 @@ def build_supp2_global_quality_sensitivity_tables() -> Tuple[pd.DataFrame, pd.Da
                 )
             ),
         ),
-    )
+    ).rename(columns={cl_col: "study_id"})
     tau41 = math.sqrt(float(fit_pt["tau2_study"]))
     st41["in_re_funnel"] = np.abs(st41["resid_probit"]) <= 1.959963984540054 * np.sqrt(st41["se_probit"] ** 2 + tau41 ** 2)
     in41_n = int(st41["in_re_funnel"].sum())
@@ -1394,11 +1396,13 @@ def build_supp2_global_quality_sensitivity_tables() -> Tuple[pd.DataFrame, pd.Da
     r41_eg, p41_eg = stats.pearsonr(st41["se_probit"], st41["resid_probit"])
     r41_pt, p41_pt = stats.pearsonr(1.0 / st41["n_tested"], st41["resid_probit"])
 
+    n_all_c = int(len(st60))
+    n_pt_c = int(len(st41))
     res_rows = []
     for r in st60.itertuples(index=False):
         res_rows.append(
             {
-                "panel_group": "All Chinese surveys (60)",
+                "panel_group": f"All Chinese cohorts ({n_all_c})",
                 "study_id": str(r.study_id),
                 "group_class": tgt_en.get(str(r.target_grp), "Other"),
                 "n_tested": int(round(float(r.n_tested))),
@@ -1423,7 +1427,7 @@ def build_supp2_global_quality_sensitivity_tables() -> Tuple[pd.DataFrame, pd.Da
     for r in st41.itertuples(index=False):
         res_rows.append(
             {
-                "panel_group": "Pure anti-PT IgG (41)",
+                "panel_group": f"Pure anti-PT IgG ({n_pt_c})",
                 "study_id": str(r.study_id),
                 "group_class": "Purified anti-PT IgG",
                 "n_tested": int(round(float(r.n_tested))),
@@ -1446,7 +1450,7 @@ def build_supp2_global_quality_sensitivity_tables() -> Tuple[pd.DataFrame, pd.Da
             }
         )
     df_res = pd.DataFrame(res_rows)
-    assert len(df_res) == 60 + 41
+    assert len(df_res) == n_all_c + n_pt_c
     df_res.to_csv(OUT_DIR / "fig_ext_supp2_small_sample_residuals.csv", index=False)
     return df_gmap, df_era, df_jbi, df_res
 
@@ -1472,7 +1476,7 @@ def build_china60_probit_curves_crve() -> pd.DataFrame:
             *[(p65["target_grp"] == lv).to_numpy(dtype=np.float64) for lv in tgt_levels],
         ]
     )
-    cluster_ids = p65["study_id"].to_numpy()
+    cluster_ids = (p65["study_cluster"] if "study_cluster" in p65.columns else p65["study_id"]).to_numpy()
     fit = fit_three_level_mixed_meta(y_probit, v_probit, X_full, cluster_ids)
 
     # Reconstruct exact CR1 cluster-robust covariance matrix cov_crve

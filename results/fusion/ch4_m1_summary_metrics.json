@@ -581,23 +581,23 @@
       "interpretation_boundary": "陕西原始观测始终为53/4307（1.23%）；3.93%系套用德国2008年Serion参考血清历史回归（Riffelmann 2010: y=0.30x+28.4）所得敏感性情景换算值，缺乏2017年陕西试剂批次实测桥接，不宣称已消除跨平台偏倚"
     },
     "pt_igg_age_cutoff_regression": {
-      "filter_criteria": "target_raw == 'PT-IgG' AND group_raw == 'Age' AND IU/mL AND N >= 30 AND 0 < rate < 1",
-      "n_rows": 486,
-      "n_studies": 41,
-      "n_multicutoff_studies": 22,
-      "n_multicutoff_rows": 334,
-      "overall_probit_slope_lnc": 0.550324,
-      "overall_probit_slope_se_crve": 0.074105,
-      "overall_probit_slope_p_crve": 5.608653763644611e-09,
-      "within_study_slope_lnc_all41": 0.548987,
-      "within_study_slope_se_crve_all41": 0.074131,
-      "within_study_slope_p_crve_all41": 6.997376456041593e-09,
-      "between_study_slope_lnc_all41": 0.851346,
-      "within_study_slope_lnc_multi22": 0.548716,
-      "within_study_slope_se_crve_multi22": 0.074902,
-      "within_study_slope_p_crve_multi22": 4.4186634107212797e-07,
-      "within_study_implied_sigma_multi22": 1.8224,
-      "superseded_by_module_4c_note": "原739行回归混杂靶标缺失/All/复合IgA与全龄重复行，已弃用“界值单因子解释23.9%方差”宣称；多因素异质性方差分解已由Module 4C 60项中国分龄血清三水平REML/ML与Shapley分解正式取代，此处仅保留明确PT-IgG分龄子集（486行、41项研究）及22项多界值研究内斜率作方向性印证"
+      "filter_criteria": "dedup AND target_raw == 'PT-IgG' AND group_raw == 'Age' AND strict WHO IU/mL AND N >= 30 AND 0 < rate < 1",
+      "n_rows": 399,
+      "n_studies": 35,
+      "n_multicutoff_studies": 21,
+      "n_multicutoff_rows": 312,
+      "overall_probit_slope_lnc": 0.568232,
+      "overall_probit_slope_se_crve": 0.079497,
+      "overall_probit_slope_p_crve": 3.4435358564621765e-08,
+      "within_study_slope_lnc_all41": 0.567387,
+      "within_study_slope_se_crve_all41": 0.079995,
+      "within_study_slope_p_crve_all41": 4.7906689726318064e-08,
+      "between_study_slope_lnc_all41": 0.669774,
+      "within_study_slope_lnc_multi22": 0.567011,
+      "within_study_slope_se_crve_multi22": 0.080735,
+      "within_study_slope_p_crve_multi22": 1.0956613953894134e-06,
+      "within_study_implied_sigma_multi22": 1.7636,
+      "superseded_by_module_4c_note": "原739行回归混杂靶标缺失/All/复合IgA与全龄重复行，已弃用“界值单因子解释23.9%方差”宣称；多因素异质性方差分解已由Module 4C 57项独立中国分龄队列（58项去重调查、616年龄层）三水平REML/ML与Shapley分解正式取代，此处仅保留全文核验后的严格WHO IU/mL抗PT-IgG分龄子集（399行、35项去重研究）及21项多界值研究内斜率作方向性印证"
     }
   }
 }

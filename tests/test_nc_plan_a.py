@@ -918,7 +918,7 @@ class TestPeerReviewExtensionsU07(unittest.TestCase):
         self.assertAlmostEqual(float(m["RUS_SEP2025_6_17y_VS_ADULT_GE100_PR"]["estimate"]), 3.923, delta=0.01)
         self.assertAlmostEqual(float(m["NLD_PIENTER_GE6y_PPV_RATIO_GE50_APR24_VS_APR23"]["estimate"]), 4.703, delta=0.01)
         self.assertGreater(float(m["NLD_PIENTER_GE6y_PPV_RATIO_GE100_APR24_VS_APR23"]["ci95_lo"]), 1.0)
-        self.assertAlmostEqual(float(m["META60_WHOLECELL_VS_PT_OR"]["estimate"]), 4.773, delta=0.02)
+        self.assertAlmostEqual(float(m["META60_WHOLECELL_VS_PT_OR"]["estimate"]), 6.103, delta=0.02)
         self.assertAlmostEqual(float(m["U02_CHINA_STATIC_DISTORTION_D_2021_TROUGH"]["estimate"]), 3.541, delta=0.01)
         self.assertAlmostEqual(float(m["U02_CHINA_STATIC_DISTORTION_D_2025_POSTWAVE"]["estimate"]), 9.202, delta=0.01)
         # Paired marginal PRs must not have spurious independent CIs

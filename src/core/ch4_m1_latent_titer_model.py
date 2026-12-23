@@ -1958,10 +1958,11 @@ def run_multicutoff_elasticity_and_calibration() -> Tuple[pd.DataFrame, pd.DataF
                 "pos_ci_hi_pct": round(float(p_hi), 5),
             })
 
-    # Item 10: Clean explicit PT-IgG age-stratified cutoff regression (486 rows, 41 studies) +
-    # within-study centered effect (22 multi-cutoff studies); retire confounded 739-row 23.9% claim.
+    # Item 10: Clean deduplicated explicit WHO IU/mL PT-IgG age-stratified cutoff regression
+    # (399 rows, 35 studies; 21 multi-cutoff studies) after full-text workbook verification.
     wb = pd.read_csv(TABLES / "ch4_user_serology_observations.csv")
-    wb_iu = wb[wb["criterion_raw"].astype(str).str.contains("IU/m", case=False, na=False)].copy()
+    wb = wb[~wb["study_id"].isin(["PM-22", "CNKI-107", "CNKI-86", "CNKI-71"])].copy()
+    wb_iu = wb[wb["criterion_raw"].astype(str).str.contains(r"(?<![A-Za-z-])IU/m", case=False, na=False, regex=True)].copy()
     wb_iu["cutoff_num"] = wb_iu["criterion_raw"].astype(str).str.extract(r"([0-9]+(?:\.[0-9]+)?)")[0].astype(float)
     wb_iu["rate_num"] = pd.to_numeric(wb_iu["positive_rate_raw"], errors="coerce")
     wb_iu["n_num"] = pd.to_numeric(wb_iu["sample_size_raw"], errors="coerce")
@@ -1972,7 +1973,7 @@ def run_multicutoff_elasticity_and_calibration() -> Tuple[pd.DataFrame, pd.DataF
         & (wb_iu["rate_num"] > 0.0) & (wb_iu["rate_num"] < 1.0)
         & wb_iu["n_num"].notna() & (wb_iu["n_num"] >= 30)
     ].copy()
-    assert len(wb_pt_age) == 486 and wb_pt_age["study_id"].nunique() == 41, (len(wb_pt_age), wb_pt_age["study_id"].nunique())
+    assert len(wb_pt_age) == 399 and wb_pt_age["study_id"].nunique() == 35, (len(wb_pt_age), wb_pt_age["study_id"].nunique())
 
     z_wb = stats.norm.ppf(1.0 - wb_pt_age["rate_num"].to_numpy())
     p_wb = wb_pt_age["rate_num"].to_numpy()
@@ -2108,7 +2109,7 @@ def run_multicutoff_elasticity_and_calibration() -> Tuple[pd.DataFrame, pd.DataF
             ),
         },
         "pt_igg_age_cutoff_regression": {
-            "filter_criteria": "target_raw == 'PT-IgG' AND group_raw == 'Age' AND IU/mL AND N >= 30 AND 0 < rate < 1",
+            "filter_criteria": "dedup AND target_raw == 'PT-IgG' AND group_raw == 'Age' AND strict WHO IU/mL AND N >= 30 AND 0 < rate < 1",
             "n_rows": int(len(wb_pt_age)),
             "n_studies": int(wb_pt_age["study_id"].nunique()),
             "n_multicutoff_studies": int(len(multi_st_ids)),
@@ -2126,8 +2127,8 @@ def run_multicutoff_elasticity_and_calibration() -> Tuple[pd.DataFrame, pd.DataF
             "within_study_implied_sigma_multi22": round(1.0 / float(wb_multi_reml["beta"][1]), 4),
             "superseded_by_module_4c_note": (
                 "原739行回归混杂靶标缺失/All/复合IgA与全龄重复行，已弃用“界值单因子解释23.9%方差”宣称；"
-                "多因素异质性方差分解已由Module 4C 60项中国分龄血清三水平REML/ML与Shapley分解正式取代，"
-                "此处仅保留明确PT-IgG分龄子集（486行、41项研究）及22项多界值研究内斜率作方向性印证"
+                "多因素异质性方差分解已由Module 4C 57项独立中国分龄队列（58项去重调查、616年龄层）三水平REML/ML与Shapley分解正式取代，"
+                "此处仅保留全文核验后的严格WHO IU/mL抗PT-IgG分龄子集（399行、35项去重研究）及21项多界值研究内斜率作方向性印证"
             ),
         },
     }

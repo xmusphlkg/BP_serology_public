@@ -179,13 +179,21 @@ ps2c <- ggplot(jbi_plot, aes(x = dom_fac, y = y_pos)) +
   ) +
   guides(fill = guide_legend(nrow = 1, title.position = "left"))
 
-# --- Panel S2d: Regression-Adjusted Residual Funnel Plots (All 60 Surveys & Pure anti-PT IgG 41) ---
+# --- Panel S2d: Regression-Adjusted Residual Funnel Plots (All Cohorts & Pure anti-PT IgG) ---
+grp_raw_lvls <- unique(res_df$panel_group)
+grp_all_raw  <- grp_raw_lvls[grepl("^All Chinese", grp_raw_lvls)][1]
+grp_pt_raw   <- grp_raw_lvls[grepl("^Pure anti-PT", grp_raw_lvls)][1]
+n_all_s2d    <- sum(res_df$panel_group == grp_all_raw)
+n_pt_s2d     <- sum(res_df$panel_group == grp_pt_raw)
+lbl_all_s2d  <- sprintf("All Chinese cohorts\n(n = %d)", n_all_s2d)
+lbl_pt_s2d   <- sprintf("Pure anti-PT IgG\n(n = %d)", n_pt_s2d)
+
 res_plot <- res_df |>
   mutate(
     grp_fac = factor(
       panel_group,
-      levels = c("All Chinese surveys (60)", "Pure anti-PT IgG (41)"),
-      labels = c("All Chinese surveys\n(n = 60)", "Pure anti-PT IgG\n(n = 41)")
+      levels = c(grp_all_raw, grp_pt_raw),
+      labels = c(lbl_all_s2d, lbl_pt_s2d)
     )
   )
 
@@ -240,8 +248,7 @@ ps2d <- ggplot() +
     values = c("95% mixed-effects funnel" = "#E8F0F6")
   ) +
   scale_colour_manual(
-    values = c("All Chinese surveys\n(n = 60)" = "#1B4F72",
-               "Pure anti-PT IgG\n(n = 41)"    = "#1F8A78"),
+    values = setNames(c("#1B4F72", "#1F8A78"), c(lbl_all_s2d, lbl_pt_s2d)),
     guide  = "none"
   ) +
   scale_x_continuous(limits = c(-1.55, 1.55), breaks = c(-1, 0, 1), labels = c("\u22121", "0", "+1"), expand = c(0, 0)) +

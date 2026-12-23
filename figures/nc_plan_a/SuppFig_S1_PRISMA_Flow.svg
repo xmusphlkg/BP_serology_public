@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 600 894"
+     width="600"
+     height="894"
+     role="img"
+     aria-labelledby="title desc">
+  <title id="title">Supplementary Fig. 1. Bilingual PRISMA 2020 study selection and eligibility flowchart</title>
+  <desc id="desc">Minimalist monochrome PRISMA 2020 flowchart of bilingual database and other-source searching (5,916 raw records), deduplication (3,071 excluded), title and abstract screening (2,845 screened; 1,946 excluded), eligibility and dynamical calibration audit (899 candidates), and included studies (241 global baseline serosurveys, 57 independent Chinese quantitative cohorts across 58 deduplicated surveys, and 22 WHO-standardized Chinese dynamical calibration cohorts).</desc>
+
+  <style>
+    .bg { fill: #ffffff; }
+    .box {
+      fill: #ffffff;
+      stroke: #000000;
+      stroke-width: 1.15;
+      shape-rendering: crispEdges;
+    }
+    .line {
+      fill: none;
+      stroke: #000000;
+      stroke-width: 1.15;
+      shape-rendering: crispEdges;
+    }
+    .arrow {
+      fill: #000000;
+      stroke: none;
+    }
+    text {
+      font-family: "Lato", "Myriad Pro", "Liberation Sans", sans-serif;
+      fill: #000000;
+      font-variant-numeric: tabular-nums;
+      font-weight: 400;
+    }
+    .main {
+      font-size: 13px;
+    }
+    .sub {
+      font-size: 12px;
+    }
+    .note {
+      font-size: 11.4px;
+      fill: #222222;
+    }
+    .num {
+      font-size: 12px;
+      text-anchor: end;
+    }
+    .it {
+      font-style: italic;
+    }
+  </style>
+
+  <!-- Pure white background -->
+  <rect class="bg" x="0" y="0" width="600" height="894"/>
+
+  <!-- ====================================================================== -->
+  <!-- ROW 1: IDENTIFICATION (TWO SYMMETRIC TOP BOXES)                        -->
+  <!-- Left: x=14..286 (w=272, mid=150); Right: x=314..586 (w=272, mid=450)   -->
+  <!-- Central vertical spine: x=300                                          -->
+  <!-- ====================================================================== -->
+  <rect class="box" x="14" y="14" width="272" height="72"/>
+  <text class="main" x="26" y="34">5,870 records identified through</text>
+  <text class="main" x="61" y="51">database searching</text>
+  <text class="note" x="61" y="69">(3,987 international; 1,883 Chinese)</text>
+
+  <rect class="box" x="314" y="14" width="272" height="72"/>
+  <text class="main" x="326" y="34">46 records identified through</text>
+  <text class="main" x="344" y="51">other sources</text>
+  <text class="note" x="344" y="69">(25 CMA TOCs; 21 review lists)</text>
+
+  <!-- U-bracket joining both top boxes into central spine (x=300) -->
+  <polyline class="line" points="150,86 150,108 450,108 450,86"/>
+
+  <!-- Spine segment 1: y=108 to Row 3 top (y=184) -->
+  <line class="line" x1="300" y1="108" x2="300" y2="176"/>
+  <polygon class="arrow" points="300,184 295.5,175.5 304.5,175.5"/>
+
+  <!-- ====================================================================== -->
+  <!-- ROW 2: DUPLICATES EXCLUDED (RIGHT BRANCH)                              -->
+  <!-- Box: x=326..586 (w=260), y=126..164 (h=38, mid=145)                    -->
+  <!-- ====================================================================== -->
+  <line class="line" x1="300" y1="145" x2="318" y2="145"/>
+  <polygon class="arrow" points="326,145 317.5,140.5 317.5,149.5"/>
+
+  <rect class="box" x="326" y="126" width="260" height="38"/>
+  <text class="main" x="340" y="149.5">3,071 duplicates excluded</text>
+
+  <!-- ====================================================================== -->
+  <!-- ROW 3: TITLE & ABSTRACT SCREENING (CENTERED MILESTONE BOX)             -->
+  <!-- Box: x=56..544 (w=488, centered on x=300), y=184..238 (h=54)           -->
+  <!-- ====================================================================== -->
+  <rect class="box" x="56" y="184" width="488" height="54"/>
+  <text class="main" x="70" y="206">2,845 unique studies screened for title and abstract eligibility</text>
+  <text class="note" x="105" y="224">(dual-reviewer audit of 324 priority records: 98.5% agreement, κ = 0.970)</text>
+
+  <!-- Spine segment 2: y=238 to Row 5 top (y=406) -->
+  <line class="line" x1="300" y1="238" x2="300" y2="398"/>
+  <polygon class="arrow" points="300,406 295.5,397.5 304.5,397.5"/>
+
+  <!-- ====================================================================== -->
+  <!-- ROW 4: EXCLUDED AT SCREENING (RIGHT BRANCH)                            -->
+  <!-- Box: x=326..586 (w=260), y=256..388 (h=132, mid=322)                   -->
+  <!-- ====================================================================== -->
+  <line class="line" x1="300" y1="322" x2="318" y2="322"/>
+  <polygon class="arrow" points="326,322 317.5,317.5 317.5,326.5"/>
+
+  <rect class="box" x="326" y="256" width="260" height="132"/>
+  <text class="main" x="340" y="276">1,946 excluded</text>
+
+  <text class="num" x="370" y="295.5">776</text>
+  <text class="sub" x="377" y="295.5">no eligible population serology</text>
+
+  <text class="num" x="370" y="311.5">512</text>
+  <text class="sub" x="377" y="311.5">vaccine immunogenicity or QC trials</text>
+
+  <text class="num" x="370" y="327.5">301</text>
+  <text class="sub" x="377" y="327.5">not pertussis serology</text>
+
+  <text class="num" x="370" y="343.5">185</text>
+  <text class="sub" x="377" y="343.5">reviews, guidelines, or commentaries</text>
+
+  <text class="num" x="370" y="359.5">126</text>
+  <text class="sub" x="377" y="359.5">clinical diagnostic case series</text>
+
+  <text class="num" x="370" y="375.5">46</text>
+  <text class="sub" x="377" y="375.5">modeling or statistical methods only</text>
+
+  <!-- ====================================================================== -->
+  <!-- ROW 5: CANDIDATE SEROSURVEYS ASSESSED FOR ELIGIBILITY                  -->
+  <!-- Box: x=56..544 (w=488, centered on x=300), y=406..476 (h=70)           -->
+  <!-- ====================================================================== -->
+  <rect class="box" x="56" y="406" width="488" height="70"/>
+  <text class="main" x="70" y="427">899 candidate serosurvey records assessed for eligibility</text>
+  <text class="note" x="95" y="445">491 non-China global, 400 Chinese, and 8 linked secondary reports</text>
+  <text class="note" x="95" y="462">Modern full-text retrieval: 73/76 (96.1%); dual extraction (<tspan class="it">n</tspan> = 74): κ = 0.970</text>
+
+  <!-- Spine segment 3: y=476 to Row 7 top (y=732) -->
+  <line class="line" x1="300" y1="476" x2="300" y2="724"/>
+  <polygon class="arrow" points="300,732 295.5,723.5 304.5,723.5"/>
+
+  <!-- ====================================================================== -->
+  <!-- ROW 6: ELIGIBILITY & CALIBRATION EXCLUSIONS (RIGHT BRANCH)             -->
+  <!-- Box: x=326..586 (w=260), y=494..714 (h=220, mid=604)                   -->
+  <!-- ====================================================================== -->
+  <line class="line" x1="300" y1="604" x2="318" y2="604"/>
+  <polygon class="arrow" points="326,604 317.5,599.5 317.5,608.5"/>
+
+  <rect class="box" x="326" y="494" width="260" height="220"/>
+  <text class="main" x="340" y="514">Eligibility and calibration exclusions</text>
+
+  <text class="num" x="362" y="534">8</text>
+  <text class="sub" x="369" y="534">linked secondary reports</text>
+
+  <text class="num" x="362" y="550">3</text>
+  <text class="sub" x="369" y="550">modern full texts not retrieved</text>
+  <text class="note" x="369" y="564.5">(2 local notes; 1 superseded in 2026)</text>
+
+  <text class="num" x="362" y="582">91</text>
+  <text class="sub" x="369" y="582">pre-2015 DTwP regional reports</text>
+  <text class="note" x="369" y="596.5">(retained as abstract summaries)</text>
+
+  <text class="num" x="362" y="614">5</text>
+  <text class="sub" x="369" y="614">ethics-linked overlapping subcohorts</text>
+
+  <text class="num" x="362" y="630">2</text>
+  <text class="sub" x="369" y="630">anti-FHA-only assays (<tspan class="it">N</tspan> = 30,305)</text>
+
+  <text class="num" x="362" y="646">1</text>
+  <text class="sub" x="369" y="646">table-to-text arithmetic discrepancy</text>
+
+  <text class="num" x="362" y="662">1</text>
+  <text class="sub" x="369" y="662">unscreened clinic sample</text>
+
+  <text class="num" x="362" y="680">–</text>
+  <text class="note" x="369" y="680">non-WHO, mixed-antigen, or &lt;3-year</text>
+  <text class="note" x="369" y="694.5">strata excluded from 5D likelihood</text>
+
+  <!-- ====================================================================== -->
+  <!-- ROW 7: INCLUDED STUDIES IN SYSTEMATIC REVIEW & SYNTHESIS               -->
+  <!-- Box: x=56..544 (w=488, centered on x=300), y=732..880 (h=148)          -->
+  <!-- ====================================================================== -->
+  <rect class="box" x="56" y="732" width="488" height="148"/>
+  <text class="main" x="70" y="754">Studies included in systematic review and quantitative synthesis</text>
+
+  <text class="num" x="100" y="776">241</text>
+  <text class="sub" x="108" y="776">global baseline serosurveys across 65 countries</text>
+  <text class="note" x="108" y="791">(83 [34.4%] WHO-standardized anti-PT IgG)</text>
+
+  <text class="num" x="100" y="812">57</text>
+  <text class="sub" x="108" y="812">independent Chinese quantitative cohorts (58 surveys)</text>
+  <text class="note" x="108" y="827">(616 age-by-cutoff strata; three-level meta-regression)</text>
+
+  <text class="num" x="100" y="848">22</text>
+  <text class="sub" x="108" y="848">WHO-standardized Chinese cohorts in dynamical calibration</text>
+  <text class="note" x="108" y="863">(12 provinces; 150 strata aged ≥3 years; <tspan class="it">N</tspan> = 54,407)</text>
+</svg>
